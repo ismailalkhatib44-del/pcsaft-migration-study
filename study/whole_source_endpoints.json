@@ -1,0 +1,202 @@
+[
+  {
+    "run_id": "WM-T-S-ASTRA-R01",
+    "model": "ASTRA",
+    "shot": 0,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": false,
+    "points": 32
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R01",
+    "model": "SOL61",
+    "shot": 0,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R02",
+    "model": "SOL61",
+    "shot": 1,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R02",
+    "model": "ASTRA",
+    "shot": 0,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "model": "SOL61",
+    "shot": 1,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R03",
+    "model": "ASTRA",
+    "shot": 1,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R04",
+    "model": "ASTRA",
+    "shot": 1,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R04",
+    "model": "SOL61",
+    "shot": 1,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R05",
+    "model": "ASTRA",
+    "shot": 0,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R05",
+    "model": "SOL61",
+    "shot": 0,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": false,
+    "points": 32
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "model": "ASTRA",
+    "shot": 1,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": false,
+    "points": 14
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R06",
+    "model": "SOL61",
+    "shot": 1,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": false,
+    "points": 0
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R07",
+    "model": "ASTRA",
+    "shot": 1,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "model": "SOL61",
+    "shot": 2,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": false,
+    "points": 32
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R08",
+    "model": "ASTRA",
+    "shot": 2,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R08",
+    "model": "SOL61",
+    "shot": 1,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R09",
+    "model": "ASTRA",
+    "shot": 1,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": false,
+    "points": 32
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R09",
+    "model": "SOL61",
+    "shot": 0,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R10",
+    "model": "SOL61",
+    "shot": 2,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": false,
+    "points": 31
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R10",
+    "model": "ASTRA",
+    "shot": 1,
+    "public": true,
+    "core": true,
+    "caloric": true,
+    "vle": true,
+    "points": 33
+  }
+]

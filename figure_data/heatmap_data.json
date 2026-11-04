@@ -1,0 +1,242 @@
+[
+  {
+    "run_id": "IT-C-ASTRA-R01",
+    "model": "Astra 6",
+    "level": "code_database",
+    "repeat": 1,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-C-ASTRA-R02",
+    "model": "Astra 6",
+    "level": "code_database",
+    "repeat": 2,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-C-ASTRA-R03",
+    "model": "Astra 6",
+    "level": "code_database",
+    "repeat": 3,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-C-ASTRA-R04",
+    "model": "Astra 6",
+    "level": "code_database",
+    "repeat": 4,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-C-ASTRA-R05",
+    "model": "Astra 6",
+    "level": "code_database",
+    "repeat": 5,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-R-ASTRA-R01",
+    "model": "Astra 6",
+    "level": "code_database_readme",
+    "repeat": 1,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-R-ASTRA-R02",
+    "model": "Astra 6",
+    "level": "code_database_readme",
+    "repeat": 2,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-R-ASTRA-R03",
+    "model": "Astra 6",
+    "level": "code_database_readme",
+    "repeat": 3,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-R-ASTRA-R04",
+    "model": "Astra 6",
+    "level": "code_database_readme",
+    "repeat": 4,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-R-ASTRA-R05",
+    "model": "Astra 6",
+    "level": "code_database_readme",
+    "repeat": 5,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-F-ASTRA-R01",
+    "model": "Astra 6",
+    "level": "full_package",
+    "repeat": 1,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-F-ASTRA-R02",
+    "model": "Astra 6",
+    "level": "full_package",
+    "repeat": 2,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-F-ASTRA-R03",
+    "model": "Astra 6",
+    "level": "full_package",
+    "repeat": 3,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-F-ASTRA-R04",
+    "model": "Astra 6",
+    "level": "full_package",
+    "repeat": 4,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-F-ASTRA-R05",
+    "model": "Astra 6",
+    "level": "full_package",
+    "repeat": 5,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-C-SOL61-R01",
+    "model": "Sol 6.1",
+    "level": "code_database",
+    "repeat": 1,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-C-SOL61-R02",
+    "model": "Sol 6.1",
+    "level": "code_database",
+    "repeat": 2,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-C-SOL61-R03",
+    "model": "Sol 6.1",
+    "level": "code_database",
+    "repeat": 3,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-C-SOL61-R04",
+    "model": "Sol 6.1",
+    "level": "code_database",
+    "repeat": 4,
+    "passing_states": 27,
+    "complete": false
+  },
+  {
+    "run_id": "IT-C-SOL61-R05",
+    "model": "Sol 6.1",
+    "level": "code_database",
+    "repeat": 5,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-R-SOL61-R01",
+    "model": "Sol 6.1",
+    "level": "code_database_readme",
+    "repeat": 1,
+    "passing_states": 0,
+    "complete": false
+  },
+  {
+    "run_id": "IT-R-SOL61-R02",
+    "model": "Sol 6.1",
+    "level": "code_database_readme",
+    "repeat": 2,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-R-SOL61-R03",
+    "model": "Sol 6.1",
+    "level": "code_database_readme",
+    "repeat": 3,
+    "passing_states": 30,
+    "complete": false
+  },
+  {
+    "run_id": "IT-R-SOL61-R04",
+    "model": "Sol 6.1",
+    "level": "code_database_readme",
+    "repeat": 4,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-R-SOL61-R05",
+    "model": "Sol 6.1",
+    "level": "code_database_readme",
+    "repeat": 5,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-F-SOL61-R01",
+    "model": "Sol 6.1",
+    "level": "full_package",
+    "repeat": 1,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-F-SOL61-R02",
+    "model": "Sol 6.1",
+    "level": "full_package",
+    "repeat": 2,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-F-SOL61-R03",
+    "model": "Sol 6.1",
+    "level": "full_package",
+    "repeat": 3,
+    "passing_states": 0,
+    "complete": false
+  },
+  {
+    "run_id": "IT-F-SOL61-R04",
+    "model": "Sol 6.1",
+    "level": "full_package",
+    "repeat": 4,
+    "passing_states": 33,
+    "complete": true
+  },
+  {
+    "run_id": "IT-F-SOL61-R05",
+    "model": "Sol 6.1",
+    "level": "full_package",
+    "repeat": 5,
+    "passing_states": 33,
+    "complete": true
+  }
+]

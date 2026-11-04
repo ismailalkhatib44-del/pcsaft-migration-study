@@ -1,0 +1,240 @@
+[[cases]]
+case_id = "W-01-cpcv_ssound"
+source_routine = "cpcv_ssound"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 275.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.7033640566257156
+fields = ["rho", "Cp", "Cv", "ssound"]
+[[cases]]
+case_id = "W-01-alphaV"
+source_routine = "alphaV"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 275.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.7033640566257156
+fields = ["alpha_V"]
+[[cases]]
+case_id = "W-01-cp0_idealgas_joback"
+source_routine = "cp0_idealgas_joback"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 275.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.7033640566257156
+fields = ["Cp0_idealgas"]
+[[cases]]
+case_id = "W-01-pcsaft_Prho"
+source_routine = "pcsaft_Prho"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 275.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.7033640566257156
+fields = ["T"]
+[[cases]]
+case_id = "W-02-cpcv_ssound"
+source_routine = "cpcv_ssound"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 300.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.6443409095173614
+fields = ["rho", "Cp", "Cv", "ssound"]
+[[cases]]
+case_id = "W-02-alphaV"
+source_routine = "alphaV"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 300.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.6443409095173614
+fields = ["alpha_V"]
+[[cases]]
+case_id = "W-02-cp0_idealgas_joback"
+source_routine = "cp0_idealgas_joback"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 300.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.6443409095173614
+fields = ["Cp0_idealgas"]
+[[cases]]
+case_id = "W-02-pcsaft_Prho"
+source_routine = "pcsaft_Prho"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 300.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.6443409095173614
+fields = ["T"]
+[[cases]]
+case_id = "W-03-cpcv_ssound"
+source_routine = "cpcv_ssound"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 325.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.5944995901903312
+fields = ["rho", "Cp", "Cv", "ssound"]
+[[cases]]
+case_id = "W-03-alphaV"
+source_routine = "alphaV"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 325.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.5944995901903312
+fields = ["alpha_V"]
+[[cases]]
+case_id = "W-03-cp0_idealgas_joback"
+source_routine = "cp0_idealgas_joback"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 325.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.5944995901903312
+fields = ["Cp0_idealgas"]
+[[cases]]
+case_id = "W-03-pcsaft_Prho"
+source_routine = "pcsaft_Prho"
+species = ["CH4"]
+x = [1.0]
+phase = "vapor"
+T_K = 325.0
+P_Pa = 100000.0
+rho_kg_m3 = 0.5944995901903312
+fields = ["T"]
+[[cases]]
+case_id = "W-04-cpcv_ssound"
+source_routine = "cpcv_ssound"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 275.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.225891647690338
+fields = ["rho", "Cp", "Cv", "ssound"]
+[[cases]]
+case_id = "W-04-alphaV"
+source_routine = "alphaV"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 275.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.225891647690338
+fields = ["alpha_V"]
+[[cases]]
+case_id = "W-04-cp0_idealgas_joback"
+source_routine = "cp0_idealgas_joback"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 275.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.225891647690338
+fields = ["Cp0_idealgas"]
+[[cases]]
+case_id = "W-04-pcsaft_Prho"
+source_routine = "pcsaft_Prho"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 275.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.225891647690338
+fields = ["T"]
+[[cases]]
+case_id = "W-05-cpcv_ssound"
+source_routine = "cpcv_ssound"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 300.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.123429566788721
+fields = ["rho", "Cp", "Cv", "ssound"]
+[[cases]]
+case_id = "W-05-alphaV"
+source_routine = "alphaV"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 300.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.123429566788721
+fields = ["alpha_V"]
+[[cases]]
+case_id = "W-05-cp0_idealgas_joback"
+source_routine = "cp0_idealgas_joback"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 300.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.123429566788721
+fields = ["Cp0_idealgas"]
+[[cases]]
+case_id = "W-05-pcsaft_Prho"
+source_routine = "pcsaft_Prho"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 300.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.123429566788721
+fields = ["T"]
+[[cases]]
+case_id = "W-06-cpcv_ssound"
+source_routine = "cpcv_ssound"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 325.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.036811887852722
+fields = ["rho", "Cp", "Cv", "ssound"]
+[[cases]]
+case_id = "W-06-alphaV"
+source_routine = "alphaV"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 325.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.036811887852722
+fields = ["alpha_V"]
+[[cases]]
+case_id = "W-06-cp0_idealgas_joback"
+source_routine = "cp0_idealgas_joback"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 325.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.036811887852722
+fields = ["Cp0_idealgas"]
+[[cases]]
+case_id = "W-06-pcsaft_Prho"
+source_routine = "pcsaft_Prho"
+species = ["N2"]
+x = [1.0]
+phase = "vapor"
+T_K = 325.0
+P_Pa = 100000.0
+rho_kg_m3 = 1.036811887852722
+fields = ["T"]

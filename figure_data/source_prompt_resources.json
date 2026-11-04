@@ -1,0 +1,242 @@
+[
+  {
+    "model": "Luna 5.6",
+    "basis": "gross_source",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 4.66338333333338,
+    "mean_input_tokens": 82736.2,
+    "mean_output_tokens": 14597.9
+  },
+  {
+    "model": "Luna 5.6",
+    "basis": "gross_source",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 7.777341666666762,
+    "mean_input_tokens": 345013.8,
+    "mean_output_tokens": 22381.3
+  },
+  {
+    "model": "Luna 5.6",
+    "basis": "source_free",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 4.88572666666679,
+    "mean_input_tokens": 68366.9,
+    "mean_output_tokens": 15507.3
+  },
+  {
+    "model": "Luna 5.6",
+    "basis": "source_free",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 7.358688333333121,
+    "mean_input_tokens": 285226.7,
+    "mean_output_tokens": 19439.0
+  },
+  {
+    "model": "Luna 5.6",
+    "basis": "titan_source",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 4.909245000000131,
+    "mean_input_tokens": 179963.1,
+    "mean_output_tokens": 15416.6
+  },
+  {
+    "model": "Luna 5.6",
+    "basis": "titan_source",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 9,
+    "mean_minutes": 7.5881907407407265,
+    "mean_input_tokens": 736096.7,
+    "mean_output_tokens": 21170.7
+  },
+  {
+    "model": "Sol 5.6",
+    "basis": "gross_source",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 4.398278333333292,
+    "mean_input_tokens": 84599.4,
+    "mean_output_tokens": 12223.0
+  },
+  {
+    "model": "Sol 5.6",
+    "basis": "gross_source",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 8.657285000000023,
+    "mean_input_tokens": 872248.1,
+    "mean_output_tokens": 33093.7
+  },
+  {
+    "model": "Sol 5.6",
+    "basis": "source_free",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 4.620363333333322,
+    "mean_input_tokens": 70160.8,
+    "mean_output_tokens": 13106.5
+  },
+  {
+    "model": "Sol 5.6",
+    "basis": "source_free",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 8.402466666666587,
+    "mean_input_tokens": 724902.7,
+    "mean_output_tokens": 30723.9
+  },
+  {
+    "model": "Sol 5.6",
+    "basis": "titan_source",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 5.1629166666668125,
+    "mean_input_tokens": 182119.0,
+    "mean_output_tokens": 13145.0
+  },
+  {
+    "model": "Sol 5.6",
+    "basis": "titan_source",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 9.238543333333363,
+    "mean_input_tokens": 1848777.4,
+    "mean_output_tokens": 36809.3
+  },
+  {
+    "model": "Astra 6",
+    "basis": "gross_source",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 16.91976500000014,
+    "mean_input_tokens": 89452.0,
+    "mean_output_tokens": 22475.7
+  },
+  {
+    "model": "Astra 6",
+    "basis": "gross_source",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 22.751248333333255,
+    "mean_input_tokens": 890182.7,
+    "mean_output_tokens": 57443.5
+  },
+  {
+    "model": "Astra 6",
+    "basis": "source_free",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 13.6350016666666,
+    "mean_input_tokens": 71087.6,
+    "mean_output_tokens": 26714.1
+  },
+  {
+    "model": "Astra 6",
+    "basis": "source_free",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 9,
+    "mean_minutes": 32.50360555555553,
+    "mean_input_tokens": 751445.6,
+    "mean_output_tokens": 45386.6
+  },
+  {
+    "model": "Astra 6",
+    "basis": "titan_source",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 12.696820000000006,
+    "mean_input_tokens": 185139.7,
+    "mean_output_tokens": 21128.0
+  },
+  {
+    "model": "Astra 6",
+    "basis": "titan_source",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 9,
+    "mean_minutes": 24.45966111111085,
+    "mean_input_tokens": 1866400.0,
+    "mean_output_tokens": 52144.3
+  },
+  {
+    "model": "Sol 6.1",
+    "basis": "gross_source",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 14.082448333333595,
+    "mean_input_tokens": 88362.3,
+    "mean_output_tokens": 27560.4
+  },
+  {
+    "model": "Sol 6.1",
+    "basis": "gross_source",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 21.67564666666653,
+    "mean_input_tokens": 912138.0,
+    "mean_output_tokens": 66146.0
+  },
+  {
+    "model": "Sol 6.1",
+    "basis": "source_free",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 13.921899999999829,
+    "mean_input_tokens": 74852.0,
+    "mean_output_tokens": 26333.9
+  },
+  {
+    "model": "Sol 6.1",
+    "basis": "source_free",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 9,
+    "mean_minutes": 22.629572222222514,
+    "mean_input_tokens": 763768.5,
+    "mean_output_tokens": 59173.9
+  },
+  {
+    "model": "Sol 6.1",
+    "basis": "titan_source",
+    "prompt": "single",
+    "trials": 10,
+    "timed": 10,
+    "mean_minutes": 13.186536666666314,
+    "mean_input_tokens": 185097.2,
+    "mean_output_tokens": 23760.9
+  },
+  {
+    "model": "Sol 6.1",
+    "basis": "titan_source",
+    "prompt": "staged",
+    "trials": 10,
+    "timed": 9,
+    "mean_minutes": 21.00601666666658,
+    "mean_input_tokens": 1882156.5,
+    "mean_output_tokens": 56466.5
+  }
+]

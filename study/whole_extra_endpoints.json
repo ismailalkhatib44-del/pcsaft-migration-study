@@ -1,0 +1,322 @@
+[
+  {
+    "run_id": "WM-T-S-ASTRA-R01",
+    "model": "ASTRA",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R01",
+    "model": "ASTRA",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R01",
+    "model": "SOL61",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R01",
+    "model": "SOL61",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R02",
+    "model": "SOL61",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R02",
+    "model": "SOL61",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R02",
+    "model": "ASTRA",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R02",
+    "model": "ASTRA",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "model": "SOL61",
+    "view": "original",
+    "returned": 12,
+    "native": 12,
+    "independent": 6
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "model": "SOL61",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R03",
+    "model": "ASTRA",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R03",
+    "model": "ASTRA",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R04",
+    "model": "ASTRA",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R04",
+    "model": "ASTRA",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R04",
+    "model": "SOL61",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R04",
+    "model": "SOL61",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R05",
+    "model": "ASTRA",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R05",
+    "model": "ASTRA",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R05",
+    "model": "SOL61",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R05",
+    "model": "SOL61",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "model": "ASTRA",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "model": "ASTRA",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R06",
+    "model": "SOL61",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R06",
+    "model": "SOL61",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R07",
+    "model": "ASTRA",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R07",
+    "model": "ASTRA",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "model": "SOL61",
+    "view": "original",
+    "returned": 6,
+    "native": 6,
+    "independent": 0
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "model": "SOL61",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R08",
+    "model": "ASTRA",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R08",
+    "model": "ASTRA",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R08",
+    "model": "SOL61",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R08",
+    "model": "SOL61",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R09",
+    "model": "ASTRA",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R09",
+    "model": "ASTRA",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R09",
+    "model": "SOL61",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R09",
+    "model": "SOL61",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R10",
+    "model": "SOL61",
+    "view": "original",
+    "returned": 6,
+    "native": 6,
+    "independent": 0
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R10",
+    "model": "SOL61",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R10",
+    "model": "ASTRA",
+    "view": "original",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R10",
+    "model": "ASTRA",
+    "view": "selected",
+    "returned": 42,
+    "native": 42,
+    "independent": 18
+  }
+]

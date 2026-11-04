@@ -1,0 +1,25 @@
+probe_id,probe_class,T_K,P_Pa,component_1,component_2,x1,x2,kij,m1,sigma1_A,epsilon1_K,Mw1_g_mol,m2,sigma2_A,epsilon2_K,Mw2_g_mol,pair_id,notes
+CPR-01,off_grid_pure,312.73,3470000,N2,,1,0,0,1.2414,3.2992,89.223,28.0134,0,0,0,0,,Base parameters
+CPR-02,off_grid_pure,337.91,6230000,CH4,,1,0,0,1.0000,3.7039,150.030,16.0425,0,0,0,0,,Base parameters
+CPR-03,off_grid_pure,451.37,4190000,propane,,1,0,0,2.0020,3.6184,208.110,44.0956,0,0,0,0,,Base parameters
+CPR-04,off_grid_pure,576.29,7310000,n-hexane,,1,0,0,3.0576,3.7983,236.770,86.1754,0,0,0,0,,Base parameters
+CPR-05,component_order,311.47,2730000,N2,CH4,0.137,0.863,0.030,1.2414,3.2992,89.223,28.0134,1.0000,3.7039,150.030,16.0425,ORDER-A,Forward order
+CPR-06,component_order,311.47,2730000,CH4,N2,0.863,0.137,0.030,1.0000,3.7039,150.030,16.0425,1.2414,3.2992,89.223,28.0134,ORDER-A,Reversed representation of CPR-05
+CPR-07,component_order,437.29,5670000,CH4,propane,0.318,0.682,0.000,1.0000,3.7039,150.030,16.0425,2.0020,3.6184,208.110,44.0956,ORDER-B,Forward order
+CPR-08,component_order,437.29,5670000,propane,CH4,0.682,0.318,0.000,2.0020,3.6184,208.110,44.0956,1.0000,3.7039,150.030,16.0425,ORDER-B,Reversed representation of CPR-07
+CPR-09,component_order,563.83,3910000,propane,n-hexane,0.227,0.773,0.000,2.0020,3.6184,208.110,44.0956,3.0576,3.7983,236.770,86.1754,ORDER-C,Forward order
+CPR-10,component_order,563.83,3910000,n-hexane,propane,0.773,0.227,0.000,3.0576,3.7983,236.770,86.1754,2.0020,3.6184,208.110,44.0956,ORDER-C,Reversed representation of CPR-09
+CPR-11,dense_root,286.43,11370000,N2,CH4,0.641,0.359,0.030,1.2414,3.2992,89.223,28.0134,1.0000,3.7039,150.030,16.0425,,Dense off-grid root
+CPR-12,dense_root,405.17,9430000,CH4,propane,0.774,0.226,0.000,1.0000,3.7039,150.030,16.0425,2.0020,3.6184,208.110,44.0956,,Dense off-grid root
+CPR-13,parameter_perturbation,319.37,4830000,N2,,1,0,0,1.2500898,3.2992,89.223,28.0134,0,0,0,0,,N2 m increased 0.7 percent
+CPR-14,parameter_perturbation,346.21,7190000,CH4,,1,0,0,1.0000,3.6890844,150.030,16.0425,0,0,0,0,,CH4 sigma decreased 0.4 percent
+CPR-15,parameter_perturbation,468.73,6410000,propane,,1,0,0,2.0020,3.6184,210.39921,44.0956,0,0,0,0,,Propane epsilon increased 1.1 percent
+CPR-16,parameter_perturbation,589.41,8270000,n-hexane,,1,0,0,3.0392544,3.7983,236.770,86.1754,0,0,0,0,,n-hexane m decreased 0.6 percent
+CPR-17,kij_perturbation,305.83,4370000,N2,CH4,0.293,0.707,0.037,1.2414,3.2992,89.223,28.0134,1.0000,3.7039,150.030,16.0425,ORDER-D,N2-CH4 kij increased by 0.007
+CPR-18,kij_perturbation,305.83,4370000,CH4,N2,0.707,0.293,0.037,1.0000,3.7039,150.030,16.0425,1.2414,3.2992,89.223,28.0134,ORDER-D,Reversed representation of CPR-17
+CPR-19,kij_perturbation,431.67,7130000,CH4,propane,0.416,0.584,-0.011,1.0000,3.7039,150.030,16.0425,2.0020,3.6184,208.110,44.0956,ORDER-E,Nonzero negative predictive kij
+CPR-20,kij_perturbation,431.67,7130000,propane,CH4,0.584,0.416,-0.011,2.0020,3.6184,208.110,44.0956,1.0000,3.7039,150.030,16.0425,ORDER-E,Reversed representation of CPR-19
+CPR-21,parameter_and_order,557.93,5290000,propane,n-hexane,0.364,0.636,0.000,2.018016,3.6184,208.110,44.0956,3.0576,3.7983,236.770,86.1754,ORDER-F,Propane m increased 0.8 percent
+CPR-22,parameter_and_order,557.93,5290000,n-hexane,propane,0.636,0.364,0.000,3.0576,3.7983,236.770,86.1754,2.018016,3.6184,208.110,44.0956,ORDER-F,Reversed representation of CPR-21
+CPR-23,parameter_perturbation,291.73,9170000,N2,CH4,0.572,0.428,0.030,1.2414,3.3140464,89.223,28.0134,1.0000,3.7039,150.030,16.0425,,N2 sigma increased 0.45 percent
+CPR-24,parameter_perturbation,412.39,10310000,CH4,propane,0.683,0.317,0.000,1.0000,3.7039,150.030,16.0425,2.0020,3.6184,209.462715,44.0956,,Propane epsilon increased 0.65 percent

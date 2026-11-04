@@ -1,0 +1,504 @@
+{
+  "prompt": [
+    {
+      "model": "Luna 5.6",
+      "prompt": "single",
+      "metric": "initial_public",
+      "value": 10.0,
+      "label": "3/30"
+    },
+    {
+      "model": "Luna 5.6",
+      "prompt": "staged",
+      "metric": "initial_public",
+      "value": 6.666666666666667,
+      "label": "2/30"
+    },
+    {
+      "model": "Sol 5.6",
+      "prompt": "single",
+      "metric": "initial_public",
+      "value": 26.666666666666668,
+      "label": "8/30"
+    },
+    {
+      "model": "Sol 5.6",
+      "prompt": "staged",
+      "metric": "initial_public",
+      "value": 50.0,
+      "label": "15/30"
+    },
+    {
+      "model": "Astra 6",
+      "prompt": "single",
+      "metric": "initial_public",
+      "value": 86.66666666666667,
+      "label": "26/30"
+    },
+    {
+      "model": "Astra 6",
+      "prompt": "staged",
+      "metric": "initial_public",
+      "value": 86.66666666666667,
+      "label": "26/30"
+    },
+    {
+      "model": "Sol 6.1",
+      "prompt": "single",
+      "metric": "initial_public",
+      "value": 76.66666666666667,
+      "label": "23/30"
+    },
+    {
+      "model": "Sol 6.1",
+      "prompt": "staged",
+      "metric": "initial_public",
+      "value": 76.66666666666667,
+      "label": "23/30"
+    },
+    {
+      "model": "Luna 5.6",
+      "prompt": "single",
+      "metric": "vle",
+      "value": 0.0,
+      "label": "0/30"
+    },
+    {
+      "model": "Luna 5.6",
+      "prompt": "staged",
+      "metric": "vle",
+      "value": 3.3333333333333335,
+      "label": "1/30"
+    },
+    {
+      "model": "Sol 5.6",
+      "prompt": "single",
+      "metric": "vle",
+      "value": 30.0,
+      "label": "9/30"
+    },
+    {
+      "model": "Sol 5.6",
+      "prompt": "staged",
+      "metric": "vle",
+      "value": 20.0,
+      "label": "6/30"
+    },
+    {
+      "model": "Astra 6",
+      "prompt": "single",
+      "metric": "vle",
+      "value": 100.0,
+      "label": "30/30"
+    },
+    {
+      "model": "Astra 6",
+      "prompt": "staged",
+      "metric": "vle",
+      "value": 86.66666666666667,
+      "label": "26/30"
+    },
+    {
+      "model": "Sol 6.1",
+      "prompt": "single",
+      "metric": "vle",
+      "value": 96.66666666666667,
+      "label": "29/30"
+    },
+    {
+      "model": "Sol 6.1",
+      "prompt": "staged",
+      "metric": "vle",
+      "value": 93.33333333333333,
+      "label": "28/30"
+    },
+    {
+      "model": "Luna 5.6",
+      "prompt": "single",
+      "metric": "mean_minutes",
+      "value": 4.819451666666767,
+      "label": "4.82 (30/30)"
+    },
+    {
+      "model": "Luna 5.6",
+      "prompt": "staged",
+      "metric": "mean_minutes",
+      "value": 7.574276436781564,
+      "label": "7.57 (29/30)"
+    },
+    {
+      "model": "Sol 5.6",
+      "prompt": "single",
+      "metric": "mean_minutes",
+      "value": 4.727186111111142,
+      "label": "4.73 (30/30)"
+    },
+    {
+      "model": "Sol 5.6",
+      "prompt": "staged",
+      "metric": "mean_minutes",
+      "value": 8.766098333333325,
+      "label": "8.77 (30/30)"
+    },
+    {
+      "model": "Astra 6",
+      "prompt": "single",
+      "metric": "mean_minutes",
+      "value": 14.417195555555583,
+      "label": "14.42 (30/30)"
+    },
+    {
+      "model": "Astra 6",
+      "prompt": "staged",
+      "metric": "mean_minutes",
+      "value": 26.435067261904642,
+      "label": "26.44 (28/30)"
+    },
+    {
+      "model": "Sol 6.1",
+      "prompt": "single",
+      "metric": "mean_minutes",
+      "value": 13.730294999999911,
+      "label": "13.73 (30/30)"
+    },
+    {
+      "model": "Sol 6.1",
+      "prompt": "staged",
+      "metric": "mean_minutes",
+      "value": 21.7670273809524,
+      "label": "21.77 (28/30)"
+    },
+    {
+      "model": "Luna 5.6",
+      "prompt": "single",
+      "metric": "mean_input_tokens",
+      "value": 110.35539999999999,
+      "label": "110.4k"
+    },
+    {
+      "model": "Luna 5.6",
+      "prompt": "staged",
+      "metric": "mean_input_tokens",
+      "value": 455.44573333333335,
+      "label": "455.4k"
+    },
+    {
+      "model": "Sol 5.6",
+      "prompt": "single",
+      "metric": "mean_input_tokens",
+      "value": 112.29306666666666,
+      "label": "112.3k"
+    },
+    {
+      "model": "Sol 5.6",
+      "prompt": "staged",
+      "metric": "mean_input_tokens",
+      "value": 1148.6427333333334,
+      "label": "1,148.6k"
+    },
+    {
+      "model": "Astra 6",
+      "prompt": "single",
+      "metric": "mean_input_tokens",
+      "value": 115.22643333333333,
+      "label": "115.2k"
+    },
+    {
+      "model": "Astra 6",
+      "prompt": "staged",
+      "metric": "mean_input_tokens",
+      "value": 1169.3427666666666,
+      "label": "1,169.3k"
+    },
+    {
+      "model": "Sol 6.1",
+      "prompt": "single",
+      "metric": "mean_input_tokens",
+      "value": 116.10383333333333,
+      "label": "116.1k"
+    },
+    {
+      "model": "Sol 6.1",
+      "prompt": "staged",
+      "metric": "mean_input_tokens",
+      "value": 1186.021,
+      "label": "1,186.0k"
+    }
+  ],
+  "source_values": {
+    "initial_public": [
+      [
+        0.1,
+        0.0,
+        0.2,
+        0.1,
+        0.0,
+        0.1
+      ],
+      [
+        0.1,
+        0.2,
+        0.4,
+        0.7,
+        0.3,
+        0.6
+      ],
+      [
+        0.6,
+        0.7,
+        1.0,
+        0.9,
+        1.0,
+        1.0
+      ],
+      [
+        0.4,
+        0.6,
+        0.9,
+        0.9,
+        1.0,
+        0.8
+      ]
+    ],
+    "vle": [
+      [
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.3,
+        0.0,
+        0.3,
+        0.4,
+        0.3,
+        0.2
+      ],
+      [
+        1.0,
+        0.7,
+        1.0,
+        1.0,
+        1.0,
+        0.9
+      ],
+      [
+        0.9,
+        0.9,
+        1.0,
+        1.0,
+        1.0,
+        0.9
+      ]
+    ],
+    "mean_minutes": [
+      [
+        4.66338333333338,
+        7.777341666666762,
+        4.909245000000131,
+        7.5881907407407265,
+        4.88572666666679,
+        7.358688333333121
+      ],
+      [
+        4.398278333333292,
+        8.657285000000023,
+        5.1629166666668125,
+        9.238543333333363,
+        4.620363333333322,
+        8.402466666666587
+      ],
+      [
+        16.91976500000014,
+        22.751248333333255,
+        12.696820000000006,
+        24.45966111111085,
+        13.6350016666666,
+        32.50360555555553
+      ],
+      [
+        14.082448333333595,
+        21.67564666666653,
+        13.186536666666314,
+        21.00601666666658,
+        13.921899999999829,
+        22.629572222222514
+      ]
+    ],
+    "mean_input_tokens": [
+      [
+        82736.2,
+        345013.8,
+        179963.1,
+        736096.7,
+        68366.9,
+        285226.7
+      ],
+      [
+        84599.4,
+        872248.1,
+        182119.0,
+        1848777.4,
+        70160.8,
+        724902.7
+      ],
+      [
+        89452.0,
+        890182.7,
+        185139.7,
+        1866400.0,
+        71087.6,
+        751445.6
+      ],
+      [
+        88362.3,
+        912138.0,
+        185097.2,
+        1882156.5,
+        74852.0,
+        763768.5
+      ]
+    ]
+  },
+  "source_labels": {
+    "initial_public": [
+      [
+        "1/10",
+        "0/10",
+        "2/10",
+        "1/10",
+        "0/10",
+        "1/10"
+      ],
+      [
+        "1/10",
+        "2/10",
+        "4/10",
+        "7/10",
+        "3/10",
+        "6/10"
+      ],
+      [
+        "6/10",
+        "7/10",
+        "10/10",
+        "9/10",
+        "10/10",
+        "10/10"
+      ],
+      [
+        "4/10",
+        "6/10",
+        "9/10",
+        "9/10",
+        "10/10",
+        "8/10"
+      ]
+    ],
+    "vle": [
+      [
+        "0/10",
+        "1/10",
+        "0/10",
+        "0/10",
+        "0/10",
+        "0/10"
+      ],
+      [
+        "3/10",
+        "0/10",
+        "3/10",
+        "4/10",
+        "3/10",
+        "2/10"
+      ],
+      [
+        "10/10",
+        "7/10",
+        "10/10",
+        "10/10",
+        "10/10",
+        "9/10"
+      ],
+      [
+        "9/10",
+        "9/10",
+        "10/10",
+        "10/10",
+        "10/10",
+        "9/10"
+      ]
+    ],
+    "mean_minutes": [
+      [
+        "4.7 min\n10/10 recorded",
+        "7.8 min\n10/10 recorded",
+        "4.9 min\n10/10 recorded",
+        "7.6 min\n9/10 recorded",
+        "4.9 min\n10/10 recorded",
+        "7.4 min\n10/10 recorded"
+      ],
+      [
+        "4.4 min\n10/10 recorded",
+        "8.7 min\n10/10 recorded",
+        "5.2 min\n10/10 recorded",
+        "9.2 min\n10/10 recorded",
+        "4.6 min\n10/10 recorded",
+        "8.4 min\n10/10 recorded"
+      ],
+      [
+        "16.9 min\n10/10 recorded",
+        "22.8 min\n10/10 recorded",
+        "12.7 min\n10/10 recorded",
+        "24.5 min\n9/10 recorded",
+        "13.6 min\n10/10 recorded",
+        "32.5 min\n9/10 recorded"
+      ],
+      [
+        "14.1 min\n10/10 recorded",
+        "21.7 min\n10/10 recorded",
+        "13.2 min\n10/10 recorded",
+        "21.0 min\n9/10 recorded",
+        "13.9 min\n10/10 recorded",
+        "22.6 min\n9/10 recorded"
+      ]
+    ],
+    "mean_input_tokens": [
+      [
+        "82.7k",
+        "345.0k",
+        "180.0k",
+        "736.1k",
+        "68.4k",
+        "285.2k"
+      ],
+      [
+        "84.6k",
+        "872.2k",
+        "182.1k",
+        "1,848.8k",
+        "70.2k",
+        "724.9k"
+      ],
+      [
+        "89.5k",
+        "890.2k",
+        "185.1k",
+        "1,866.4k",
+        "71.1k",
+        "751.4k"
+      ],
+      [
+        "88.4k",
+        "912.1k",
+        "185.1k",
+        "1,882.2k",
+        "74.9k",
+        "763.8k"
+      ]
+    ]
+  }
+}

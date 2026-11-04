@@ -1,0 +1,66 @@
+{
+  "stats": {
+    "Luna 5.6": {
+      "initial_public": 5,
+      "public": 38,
+      "joint": 34,
+      "vle": 1,
+      "points": 473
+    },
+    "Sol 5.6": {
+      "initial_public": 23,
+      "public": 60,
+      "joint": 60,
+      "vle": 15,
+      "points": 1664
+    },
+    "Astra 6": {
+      "initial_public": 52,
+      "public": 60,
+      "joint": 60,
+      "vle": 56,
+      "points": 1972
+    },
+    "Sol 6.1": {
+      "initial_public": 46,
+      "public": 60,
+      "joint": 60,
+      "vle": 57,
+      "points": 1968
+    }
+  },
+  "trajectories": {
+    "Luna 5.6": [
+      5,
+      14,
+      23,
+      28,
+      35,
+      38
+    ],
+    "Sol 5.6": [
+      23,
+      49,
+      60,
+      60,
+      60,
+      60
+    ],
+    "Astra 6": [
+      52,
+      60,
+      60,
+      60,
+      60,
+      60
+    ],
+    "Sol 6.1": [
+      46,
+      60,
+      60,
+      60,
+      60,
+      60
+    ]
+  }
+}

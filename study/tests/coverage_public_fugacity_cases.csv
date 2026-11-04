@@ -1,0 +1,7 @@
+case_id,system,T_C,P_bar,x_component_1,component_1,component_2,kij,purpose
+PUB-09,binary,25,20,0.50,N2,CH4,0.030,Low-pressure mixture calculation
+PUB-10,binary,25,80,0.25,N2,CH4,0.030,Dense mixture; component 1 lean
+PUB-11,binary,25,80,0.50,N2,CH4,0.030,Dense equimolar mixture
+PUB-12,binary,25,80,0.75,N2,CH4,0.030,Dense mixture; component 1 rich
+PUB-13,binary,150,20,0.50,CH4,propane,0.000,Low-pressure mixture calculation
+PUB-14,binary,150,80,0.25,CH4,propane,0.000,Dense mixture; component 1 lean

@@ -1,0 +1,164 @@
+[
+  {
+    "model": "Sol 5.6",
+    "base": "gross_source",
+    "gate": "original",
+    "trials": 10,
+    "complete": 2,
+    "passing_states": 254,
+    "expected_states": 330
+  },
+  {
+    "model": "Sol 5.6",
+    "base": "gross_source",
+    "gate": "augmented",
+    "trials": 10,
+    "complete": 7,
+    "passing_states": 327,
+    "expected_states": 330
+  },
+  {
+    "model": "Sol 5.6",
+    "base": "titan_source",
+    "gate": "original",
+    "trials": 10,
+    "complete": 1,
+    "passing_states": 234,
+    "expected_states": 330
+  },
+  {
+    "model": "Sol 5.6",
+    "base": "titan_source",
+    "gate": "augmented",
+    "trials": 10,
+    "complete": 5,
+    "passing_states": 323,
+    "expected_states": 330
+  },
+  {
+    "model": "Sol 5.6",
+    "base": "source_free",
+    "gate": "original",
+    "trials": 10,
+    "complete": 2,
+    "passing_states": 275,
+    "expected_states": 330
+  },
+  {
+    "model": "Sol 5.6",
+    "base": "source_free",
+    "gate": "augmented",
+    "trials": 10,
+    "complete": 5,
+    "passing_states": 261,
+    "expected_states": 330
+  },
+  {
+    "model": "Astra 6",
+    "base": "gross_source",
+    "gate": "original",
+    "trials": 10,
+    "complete": 10,
+    "passing_states": 330,
+    "expected_states": 330
+  },
+  {
+    "model": "Astra 6",
+    "base": "gross_source",
+    "gate": "augmented",
+    "trials": 10,
+    "complete": 10,
+    "passing_states": 330,
+    "expected_states": 330
+  },
+  {
+    "model": "Astra 6",
+    "base": "titan_source",
+    "gate": "original",
+    "trials": 10,
+    "complete": 10,
+    "passing_states": 330,
+    "expected_states": 330
+  },
+  {
+    "model": "Astra 6",
+    "base": "titan_source",
+    "gate": "augmented",
+    "trials": 10,
+    "complete": 10,
+    "passing_states": 330,
+    "expected_states": 330
+  },
+  {
+    "model": "Astra 6",
+    "base": "source_free",
+    "gate": "original",
+    "trials": 10,
+    "complete": 9,
+    "passing_states": 323,
+    "expected_states": 330
+  },
+  {
+    "model": "Astra 6",
+    "base": "source_free",
+    "gate": "augmented",
+    "trials": 10,
+    "complete": 9,
+    "passing_states": 329,
+    "expected_states": 330
+  },
+  {
+    "model": "Sol 6.1",
+    "base": "gross_source",
+    "gate": "original",
+    "trials": 10,
+    "complete": 9,
+    "passing_states": 323,
+    "expected_states": 330
+  },
+  {
+    "model": "Sol 6.1",
+    "base": "gross_source",
+    "gate": "augmented",
+    "trials": 10,
+    "complete": 10,
+    "passing_states": 330,
+    "expected_states": 330
+  },
+  {
+    "model": "Sol 6.1",
+    "base": "titan_source",
+    "gate": "original",
+    "trials": 10,
+    "complete": 10,
+    "passing_states": 330,
+    "expected_states": 330
+  },
+  {
+    "model": "Sol 6.1",
+    "base": "titan_source",
+    "gate": "augmented",
+    "trials": 10,
+    "complete": 9,
+    "passing_states": 329,
+    "expected_states": 330
+  },
+  {
+    "model": "Sol 6.1",
+    "base": "source_free",
+    "gate": "original",
+    "trials": 10,
+    "complete": 10,
+    "passing_states": 330,
+    "expected_states": 330
+  },
+  {
+    "model": "Sol 6.1",
+    "base": "source_free",
+    "gate": "augmented",
+    "trials": 10,
+    "complete": 9,
+    "passing_states": 329,
+    "expected_states": 330
+  }
+]

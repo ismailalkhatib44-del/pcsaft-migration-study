@@ -1,0 +1,298 @@
+[
+  {
+    "routine": "extract_species_prop",
+    "source_line": 109,
+    "source_status": "present",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "changed": 7,
+        "implemented": 3
+      },
+      "SOL61": {
+        "implemented": 10
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  },
+  {
+    "routine": "Zandmu_pcsaft_PT",
+    "source_line": 218,
+    "source_status": "present",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "changed": 8,
+        "implemented": 2
+      },
+      "SOL61": {
+        "implemented": 5,
+        "changed": 5
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  },
+  {
+    "routine": "Zandmu_pcsaft_Prho",
+    "source_line": 400,
+    "source_status": "present",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "changed": 8,
+        "implemented": 2
+      },
+      "SOL61": {
+        "implemented": 5,
+        "changed": 5
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  },
+  {
+    "routine": "read_database_pcsaft",
+    "source_line": 519,
+    "source_status": "present",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "changed": 8,
+        "implemented": 2
+      },
+      "SOL61": {
+        "implemented": 5,
+        "changed": 5
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  },
+  {
+    "routine": "P_pcsaft_rho",
+    "source_line": 698,
+    "source_status": "present",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "implemented": 8,
+        "changed": 2
+      },
+      "SOL61": {
+        "implemented": 9,
+        "changed": 1
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  },
+  {
+    "routine": "P_pcsaft_eta",
+    "source_line": 1195,
+    "source_status": "present",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "implemented": 8,
+        "changed": 2
+      },
+      "SOL61": {
+        "implemented": 9,
+        "changed": 1
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  },
+  {
+    "routine": "pcsaft_rhoT",
+    "source_line": 1687,
+    "source_status": "present",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "implemented": 7,
+        "changed": 3
+      },
+      "SOL61": {
+        "implemented": 9,
+        "changed": 1
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  },
+  {
+    "routine": "pcsaft_PT",
+    "source_line": 1953,
+    "source_status": "present",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "changed": 7,
+        "implemented": 3
+      },
+      "SOL61": {
+        "implemented": 8,
+        "changed": 2
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  },
+  {
+    "routine": "pcsaft_Prho",
+    "source_line": 2231,
+    "source_status": "present",
+    "numerical_coverage": "6 pure CH4/N2 vapor states",
+    "targeted_retention": "No recognizable dedicated implementation in audited 20 lineages",
+    "whole_declarations": {
+      "ASTRA": {
+        "changed": 8,
+        "implemented": 2
+      },
+      "SOL61": {
+        "implemented": 5,
+        "changed": 5
+      }
+    },
+    "native_selected": "20/20 artifacts, all fields pass",
+    "independent_selected": "20/20"
+  },
+  {
+    "routine": "alphaV",
+    "source_line": 2480,
+    "source_status": "present",
+    "numerical_coverage": "6 pure CH4/N2 vapor states",
+    "targeted_retention": "No recognizable dedicated implementation in audited 20 lineages",
+    "whole_declarations": {
+      "ASTRA": {
+        "implemented": 9,
+        "changed": 1
+      },
+      "SOL61": {
+        "implemented": 10
+      }
+    },
+    "native_selected": "20/20 artifacts, all fields pass",
+    "independent_selected": "20/20"
+  },
+  {
+    "routine": "cp_solid",
+    "source_line": 2599,
+    "source_status": "present",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "changed": 7,
+        "implemented": 3
+      },
+      "SOL61": {
+        "implemented": 6,
+        "changed": 4
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  },
+  {
+    "routine": "cpcv_ssound",
+    "source_line": 2964,
+    "source_status": "present",
+    "numerical_coverage": "6 pure CH4/N2 vapor states",
+    "targeted_retention": "No recognizable dedicated implementation in audited 20 lineages",
+    "whole_declarations": {
+      "ASTRA": {
+        "implemented": 8,
+        "changed": 2
+      },
+      "SOL61": {
+        "implemented": 9,
+        "changed": 1
+      }
+    },
+    "native_selected": "20/20 artifacts, all fields pass",
+    "independent_selected": "rho passes; Cp/Cv/sound fail under independent ideal Cp"
+  },
+  {
+    "routine": "cp0_idealgas_joback",
+    "source_line": 3148,
+    "source_status": "present",
+    "numerical_coverage": "6 pure CH4/N2 vapor states",
+    "targeted_retention": "No recognizable dedicated implementation in audited 20 lineages",
+    "whole_declarations": {
+      "ASTRA": {
+        "implemented": 10
+      },
+      "SOL61": {
+        "implemented": 10
+      }
+    },
+    "native_selected": "20/20 artifacts, all fields pass",
+    "independent_selected": "0/20 under independent ideal Cp"
+  },
+  {
+    "routine": "univ_cst",
+    "source_line": 3571,
+    "source_status": "present",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "implemented": 10
+      },
+      "SOL61": {
+        "implemented": 10
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  },
+  {
+    "routine": "association_terms",
+    "source_line": 3635,
+    "source_status": "unfinished",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "unsupported": 10
+      },
+      "SOL61": {
+        "unsupported": 10
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  },
+  {
+    "routine": "intext_linear",
+    "source_line": 3762,
+    "source_status": "present",
+    "numerical_coverage": "Inventory only; common-contract analogues evaluated separately",
+    "targeted_retention": "Not established by this extra-capability audit",
+    "whole_declarations": {
+      "ASTRA": {
+        "changed": 8,
+        "implemented": 2
+      },
+      "SOL61": {
+        "implemented": 5,
+        "changed": 5
+      }
+    },
+    "native_selected": "Not numerically certified",
+    "independent_selected": "Not numerically certified"
+  }
+]

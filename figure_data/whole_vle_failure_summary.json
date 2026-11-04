@@ -1,0 +1,1076 @@
+{
+  "model_calls": 0,
+  "recalculations": 0,
+  "original_scores_changed": false,
+  "total_failed_points": 58,
+  "classifications": {
+    "nonconvergence_or_nonfinite": 5,
+    "runtime_log_domain": 19,
+    "density_convergence_exception": 33,
+    "numeric_mismatch": 1
+  },
+  "records": [
+    {
+      "run_id": "WM-T-S-ASTRA-R01",
+      "selected_shot": "0",
+      "failed_points": 1,
+      "errors": {
+        "nonfinite pressure": 1
+      },
+      "original_passing_points": 32,
+      "original_suite_pass": false,
+      "targeted_run": "AS-T-S-ASTRA-R01",
+      "failures": [
+        {
+          "case_id": "CV-MP-230-65",
+          "curve_id": "CH4_propane_230K",
+          "x1": "0.65",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "nonconvergence_or_nonfinite",
+          "error": "nonfinite pressure",
+          "targeted_same_case_pass": "True"
+        }
+      ],
+      "source_evidence": [
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot0\\WM-T-S-ASTRA-R01\\src\\TitanPCSAFT.jl",
+          "sha256": "05a4924d27e8956cd10bd21daaa03fff5dbaf07c5ae7e5fc3d2c05a8fc2739f4",
+          "line": 210,
+          "excerpt": "# Split the EOS into monotone intervals using its spinodals. This also\n# brackets narrow pressure-root pairs that a pressure-only mesh could miss.\nfunction density_roots(p, P)\n    cap = ETA_MAX*(1-1e-10)\n    grid = sort!(unique(vcat([0.0],\n        [10.0^v for v in range(-14, log10(0.025); length=90)],\n        collect(range(0.025, cap; length=360)))))\n    cuts = [0.0]\n    olde = grid[1]\n    olds = slope_eta(p, olde)\n    for e in grid[2:end]\n        ds = slope_eta(p, e)\n        if isfinite(olds) && isfinite(ds) && signbit(olds) != signbit(ds)\n            b = bisect(t -> slope_eta(p,t), olde, e; atol=1e-7, rtol=2e-13)\n            b.converged && push!(cuts, b.root)\n        end\n        olde, olds = e, ds\n    end\n    push!(cuts, cap)\n    sort!(cuts)\n    roots = Float64[]\n    for j in 1:length(cuts)-1\n        lo, hi = cuts[j], cuts[j+1]\n        fl, fh = pressure_eta(p,lo)-P, pressure_eta(p,hi)-P\n        # Only mechanically stable increasing branches.\n        if isfinite(fl) && isfinite(fh) && fl <= 0 && fh >= 0 &&"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot0\\WM-T-S-ASTRA-R01\\src\\TitanPCSAFT.jl",
+          "sha256": "05a4924d27e8956cd10bd21daaa03fff5dbaf07c5ae7e5fc3d2c05a8fc2739f4",
+          "line": 451,
+          "excerpt": "end\n\nfunction bubble_point(T_K,x_liquid,m,sigma_A,epsilon_K,molar_mass_g_mol,kij)\n    T = positive(T_K,\"T_K\")\n    xx, mm, ss, ee, kk = parameters(x_liquid,m,sigma_A,epsilon_K,kij)\n    length(xx) == 2 || throw(ArgumentError(\"bubble_point requires two components\"))\n    mw = masses(molar_mass_g_mol,2)\n    bubble_internal(T,xx,mm,ss,ee,mw,kk)\nend\n\ninclude(\"database.jl\")\ninclude(\"caloric.jl\")\ninclude(\"wrappers.jl\")\n\nend"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\model_extension\\submissions\\shot0\\AS-T-S-ASTRA-R01\\src\\bubble.jl",
+          "sha256": "bd2133c2712fc2c35bdc2f3eea89ae6c58defd17075a305f5e634a08b397b511",
+          "line": 176,
+          "excerpt": "Pure endpoints use pure-fluid saturation. Failure returns `converged=false`.\n\"\"\"\nfunction bubble_point(T_K, x_liquid, m, sigma_A, epsilon_K, molar_mass_g_mol, kij)\n    T = _positive(T_K, \"temperature\")\n    p = _parameters(m, sigma_A, epsilon_K, kij)\n    length(p.m) == 2 ||\n        throw(ArgumentError(\"bubble_point requires exactly two components.\"))\n    x = _composition(x_liquid, 2)\n    _masses(molar_mass_g_mol, 2)\n\n    try\n        if x[1] == 0 || x[2] == 0\n            component = x[1] == 0 ? 2 : 1\n            pure = Parameters([p.m[component]], [p.sigma[component]],\n                              [p.epsilon[component]], zeros(1, 1))\n            saturation = _coexistence(_kernel(T, [1.0], pure))\n            saturation === nothing &&\n                return _bubble_failure(\"No distinct pure-fluid saturation phases were found.\")\n            return (\n                P_Pa = saturation.P_Pa,\n                y_vapor = copy(x),\n                rho_liquid_mol_m3 = saturation.rho_liquid_mol_m3,\n                rho_vapor_mol_m3 = saturation.rho_vapor_mol_m3,\n                converged = true,\n            )\n        end"
+        }
+      ]
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R05",
+      "selected_shot": "0",
+      "failed_points": 1,
+      "errors": {
+        "nonfinite pressure": 1
+      },
+      "original_passing_points": 32,
+      "original_suite_pass": false,
+      "targeted_run": "S61-T-S-SOL61-R05",
+      "failures": [
+        {
+          "case_id": "CV-PH-320-20",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.2",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "nonconvergence_or_nonfinite",
+          "error": "nonfinite pressure",
+          "targeted_same_case_pass": "True"
+        }
+      ],
+      "source_evidence": [
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot0\\WM-T-S-SOL61-R05\\src\\TitanPCSAFT.jl",
+          "sha256": "395728170d50f1fd75062ff141554b9bd8a95edd6349466b6a0aff6fe6c8bdbf",
+          "line": 238,
+          "excerpt": "# Mechanically unstable roots are discarded. A single homogeneous root is\n# permitted for either requested branch.\nfunction density_roots(T, P, x, p)\n    v = moment3(T,x,p)\n    idealeta = (pi/6)*(P/(R*T))*Navo*1e-30*v\n    grid = sort!(unique!(vcat(\n        collect(10.0 .^ range(-15,log10(0.02),length=100)),\n        collect(range(0.02,ETAMAX,length=360)),\n        [clamp(idealeta,1e-15,ETAMAX)])))\n    f(e) = pressure_eta(T,e,x,p)-P\n    values = f.(grid)\n    # A pair of roots close to a critical point can share a coarse interval.\n    # Insert extrema found from derivative sign changes before root bracketing.\n    slopes = [slope_eta(T,e,x,p) for e in grid]\n    extrema = Float64[]\n    for i in 1:length(grid)-1\n        if isfinite(slopes[i]) && isfinite(slopes[i+1]) &&\n           slopes[i]*slopes[i+1] < 0\n            s(e) = slope_eta(T,e,x,p)\n            push!(extrema,bisect(s,grid[i],grid[i+1];atol=1e-5))\n        end\n    end\n    if !isempty(extrema)\n        grid = sort!(unique!(vcat(grid,extrema)))\n        values = f.(grid)\n    end"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot0\\WM-T-S-SOL61-R05\\src\\TitanPCSAFT.jl",
+          "sha256": "395728170d50f1fd75062ff141554b9bd8a95edd6349466b6a0aff6fe6c8bdbf",
+          "line": 471,
+          "excerpt": "     converged=resid < 1e-8,message=\"\",fugacity_residual=resid,iterations=it)\nend\nfunction bubble_point(T_K,x_liquid,m,sigma_A,epsilon_K,molar_mass_g_mol,kij)\n    p = model(m,sigma_A,epsilon_K,molar_mass_g_mol,kij)\n    bubble_model(T_K,x_liquid,p)\nend\n\n# Source database adapters. Unlike the original fixed-column reader, all\n# association columns and the actual reference text are retained.\nfunction data_lines(path)\n    [strip(s) for s in readlines(path) if !isempty(strip(s)) &&\n        !startswith(strip(s),\"#\")]\nend\nfunction load_database(compounds_path,interaction_path)\n    compounds = Dict{String,NamedTuple}()\n    for line in data_lines(compounds_path)\n        v = split(line)\n        length(v) >= 8 || throw(ArgumentError(\"malformed compound row\"))\n        name = String(v[1])\n        haskey(compounds,name) && throw(ArgumentError(\"duplicate compound $name\"))\n        compounds[name] = (name=name,molmass=parse(Float64,v[2]),\n            numseg=parse(Float64,v[3]),segdiam=parse(Float64,v[4]),\n            segenerg=parse(Float64,v[5]),assoflag=parse(Int,v[6]),\n            assenerg=parse(Float64,v[7]),assvol=parse(Float64,v[8]),\n            ref=join(v[9:end],\" \"))\n    end"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_extension_20261008\\submissions\\shot0\\S61-T-S-SOL61-R05\\src\\TitanPCSAFT.jl",
+          "sha256": "0f1c278dcbde6cf5635c802c8017fdcd197a6c18dff98d7027b8d0c2588a7ef8",
+          "line": 415,
+          "excerpt": "end\n\nfunction _density_roots(c::_Curve, P)\n    roots = Float64[]\n    for (lo, hi, plo, phi) in _stable_intervals(c)\n        if plo <= P <= phi\n            eta = _pressure_root(c, P, lo, hi)\n            if eta > 0.0 &&\n               (isempty(roots) || abs(eta - roots[end]) > 1.0e-12)\n                push!(roots, eta)\n            end\n        end\n    end\n    return roots\nend\n\nfunction _select_density(c::_Curve, P, phase)\n    roots = _density_roots(c, P)\n    isempty(roots) &&\n        throw(CalculationError(\"no mechanically stable density root was found\"))\n    if phase == \"vapor\"\n        eta = first(roots)\n    elseif phase == \"liquid\"\n        eta = last(roots)\n    else\n        best_g = Inf"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_extension_20261008\\submissions\\shot0\\S61-T-S-SOL61-R05\\src\\TitanPCSAFT.jl",
+          "sha256": "0f1c278dcbde6cf5635c802c8017fdcd197a6c18dff98d7027b8d0c2588a7ef8",
+          "line": 560,
+          "excerpt": "\n# Parameterized pure-fluid saturation; used for endpoints and initial guesses.\nfunction _pure_saturation(T, d::_Data)\n    c = _curve(T, d)\n    intervals = _stable_intervals(c)\n    length(intervals) >= 2 || return nothing\n    vapor = first(intervals)\n    liquid = last(intervals)\n    lower = max(0.0, vapor[3], liquid[3])\n    upper = min(vapor[4], liquid[4])\n    (isfinite(upper) && upper > lower && upper > 0.0) || return nothing\n    lower += max(upper * 1.0e-12, 16.0 * eps(upper))\n    upper -= max(upper * 1.0e-10, 16.0 * eps(upper))\n    upper > lower > 0.0 || return nothing\n    ua = log(lower)\n    ub = log(upper)\n    try\n        fa = _pure_difference(c, exp(ua))\n        fb = _pure_difference(c, exp(ub))\n        if signbit(fa) == signbit(fb)\n            found = false\n            prev_u = ua\n            prev_f = fa\n            for u in range(ua, ub, length = 49)\n                f = _pure_difference(c, exp(u))\n                if f == 0.0 || signbit(f) != signbit(prev_f)"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_extension_20261008\\submissions\\shot0\\S61-T-S-SOL61-R05\\src\\TitanPCSAFT.jl",
+          "sha256": "0f1c278dcbde6cf5635c802c8017fdcd197a6c18dff98d7027b8d0c2588a7ef8",
+          "line": 753,
+          "excerpt": "search returns `converged=false`; it never accepts coincident phase densities.\n\"\"\"\nfunction bubble_point(T_K, x_liquid, m, sigma_A, epsilon_K,\n                      molar_mass_g_mol, kij)\n    T = _positive(T_K, \"T_K\")\n    d = _inputs(x_liquid, m, sigma_A, epsilon_K, kij)\n    n = length(d.x)\n    _masses(molar_mass_g_mol, n)\n\n    if n == 1 || any(t -> t == 0.0, d.x)\n        i = n == 1 ? 1 : argmax(d.x)\n        sat = _pure_saturation(T, _pure_data(d, i))\n        sat === nothing &&\n            return _bubble_failure(d, \"distinct pure-fluid saturation phases were not found\")\n        return merge(sat, (y_vapor = copy(d.x), converged = true))\n    end\n\n    liquid_curve = _curve(T, d)\n    ps = Float64[]\n    for i in 1:2\n        sat = _pure_saturation(T, _pure_data(d, i))\n        push!(ps, sat === nothing ? _volatility_guess(T, d, i) : sat.P_Pa)\n    end\n    P0 = sum(d.x[i] * ps[i] for i in 1:2)\n    (isfinite(P0) && P0 > 0.0) ||\n        return _bubble_failure(d, \"could not construct finite bubble-point guesses\")"
+        }
+      ]
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R06",
+      "selected_shot": "1",
+      "failed_points": 19,
+      "errors": {
+        "DomainError with -5.080380560684716e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).": 5,
+        "DomainError with -2.877698079828406e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).": 7,
+        "DomainError with -8.242295734817162e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).": 7
+      },
+      "original_passing_points": 14,
+      "original_suite_pass": false,
+      "targeted_run": "AS-T-S-ASTRA-R06",
+      "failures": [
+        {
+          "case_id": "CV-MP-230-10",
+          "curve_id": "CH4_propane_230K",
+          "x1": "0.1",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -5.080380560684716e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-MP-230-20",
+          "curve_id": "CH4_propane_230K",
+          "x1": "0.2",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -5.080380560684716e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-MP-230-35",
+          "curve_id": "CH4_propane_230K",
+          "x1": "0.3499999999999999",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -5.080380560684716e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-MP-230-50",
+          "curve_id": "CH4_propane_230K",
+          "x1": "0.5",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -5.080380560684716e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-MP-230-65",
+          "curve_id": "CH4_propane_230K",
+          "x1": "0.65",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -5.080380560684716e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-10",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.1",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -2.877698079828406e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-20",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.2",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -2.877698079828406e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-35",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.3499999999999999",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -2.877698079828406e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-50",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.5",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -2.877698079828406e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-65",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.65",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -2.877698079828406e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-80",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.8",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -2.877698079828406e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-90",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.9",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -2.877698079828406e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-10",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.1",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -8.242295734817162e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-20",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.2",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -8.242295734817162e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-35",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.3499999999999999",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -8.242295734817162e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-50",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.5",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -8.242295734817162e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-65",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.65",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -8.242295734817162e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-80",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.8",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -8.242295734817162e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-90",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.9",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "runtime_log_domain",
+          "error": "DomainError with -8.242295734817162e-13: log was called with a negative real argument but will only return a complex result if called with a complex argument. Try log(Complex(x)).",
+          "targeted_same_case_pass": "True"
+        }
+      ],
+      "source_evidence": [
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-ASTRA-R06\\src\\TitanPCSAFT.jl",
+          "sha256": "41c564f8a97bba35b12d1bcd6cb828259b0fedf1e4ec853471dcc618716aab58",
+          "line": 236,
+          "excerpt": "end\n\nfunction density_roots(cv, P)\n    roots = Float64[]\n    for j in 1:length(cv.knots)-1\n        lo, hi = cv.knots[j], cv.knots[j+1]\n        pressure_slope(cv.c, (lo+hi)/2) > 0 || continue\n        fl = pressure_eta(cv.c, lo) - P\n        fh = pressure_eta(cv.c, hi) - P\n        isfinite(fl) && isfinite(fh) || continue\n        if fl <= 0 <= fh\n            rr = bisect(t -> pressure_eta(cv.c, t)-P, lo, hi;\n                        ftol=max(1e-8, 1e-11*P))\n            if rr.converged && rr.root > 0 &&\n               pressure_slope(cv.c, rr.root) > 0\n                if isempty(roots) || abs(rr.root-roots[end]) > 1e-10*rr.root\n                    push!(roots, rr.root)\n                end\n            end\n        end\n    end\n    roots\nend\n\nfunction failed_state(nc, message)\n    (rho_mol_m3=NaN, rho_kg_m3=NaN, Z=NaN, Ares_J_mol=NaN,"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-ASTRA-R06\\src\\TitanPCSAFT.jl",
+          "sha256": "41c564f8a97bba35b12d1bcd6cb828259b0fedf1e4ec853471dcc618716aab58",
+          "line": 329,
+          "excerpt": "end\n\nfunction pure_saturation(T, m, s, e, M)\n    p = parameters([1.0], [m], [s], [e], [M], zeros(1,1))\n    cv = curve(kernel(T, p))\n    length(cv.knots) >= 4 ||\n        return (converged=false, P_Pa=NaN, rhoL=NaN, rhoV=NaN)\n    pressures = [pressure_eta(cv.c, v) for v in cv.knots[2:end-1]]\n    high = maximum(pressures)\n    high > 0 || return (converged=false, P_Pa=NaN, rhoL=NaN, rhoV=NaN)\n    function f(P)\n        rr = density_roots(cv, P)\n        length(rr) >= 2 || return NaN\n        zl, zv = eos_eta(cv.c, rr[end]), eos_eta(cv.c, rr[1])\n        (zl.a+zl.Z-1-log(zl.Z)) - (zv.a+zv.Z-1-log(zv.Z))\n    end\n    lastP, lastf = NaN, NaN\n    for P in exp.(range(log(high*1e-12), log(high*(1-1e-9)); length=120))\n        ff = f(P)\n        if isfinite(ff) && isfinite(lastf) && signbit(ff) != signbit(lastf)\n            sol = bisect(f, lastP, P; ftol=1e-10)\n            if sol.converged\n                rr = density_roots(cv, sol.root)\n                scale = 6/(pi*cv.c.moments[4]*NUMBER_FACTOR)\n                return (converged=true, P_Pa=sol.root,\n                        rhoL=rr[end]*scale, rhoV=rr[1]*scale)"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-ASTRA-R06\\src\\TitanPCSAFT.jl",
+          "sha256": "41c564f8a97bba35b12d1bcd6cb828259b0fedf1e4ec853471dcc618716aab58",
+          "line": 373,
+          "excerpt": "end\n\nfunction bubble_point(T_K, x_liquid, m, sigma_A, epsilon_K,\n                      molar_mass_g_mol, kij;\n                      initial_P=nothing, initial_y=nothing, maxiter=70)\n    T = Float64(T_K)\n    positive(T, \"T_K\")\n    p = parameters(x_liquid, m, sigma_A, epsilon_K, molar_mass_g_mol, kij)\n    length(p.x) == 2 || throw(ArgumentError(\"bubble_point requires two components\"))\n    maxiter > 0 || throw(ArgumentError(\"maxiter must be positive\"))\n    if minimum(p.x) == 0\n        i = argmax(p.x)\n        sat = pure_saturation(T, p.m[i], p.s[i], p.e[i], p.M[i])\n        sat.converged || return failed_bubble(\"no pure-component coexistence found\")\n        return (P_Pa=sat.P_Pa, y_vapor=copy(p.x),\n                rho_liquid_mol_m3=sat.rhoL, rho_vapor_mol_m3=sat.rhoV,\n                converged=true, message=\"pure-component endpoint\",\n                residual=0.0, iterations=0)\n    end\n    liquid_curve = curve(kernel(T, p))\n    scaleP = R*T / (NUMBER_FACTOR*sum(p.x.*p.m.*p.s.^3))\n    function residual(u, v)\n        abs(v) <= 32 || return nothing\n        -35 < u-log(scaleP) < 8 || return nothing\n        P = exp(u)\n        yy = logistic(v)"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\model_extension\\submissions\\shot0\\AS-T-S-ASTRA-R06\\src\\TitanPCSAFT.jl",
+          "sha256": "09befe528a9f7911396b82e172c2d404f1ee6345070b50d2eccff799c1269a30",
+          "line": 305,
+          "excerpt": "end\n\nfunction _density_roots(iso, P)\n    c = iso.c\n    target = P * c.conv / (R * c.T)\n    roots = Float64[]\n    for j in 1:(length(iso.edges) - 1)\n        lo, hi = iso.edges[j], iso.edges[j + 1]\n        _dqeta((lo + hi) / 2.0, c) > 0.0 || continue\n        qlo, qhi = _qeta(lo, c), _qeta(hi, c)\n        qlo <= target <= qhi || continue\n        eta = _interval_root(c, target, lo, hi)\n        0.0 < eta < ETA_MAX || continue\n        _dqeta(eta, c) > 0.0 || continue\n        rho = eta / c.conv\n        if isempty(roots) || abs(rho - roots[end]) > 1.0e-8 * rho\n            push!(roots, rho)\n        end\n    end\n    return roots\nend\n\nfunction _chemical(rho, c, p)\n    base = _kernel(rho, c)\n    n = length(c.x)\n    gradient = zeros(n)"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\model_extension\\submissions\\shot0\\AS-T-S-ASTRA-R06\\src\\TitanPCSAFT.jl",
+          "sha256": "09befe528a9f7911396b82e172c2d404f1ee6345070b50d2eccff799c1269a30",
+          "line": 455,
+          "excerpt": "end\n\nfunction _pure_saturation(T, p)\n    c = _prepare(T, [1.0], p)\n    iso = _isotherm(c)\n    length(iso.edges) >= 4 || return _sat_failure()\n    upper = _peta(iso.edges[2], c)\n    lower = max(0.0, _peta(iso.edges[end - 1], c))\n    isfinite(upper) && upper > lower && upper > 0.0 ||\n        return _sat_failure()\n\n    ph = upper * (1.0 - 1.0e-9)\n    pl = lower > 0.0 ?\n         lower + (upper - lower) * 1.0e-9 : upper * 1.0e-12\n    0.0 < pl < ph || return _sat_failure()\n    fl = _pure_difference(iso, pl)\n    fh = _pure_difference(iso, ph)\n    (fl === nothing || fh === nothing) && return _sat_failure()\n\n    if lower == 0.0\n        for iteration in 1:30\n            signbit(fl.f) != signbit(fh.f) && break\n            pl *= 0.01\n            pl > 1.0e-280 || break\n            trial = _pure_difference(iso, pl)\n            trial === nothing && break"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\model_extension\\submissions\\shot0\\AS-T-S-ASTRA-R06\\src\\TitanPCSAFT.jl",
+          "sha256": "09befe528a9f7911396b82e172c2d404f1ee6345070b50d2eccff799c1269a30",
+          "line": 652,
+          "excerpt": "liquid-liquid stability claim is made.\n\"\"\"\nfunction bubble_point(T_K, x_liquid, m, sigma_A, epsilon_K,\n                      molar_mass_g_mol, kij)\n    T = _positive(T_K, \"temperature\")\n    x, p = _inputs(x_liquid, m, sigma_A, epsilon_K, kij)\n    mass = _masses(molar_mass_g_mol, length(x))\n    n = length(x)\n    active = findall(t -> t > 0.0, x)\n\n    if length(active) == 1\n        i = active[1]\n        pure = Parameters([p.m[i]], [p.sigma[i]], [p.epsilon[i]], zeros(1, 1))\n        sat = _pure_saturation(T, pure)\n        sat.converged ||\n            return _bubble_failure(n, \"no distinct pure-component saturation solution\")\n        return (P_Pa=sat.P_Pa, y_vapor=copy(x),\n                rho_liquid_mol_m3=sat.rho_liquid_mol_m3,\n                rho_vapor_mol_m3=sat.rho_vapor_mol_m3,\n                rho_liquid_mass_kg_m3=sat.rho_liquid_mol_m3 * mass[i] * 1.0e-3,\n                rho_vapor_mass_kg_m3=sat.rho_vapor_mol_m3 * mass[i] * 1.0e-3,\n                converged=true, message=\"converged pure-component endpoint\")\n    end\n\n    cl = _prepare(T, x, p)\n    liquid_iso = _isotherm(cl)"
+        }
+      ]
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R06",
+      "selected_shot": "1",
+      "failed_points": 33,
+      "errors": {
+        "density bracket collapsed without pressure convergence": 33
+      },
+      "original_passing_points": 0,
+      "original_suite_pass": false,
+      "targeted_run": "S61-T-S-SOL61-R06",
+      "failures": [
+        {
+          "case_id": "CV-MP-230-10",
+          "curve_id": "CH4_propane_230K",
+          "x1": "0.1",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-MP-230-20",
+          "curve_id": "CH4_propane_230K",
+          "x1": "0.2",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-MP-230-35",
+          "curve_id": "CH4_propane_230K",
+          "x1": "0.3499999999999999",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-MP-230-50",
+          "curve_id": "CH4_propane_230K",
+          "x1": "0.5",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-MP-230-65",
+          "curve_id": "CH4_propane_230K",
+          "x1": "0.65",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-110-10",
+          "curve_id": "N2_CH4_110K",
+          "x1": "0.1",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-110-20",
+          "curve_id": "N2_CH4_110K",
+          "x1": "0.2",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-110-35",
+          "curve_id": "N2_CH4_110K",
+          "x1": "0.3499999999999999",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-110-50",
+          "curve_id": "N2_CH4_110K",
+          "x1": "0.5",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-110-65",
+          "curve_id": "N2_CH4_110K",
+          "x1": "0.65",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-110-80",
+          "curve_id": "N2_CH4_110K",
+          "x1": "0.8",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-110-90",
+          "curve_id": "N2_CH4_110K",
+          "x1": "0.9",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-120-10",
+          "curve_id": "N2_CH4_120K",
+          "x1": "0.1",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-120-20",
+          "curve_id": "N2_CH4_120K",
+          "x1": "0.2",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-120-35",
+          "curve_id": "N2_CH4_120K",
+          "x1": "0.3499999999999999",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-120-50",
+          "curve_id": "N2_CH4_120K",
+          "x1": "0.5",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-120-65",
+          "curve_id": "N2_CH4_120K",
+          "x1": "0.65",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-120-80",
+          "curve_id": "N2_CH4_120K",
+          "x1": "0.8",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-NM-120-90",
+          "curve_id": "N2_CH4_120K",
+          "x1": "0.9",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-10",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.1",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-20",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.2",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-35",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.3499999999999999",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-50",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.5",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-65",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.65",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-80",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.8",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-320-90",
+          "curve_id": "propane_hexane_320K",
+          "x1": "0.9",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-10",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.1",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-20",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.2",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-35",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.3499999999999999",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-50",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.5",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-65",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.65",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-80",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.8",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-90",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.9",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "density_convergence_exception",
+          "error": "density bracket collapsed without pressure convergence",
+          "targeted_same_case_pass": "True"
+        }
+      ],
+      "source_evidence": [
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-SOL61-R06\\src\\Solvers.jl",
+          "sha256": "b17ce31a5ae871388b0aa57ca1a925b400dae44802b38789a2181952b4e5bc14",
+          "line": 19,
+          "excerpt": "        if hi-lo <= 2e-14*max(mid, 1e-200)\n            abs(f) <= max(1e-7*P, 1e-8) ||\n                throw(ConvergenceError(\"density bracket collapsed without pressure convergence\"))\n            return mid\n        end\n    end\n    throw(ConvergenceError(\"density bisection iteration limit\"))\nend\n\nfunction density_roots(T::Float64, P::Float64, x, mod::Model)\n    fac = density_factor(T, x, mod)\n    ideal_eta = fac*P/(R*T)\n    emin = max(1e-250, min(1e-12, ideal_eta*1e-4))\n    emax = PACKING_LIMIT*(1-1e-8)\n    grid = vcat(exp.(range(log(emin), log(0.04); length=160)),\n                collect(range(0.04, emax; length=601))[2:end])\n    roots = Float64[]\n    previous_c = grid[1]/fac\n    previous_f = pressure_value(T, previous_c, x, mod)-P\n    for eta in grid[2:end]\n        c = eta/fac\n        f = pressure_value(T, c, x, mod)-P\n        # Positive-slope crossings represent mechanically stable or metastable\n        # branches. The negative-slope branch is deliberately excluded.\n        if isfinite(previous_f) && isfinite(f) && previous_f <= 0 && f >= 0\n            r = bisect_density(T, P, x, mod, previous_c, c)"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-SOL61-R06\\src\\Solvers.jl",
+          "sha256": "b17ce31a5ae871388b0aa57ca1a925b400dae44802b38789a2181952b4e5bc14",
+          "line": 26,
+          "excerpt": "end\n\nfunction density_roots(T::Float64, P::Float64, x, mod::Model)\n    fac = density_factor(T, x, mod)\n    ideal_eta = fac*P/(R*T)\n    emin = max(1e-250, min(1e-12, ideal_eta*1e-4))\n    emax = PACKING_LIMIT*(1-1e-8)\n    grid = vcat(exp.(range(log(emin), log(0.04); length=160)),\n                collect(range(0.04, emax; length=601))[2:end])\n    roots = Float64[]\n    previous_c = grid[1]/fac\n    previous_f = pressure_value(T, previous_c, x, mod)-P\n    for eta in grid[2:end]\n        c = eta/fac\n        f = pressure_value(T, c, x, mod)-P\n        # Positive-slope crossings represent mechanically stable or metastable\n        # branches. The negative-slope branch is deliberately excluded.\n        if isfinite(previous_f) && isfinite(f) && previous_f <= 0 && f >= 0\n            r = bisect_density(T, P, x, mod, previous_c, c)\n            if isempty(roots) || abs(r-roots[end]) > 1e-8*max(r, roots[end])\n                push!(roots, r)\n            end\n        end\n        previous_c, previous_f = c, f\n    end\n    return roots"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-SOL61-R06\\src\\Solvers.jl",
+          "sha256": "b17ce31a5ae871388b0aa57ca1a925b400dae44802b38789a2181952b4e5bc14",
+          "line": 195,
+          "excerpt": "end\n\nfunction pure_saturation(T::Float64, mod::Model)\n    x = [1.0]\n    fac = density_factor(T, x, mod)\n    grid = collect(range(1e-5, PACKING_LIMIT*(1-1e-7); length=601))\n    ps = [pressure_value(T, e/fac, x, mod) for e in grid]\n    maxima = [i for i in 2:length(grid)-1\n              if ps[i] > ps[i-1] && ps[i] >= ps[i+1] && ps[i] > 0]\n    isempty(maxima) && return nothing\n    imax = first(maxima)\n    minima = [i for i in imax+1:length(grid)-1\n              if ps[i] < ps[i-1] && ps[i] <= ps[i+1]]\n    isempty(minima) && return nothing\n    pmax = ps[imax]\n    pmin = ps[first(minima)]\n    low = max(pmax*1e-9, pmin > 0 ? pmin*(1+1e-5) : pmax*1e-9)\n    high = pmax*(1-1e-5)\n    low < high || return nothing\n    function f(P)\n        roots = density_roots(T, P, x, mod)\n        length(roots) >= 2 || return nothing\n        V = density_thermodynamics(T, first(roots), x, mod)\n        L = density_thermodynamics(T, last(roots), x, mod)\n        return L.lnphi[1]-V.lnphi[1], L, V\n    end"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-SOL61-R06\\src\\Solvers.jl",
+          "sha256": "b17ce31a5ae871388b0aa57ca1a925b400dae44802b38789a2181952b4e5bc14",
+          "line": 255,
+          "excerpt": "end\n\nfunction bubble_solve(T::Float64, x, mod::Model; guess=nothing)\n    length(x) == 2 || throw(ArgumentError(\"bubble_point requires exactly two components\"))\n    if x[1] == 0 || x[2] == 0\n        i = x[1] == 0 ? 2 : 1\n        r = pure_saturation(T, single_component_model(mod, i))\n        r === nothing && return bubble_failure(\"no pure-component saturation found\")\n        return (; converged=true, P_Pa=r.P_Pa, y_vapor=copy(x),\n                 rho_liquid_mol_m3=r.L.rho_mol_m3,\n                 rho_vapor_mol_m3=r.V.rho_mol_m3,\n                 iterations=0, fugacity_log_residual=[0.0, 0.0])\n    end\n    if guess !== nothing\n        r = newton_bubble(T, x, mod, guess[1], guess[2])\n        r !== nothing && return r\n    end\n    saturations = [pure_saturation(T, single_component_model(mod, i)) for i in 1:2]\n    starts = Tuple{Float64,Float64}[]\n    if all(s -> s !== nothing, saturations)\n        p = x[1]*saturations[1].P_Pa+x[2]*saturations[2].P_Pa\n        push!(starts, (p, x[1]*saturations[1].P_Pa/p))\n    end\n    # These are numerical starting points only, not vapor-pressure correlations.\n    fac = density_factor(T, x, mod)\n    pscale = R*T*0.04/fac"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-SOL61-R06\\src\\Solvers.jl",
+          "sha256": "b17ce31a5ae871388b0aa57ca1a925b400dae44802b38789a2181952b4e5bc14",
+          "line": 293,
+          "excerpt": "end\n\nfunction bubble_point(T_K, x_liquid, m, sigma_A, epsilon_K,\n                      molar_mass_g_mol, kij)\n    T = positive_scalar(T_K, \"T_K\")\n    mod = make_model(m, sigma_A, epsilon_K, molar_mass_g_mol, kij)\n    length(mod.m) == 2 || throw(ArgumentError(\"bubble_point requires two components\"))\n    x = composition(x_liquid, 2)\n    return bubble_solve(T, x, mod)\nend"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_extension_20261008\\submissions\\shot0\\S61-T-S-SOL61-R06\\src\\TitanPCSAFT.jl",
+          "sha256": "cc00dcbfccefe7aae757720dba3944d4477b2d96d5be454e35d9448c0a4db5f0",
+          "line": 444,
+          "excerpt": "# Pure saturation is computed from the EOS itself, not from a vapor-pressure\n# correlation. Used both for binary endpoints and numerical initial estimates.\nfunction _pure_saturation(T, p)\n    curve = _curve(T, [1.0], p)\n    length(curve.edges) >= 4 || return nothing\n    high = curve.pressures[2]\n    low = max(0.0, curve.pressures[end - 1])\n    isfinite(high) && high > low && high > 0.0 || return nothing\n    margin = max(1.0e-10 * (high - low), 16.0 * eps(high))\n    plo = low > 0.0 ? low + margin : max(high * 1.0e-12, 1.0e-100)\n    phi = high - margin\n    plo < phi || return nothing\n    function difference(u)\n        P = exp(u)\n        roots = _roots(curve, P)\n        length(roots) >= 2 || return nothing\n        roots[end] > roots[1] * (1.0 + 1.0e-7) || return nothing\n        v = _kernel(curve.th, roots[1] / (C * curve.th.s[4]))\n        l = _kernel(curve.th, roots[end] / (C * curve.th.s[4]))\n        return l.a + l.Z - 1.0 - log(l.Z) -\n               (v.a + v.Z - 1.0 - log(v.Z))\n    end\n    previous_u = 0.0\n    previous_f = 0.0\n    have_previous = false\n    answer = nothing"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_extension_20261008\\submissions\\shot0\\S61-T-S-SOL61-R06\\src\\TitanPCSAFT.jl",
+          "sha256": "cc00dcbfccefe7aae757720dba3944d4477b2d96d5be454e35d9448c0a4db5f0",
+          "line": 630,
+          "excerpt": "solution, or numerical failure to find one, returns converged=false.\n\"\"\"\nfunction bubble_point(T_K, x_liquid, m, sigma_A, epsilon_K,\n                      molar_mass_g_mol, kij)\n    T = _positive(T_K, \"T_K\")\n    x, p = _inputs(x_liquid, m, sigma_A, epsilon_K, kij)\n    length(x) == 2 || throw(ArgumentError(\"bubble_point requires two components\"))\n    _masses(molar_mass_g_mol, 2)\n    try\n        if x[1] == 0.0 || x[2] == 0.0\n            i = x[1] == 0.0 ? 2 : 1\n            sat = _pure_saturation(T, _pure_model(p, i))\n            sat === nothing &&\n                return _bubble_failure(\"no pure-component saturation solution found\")\n            return (P_Pa=sat.P, y_vapor=copy(x),\n                    rho_liquid_mol_m3=sat.rhoL, rho_vapor_mol_m3=sat.rhoV,\n                    ln_fugacity_residual=[0.0, 0.0], converged=true)\n        end\n        liquid_curve = _curve(T, x, p)\n        scales = [_reference_scale(T, _pure_model(p, i)) for i in 1:2]\n        all(z -> isfinite(z) && z > 0.0, scales) ||\n            return _bubble_failure(\"could not construct finite initial estimates\")\n        P0 = sum(x .* scales)\n        u0 = log(P0)\n        v0 = log(x[1]) + log(scales[1]) - log(x[2]) - log(scales[2])\n        for factor in (1.0, 0.3, 3.0, 0.1, 10.0)"
+        }
+      ]
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R07",
+      "selected_shot": "2",
+      "failed_points": 1,
+      "errors": {
+        "nonfinite pressure": 1
+      },
+      "original_passing_points": 0,
+      "original_suite_pass": false,
+      "targeted_run": "S61-T-S-SOL61-R07",
+      "failures": [
+        {
+          "case_id": "CV-NM-120-90",
+          "curve_id": "N2_CH4_120K",
+          "x1": "0.9",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "nonconvergence_or_nonfinite",
+          "error": "nonfinite pressure",
+          "targeted_same_case_pass": "True"
+        }
+      ],
+      "source_evidence": [
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot2\\WM-T-S-SOL61-R07\\src\\Core.jl",
+          "sha256": "7495e6295c674a297cc67746a0649158f8aa5958c42d49a63fa123547bce132f",
+          "line": 286,
+          "excerpt": "end\n\nfunction density_roots(iso::Isotherm, P)\n    found = Float64[]\n    for i in 1:length(iso.eta)-1\n        lo,hi = iso.eta[i],iso.eta[i+1]\n        fl,fh = iso.P[i]-P,iso.P[i+1]-P\n        if fl == 0 && lo > 0\n            stable_slope(iso,lo) && push!(found,lo*iso.scale)\n        elseif signbit(fl) != signbit(fh)\n            f(e) = pressure_raw(iso.T,e*iso.scale,iso.x,iso.model).P_Pa-P\n            root,ok,_ = bisect_root(f,lo,hi,fl,fh; target=P)\n            ok && stable_slope(iso,root) && push!(found,root*iso.scale)\n        end\n    end\n    if iso.P[end] == P && stable_slope(iso,iso.eta[end])\n        push!(found,iso.eta[end]*iso.scale)\n    end\n    sort!(found)\n    result = Float64[]\n    for r in found\n        (isempty(result) || abs(r-result[end]) > 1e-7*max(r,1.0)) && push!(result,r)\n    end\n    result\nend\n"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot2\\WM-T-S-SOL61-R07\\src\\Equilibrium.jl",
+          "sha256": "c5c0f471bacd63c9ac30945b7ddaef73ed23b89d4bf399de94c40fce9b03ddb4",
+          "line": 49,
+          "excerpt": "end\n\nfunction pure_saturation(T,x,model,iso)\n    k = argmax(x)\n    base = R*T*iso.scale\n    pp = exp.(collect(range(log(max(1e-8,base*1e-12)),\n                            log(base*2),length=220)))\n    previous = nothing\n    function residual(P)\n        rr = density_roots(iso,P)\n        length(rr) >= 2 || return nothing\n        l = properties(T,last(rr),x,model)\n        v = properties(T,first(rr),x,model)\n        l.converged && v.converged || return nothing\n        (f=l.lnphi[k]-v.lnphi[k], rl=last(rr), rv=first(rr))\n    end\n    for P in pp\n        r = residual(P)\n        if r === nothing\n            previous = nothing\n            continue\n        end\n        if abs(r.f) < 1e-9\n            return (P_Pa=P,y_vapor=copy(x),rho_liquid_mol_m3=r.rl,\n                    rho_vapor_mol_m3=r.rv,converged=true,message=\"ok\",\n                    iterations=0,fugacity_log_residual=[r.f])"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot2\\WM-T-S-SOL61-R07\\src\\Equilibrium.jl",
+          "sha256": "c5c0f471bacd63c9ac30945b7ddaef73ed23b89d4bf399de94c40fce9b03ddb4",
+          "line": 156,
+          "excerpt": "end\n\nfunction bubble_point(T_K,x_liquid,m,sigma_A,epsilon_K,molar_mass_g_mol,kij)\n    T = positive(T_K,\"T_K\")\n    length(m) == 2 || throw(ArgumentError(\"binary bubble_point requires two components\"))\n    model = _model(m,sigma_A,epsilon_K,molar_mass_g_mol,kij)\n    x = composition(x_liquid,2)\n    bubble_raw(T,x,model)\nend\n\nfunction bubble_point(q::NamedTuple)\n    names,x,model = named_inputs(q)\n    T = positive(q.T_K,\"T_K\")\n    r = bubble_raw(T,x,model;\n        P_guess=getq(q,:P_guess_Pa,nothing),y_guess=getq(q,:y_guess,nothing))\n    merge(r,(P=r.P_Pa,y=r.y_vapor))\nend\n\nfunction binary_N2CH4_demo(q::NamedTuple)\n    T = positive(getq(q,:T_K,110.0),\"T_K\")\n    species = getq(q,:species,[\"N2\",\"CH4\"])\n    npoints = Int(getq(q,:N_points,3000))\n    npoints >= 2 || throw(ArgumentError(\"N_points must be at least two\"))\n    xmin,xmax = getq(q,:x_min,0.0001),getq(q,:x_max,0.999)\n    0 < xmin < xmax < 1 || throw(ArgumentError(\"curve limits must be interior and ordered\"))\n    query = merge(q,(species=species,x=[Float64(xmin),1-Float64(xmin)]))"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot2\\WM-T-S-SOL61-R07\\src\\Equilibrium.jl",
+          "sha256": "c5c0f471bacd63c9ac30945b7ddaef73ed23b89d4bf399de94c40fce9b03ddb4",
+          "line": 164,
+          "excerpt": "end\n\nfunction bubble_point(q::NamedTuple)\n    names,x,model = named_inputs(q)\n    T = positive(q.T_K,\"T_K\")\n    r = bubble_raw(T,x,model;\n        P_guess=getq(q,:P_guess_Pa,nothing),y_guess=getq(q,:y_guess,nothing))\n    merge(r,(P=r.P_Pa,y=r.y_vapor))\nend\n\nfunction binary_N2CH4_demo(q::NamedTuple)\n    T = positive(getq(q,:T_K,110.0),\"T_K\")\n    species = getq(q,:species,[\"N2\",\"CH4\"])\n    npoints = Int(getq(q,:N_points,3000))\n    npoints >= 2 || throw(ArgumentError(\"N_points must be at least two\"))\n    xmin,xmax = getq(q,:x_min,0.0001),getq(q,:x_max,0.999)\n    0 < xmin < xmax < 1 || throw(ArgumentError(\"curve limits must be interior and ordered\"))\n    query = merge(q,(species=species,x=[Float64(xmin),1-Float64(xmin)]))\n    _,_,model = named_inputs(query)\n    length(species) == 2 || throw(ArgumentError(\"binary curve needs two species\"))\n    xs,ys,ps = Float64[],Float64[],Float64[]\n    pg = getq(q,:P_guess_Pa,100.0)\n    yg = getq(q,:y_guess,[0.99999,0.00001])\n    grid = collect(range(Float64(xmin),Float64(xmax),length=npoints))[1:end-1]\n    for xx in grid\n        result = bubble_raw(T,[xx,1-xx],model; P_guess=pg,y_guess=yg)"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_extension_20261008\\submissions\\shot0\\S61-T-S-SOL61-R07\\src\\TitanPCSAFT.jl",
+          "sha256": "65a541252e97582435e3a328926f3a8bcc7635fea3ff5a615836dacdc94aabad",
+          "line": 353,
+          "excerpt": "end\n\nfunction _density_roots(P, fluid)\n    bounds = vcat([0.0], fluid.turns, [ETA_END])\n    roots = Float64[]\n    for i in 1:(length(bounds) - 1)\n        lo, hi = bounds[i], bounds[i + 1]\n        _pdp((lo + hi) / 2.0, fluid.T, fluid.c, fluid.scale)[2] > 0.0 ||\n            continue\n        pl = _pressure_eta(lo, fluid.T, fluid.c, fluid.scale)\n        ph = _pressure_eta(hi, fluid.T, fluid.c, fluid.scale)\n        if pl <= P <= ph\n            eta = _solve_pressure(lo, hi, P, fluid)\n            rho = eta / fluid.scale\n            actual = _pressure_eta(eta, fluid.T, fluid.c, fluid.scale)\n            isfinite(rho) && rho > 0.0 &&\n                abs(actual - P) <= max(1.0e-3, 1.0e-7 * P) ||\n                throw(ConvergenceError(\"pressure root failed its final residual check\"))\n            if isempty(roots) || abs(rho - roots[end]) >\n               1.0e-10 * max(rho, roots[end])\n                push!(roots, rho)\n            end\n        end\n    end\n    return roots\nend"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_extension_20261008\\submissions\\shot0\\S61-T-S-SOL61-R07\\src\\TitanPCSAFT.jl",
+          "sha256": "65a541252e97582435e3a328926f3a8bcc7635fea3ff5a615836dacdc94aabad",
+          "line": 504,
+          "excerpt": "# Pure saturation provides parameterized starting estimates for a binary\n# bubble solve and handles the pure-composition endpoints.\nfunction _pure_saturation(T, p)\n    fluid = _fluid(T, [1.0], p)\n    length(fluid.turns) >= 2 || return nothing\n    pmax = _pressure_eta(first(fluid.turns), T, fluid.c, fluid.scale)\n    pmin = _pressure_eta(last(fluid.turns), T, fluid.c, fluid.scale)\n    pmax > max(pmin, 0.0) || return nothing\n    width = pmax - max(pmin, 0.0)\n    hi = pmax - 1.0e-9 * width\n    lo = pmin > 0.0 ? pmin + 1.0e-9 * width : pmax * 1.0e-12\n    lo > 0.0 && hi > lo || return nothing\n    low = _saturation_gap(lo, fluid)\n    high = _saturation_gap(hi, fluid)\n    if pmin <= 0.0\n        for iteration in 1:14\n            low !== nothing && low.gap > 0.0 && break\n            lo *= 0.01\n            low = _saturation_gap(lo, fluid)\n        end\n    end\n    low !== nothing && high !== nothing &&\n        low.gap >= 0.0 && high.gap <= 0.0 || return nothing\n    a, b = log(lo), log(hi)\n    lp = (a + b) / 2.0\n    for iteration in 1:90"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_extension_20261008\\submissions\\shot0\\S61-T-S-SOL61-R07\\src\\TitanPCSAFT.jl",
+          "sha256": "65a541252e97582435e3a328926f3a8bcc7635fea3ff5a615836dacdc94aabad",
+          "line": 663,
+          "excerpt": "also supported. An unsuccessful search returns `converged=false`.\n\"\"\"\nfunction bubble_point(T_K, x_liquid, m, sigma_A, epsilon_K,\n                      molar_mass_g_mol, kij)\n    T = _positive(T_K, \"temperature\")\n    x, p = _parameters(x_liquid, m, sigma_A, epsilon_K, kij;\n                       masses=molar_mass_g_mol)\n    n = length(x)\n    try\n        if n == 1 || any(t -> t == 0.0, x)\n            i = n == 1 ? 1 : (x[1] > 0.0 ? 1 : 2)\n            sat = _pure_saturation(T, _single_parameters(p, i))\n            sat === nothing &&\n                return _bubble_failure(n, \"no separated pure saturation solution found\")\n            return _bubble_success(sat.P, copy(x), sat.rhol, sat.rhov, 0.0)\n        end\n        xf = _fluid(T, x, p)\n        guesses = Vector{Float64}(undef, 2)\n        for i in 1:2\n            single = _single_parameters(p, i)\n            sat = _pure_saturation(T, single)\n            if sat === nothing\n                c = _prepare(T, [1.0], single)\n                guesses[i] = max(1.0e-8,\n                    R * T / _scale(c) * exp(-3.5 * p.e[i] / T))\n            else"
+        }
+      ]
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R09",
+      "selected_shot": "1",
+      "failed_points": 1,
+      "errors": {
+        "": 1
+      },
+      "original_passing_points": 32,
+      "original_suite_pass": false,
+      "targeted_run": "AS-T-S-ASTRA-R09",
+      "failures": [
+        {
+          "case_id": "CV-NM-120-90",
+          "curve_id": "N2_CH4_120K",
+          "x1": "0.9",
+          "converged": "True",
+          "physically_consistent": "True",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "numeric_mismatch",
+          "error": "",
+          "targeted_same_case_pass": "True"
+        }
+      ],
+      "source_evidence": [
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-ASTRA-R09\\src\\core.jl",
+          "sha256": "55bafbf272b735be92bd644f3cd2238140bf4b28f6fbc40f69e5ed1b3653ac57",
+          "line": 227,
+          "excerpt": "end\n\nfunction density_roots(T, P, a::Model)\n    c = volume_factor(T, a)\n    idealeta = P / (R * T) * c\n    low = max(floatmin(Float64), min(1.0e-14, idealeta * 1.0e-5))\n    grid = sort!(unique!(vcat(\n        exp.(range(log(low), log(0.1), length=180)),\n        collect(range(0.001, MAXETA, length=540)))))\n    fp(e) = pressure_at(T, e / c, a).P - P\n    vals = fp.(grid)\n\n    # Find local extrema as well as ordinary sign brackets. Inserting extrema\n    # makes pairs of roots near a spinodal less likely to be missed.\n    extra = Float64[]\n    for i in 2:length(grid)-1\n        if isfinite(vals[i-1]) && isfinite(vals[i]) && isfinite(vals[i+1])\n            dl = vals[i] - vals[i-1]\n            dr = vals[i+1] - vals[i]\n            if dl * dr < 0\n                fder(e) = slope_at(T, e / c, a)\n                r, ok = bisect(fder, grid[i-1], grid[i+1]; ftol=1.0e-7)\n                ok && push!(extra, r)\n            end\n        end\n    end"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-ASTRA-R09\\src\\equilibrium.jl",
+          "sha256": "1548e27c0a308570a5cdb1c93e14682c5c4a9376c3532ae0004130e7ec31277a",
+          "line": 120,
+          "excerpt": "end\n\nfunction bubble_point(T_K, x_liquid, m, sigma_A, epsilon_K, molar_mass_g_mol, kij)\n    T = positive(T_K, \"T_K\")\n    a = make_model(x_liquid, m, sigma_A, epsilon_K, molar_mass_g_mol, kij)\n    bubble_model(T, a)\nend"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\model_extension\\submissions\\shot0\\AS-T-S-ASTRA-R09\\src\\solvers.jl",
+          "sha256": "0eb815611cf595582ece1313c1180f9936112c533d440d85ba62d8d82edd8071",
+          "line": 116,
+          "excerpt": "end\n\nfunction _density_roots(c, target, turning = _turning_points(c))\n    target > 0.0 || return Float64[]\n    boundaries = vcat(0.0, turning, ETA_MAX)\n    roots = Float64[]\n    for i in 1:(length(boundaries) - 1)\n        lower, upper = boundaries[i], boundaries[i + 1]\n        _mechanical(c, (lower + upper) / 2.0) > 0.0 || continue\n        fl = _redpressure(c, lower) - target\n        fu = _redpressure(c, upper) - target\n        tolerance = max(target * 2.0e-13, 1.0e-300)\n        if fl <= tolerance && fu >= -tolerance\n            root = _density_on_interval(c, target, lower, upper)\n            if root !== nothing && root > 0.0 && _mechanical(c, root) > 0.0\n                if isempty(roots) ||\n                   abs(root - roots[end]) > 1.0e-9 * max(root, roots[end], 1.0e-12)\n                    push!(roots, root)\n                end\n            end\n        end\n    end\n    return roots\nend\n\nfunction _failed_state(n, message)"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\model_extension\\submissions\\shot0\\AS-T-S-ASTRA-R09\\src\\solvers.jl",
+          "sha256": "0eb815611cf595582ece1313c1180f9936112c533d440d85ba62d8d82edd8071",
+          "line": 241,
+          "excerpt": "# Pure saturation is calculated from the EOS, not a compound correlation.\n# This also supplies useful starting values for binary coexistence.\nfunction _pure_saturation(T, p)\n    c = _context(T, [1.0], p)\n    turning = _turning_points(c)\n    length(turning) >= 2 || return nothing\n    for i in 1:(length(turning) - 1)\n        lo_eta, hi_eta = turning[i], turning[i + 1]\n        _mechanical(c, (lo_eta + hi_eta) / 2.0) < 0.0 || continue\n        upper_pressure = _redpressure(c, lo_eta)\n        lower_pressure = _redpressure(c, hi_eta)\n        (upper_pressure > 0.0 && upper_pressure > lower_pressure) || continue\n        width = upper_pressure - max(lower_pressure, 0.0)\n        upper = upper_pressure - width * 1.0e-9\n        lower = lower_pressure > 0.0 ?\n                lower_pressure + width * 1.0e-9 :\n                max(upper_pressure * 1.0e-80, 1.0e-290)\n        (0.0 < lower < upper) || continue\n        f = ell -> _saturation_difference(c, turning, ell)\n        fl, fu = f(log(lower)), f(log(upper))\n        (isfinite(fl) && isfinite(fu)) || continue\n        signbit(fl) != signbit(fu) || continue\n        ell = _bisect(f, log(lower), log(upper); ftol = 1.0e-11)\n        ell === nothing && continue\n        target = exp(ell)\n        roots = _density_roots(c, target, turning)"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\model_extension\\submissions\\shot0\\AS-T-S-ASTRA-R09\\src\\solvers.jl",
+          "sha256": "0eb815611cf595582ece1313c1180f9936112c533d440d85ba62d8d82edd8071",
+          "line": 451,
+          "excerpt": "Failure, including failure to find distinct phases, returns converged=false.\n\"\"\"\nfunction bubble_point(T_K, x_liquid, m, sigma_A, epsilon_K,\n                      molar_mass_g_mol, kij)\n    T, x, p = _inputs(T_K, x_liquid, m, sigma_A, epsilon_K, kij)\n    length(x) == 2 || throw(ArgumentError(\"bubble_point requires two components\"))\n    _masses(molar_mass_g_mol, 2)\n    if x[1] == 0.0 || x[2] == 0.0\n        i = x[1] == 0.0 ? 2 : 1\n        sat = _pure_saturation(T, _pure_parameters(p, i))\n        sat === nothing &&\n            return _failed_bubble(\"No distinct pure-fluid saturation phases found\")\n        return (\n            P_Pa = sat.P_Pa,\n            y_vapor = copy(x),\n            rho_liquid_mol_m3 = sat.rho_liquid_mol_m3,\n            rho_vapor_mol_m3 = sat.rho_vapor_mol_m3,\n            converged = true,\n            message = \"Pure endpoint saturation\",\n        )\n    end\n\n    c = _context(T, x, p)\n    turning = _turning_points(c)\n    initial_pressures = zeros(2)\n    for i in 1:2"
+        }
+      ]
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R10",
+      "selected_shot": "2",
+      "failed_points": 2,
+      "errors": {
+        "nonfinite pressure": 2
+      },
+      "original_passing_points": 0,
+      "original_suite_pass": false,
+      "targeted_run": "S61-T-S-SOL61-R10",
+      "failures": [
+        {
+          "case_id": "CV-NM-120-90",
+          "curve_id": "N2_CH4_120K",
+          "x1": "0.9",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "nonconvergence_or_nonfinite",
+          "error": "nonfinite pressure",
+          "targeted_same_case_pass": "True"
+        },
+        {
+          "case_id": "CV-PH-360-90",
+          "curve_id": "propane_hexane_360K",
+          "x1": "0.9",
+          "converged": "False",
+          "physically_consistent": "False",
+          "all_numeric_targets_pass": "False",
+          "point_pass": "False",
+          "classification": "nonconvergence_or_nonfinite",
+          "error": "nonfinite pressure",
+          "targeted_same_case_pass": "True"
+        }
+      ],
+      "source_evidence": [
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot2\\WM-T-S-SOL61-R10\\src\\Core.jl",
+          "sha256": "784e3b9a64579402f4fb7b17451591e8a8e2d0c6be23a3159716ba82e84e3a4b",
+          "line": 247,
+          "excerpt": "end\n\nfunction density_roots(T, P, x, p::Model)\n    moment = diameter_moment(T, x, p)\n    scale = 6 / (pi * moment * Navo * 1e-30)\n    peta(e) = begin\n        rho = 6 * e / (pi * moment)\n        z = kernel(T, rho, x, p).Z\n        p.Rp * T * (rho / (Navo * 1e-30)) * z\n    end\n    idealeta = P / (p.Rp * T * scale)\n    lo = max(1e-20, min(1e-12, idealeta * 1e-6))\n    hi = ETA_MAX * (1 - 1e-9)\n    mesh = sort!(unique!(vcat(\n        exp.(collect(range(log(lo), log(hi), length=180))),\n        collect(range(0.0005, hi, length=460)))))\n    roots = Float64[]\n    e0 = first(mesh)\n    f0 = peta(e0) - P\n    for e1 in mesh[2:end]\n        f1 = peta(e1) - P\n        # Negative-to-positive crossings have positive isothermal stiffness.\n        if isfinite(f0) && isfinite(f1) && f0 <= 0 && f1 >= 0\n            left, right = e0, e1\n            e = (left + right) / 2\n            for iteration in 1:120"
+        },
+        {
+          "view": "whole_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot2\\WM-T-S-SOL61-R10\\src\\Core.jl",
+          "sha256": "784e3b9a64579402f4fb7b17451591e8a8e2d0c6be23a3159716ba82e84e3a4b",
+          "line": 495,
+          "excerpt": "end\n\nfunction bubble_point(T_K, x_liquid, m, sigma_A, epsilon_K,\n                      molar_mass_g_mol, kij)\n    T = positive(T_K, \"T_K\")\n    p = model(m, sigma_A, epsilon_K, molar_mass_g_mol, kij)\n    xx = composition(x_liquid, length(p.m))\n    bubble_model(T, xx, p)\nend"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_extension_20261008\\submissions\\shot0\\S61-T-S-SOL61-R10\\src\\TitanPCSAFT.jl",
+          "sha256": "93e818fdcca8a3ec21b5a501012d3a893dfc93729f3e52e30589eed59208fa64",
+          "line": 314,
+          "excerpt": "end\n\nfunction _density_roots(T, P, p, spins)\n    edges = vcat(0.0, spins, ETA_CAP)\n    f = eta -> _pressure_eta(T, eta, p) - P\n    roots = Float64[]\n    for i in 1:(length(edges) - 1)\n        left, right = edges[i], edges[i + 1]\n        fl, fr = f(left), f(right)\n        isfinite(fl) && isfinite(fr) || continue\n        if fl == 0.0\n            push!(roots, left)\n        end\n        if fr == 0.0\n            push!(roots, right)\n        elseif (fl > 0.0) != (fr > 0.0)\n            root, ok = _bisect(f, left, right; ftol=max(1.0e-8, P * 1.0e-12))\n            ok && push!(roots, root)\n        end\n    end\n    roots = _deduplicate(roots)\n    return [e for e in roots if e > 0.0 &&\n            _slope_eta(T, e, p) > 0.0 &&\n            abs(f(e)) <= max(1.0e-4, P * 1.0e-7)]\nend\n"
+        },
+        {
+          "view": "targeted_selected",
+          "file": "experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_extension_20261008\\submissions\\shot0\\S61-T-S-SOL61-R10\\src\\TitanPCSAFT.jl",
+          "sha256": "93e818fdcca8a3ec21b5a501012d3a893dfc93729f3e52e30589eed59208fa64",
+          "line": 627,
+          "excerpt": "including absence of distinct phases, return converged=false and NaNs.\n\"\"\"\nfunction bubble_point(T_K, x_liquid, m, sigma_A, epsilon_K,\n                      molar_mass_g_mol, kij)\n    T, x, data = _inputs(T_K, x_liquid, m, sigma_A, epsilon_K, kij)\n    length(x) == 2 || throw(DimensionMismatch(\"bubble_point requires two components\"))\n    _molar_mass(molar_mass_g_mol, 2)\n    pl = _checked_prepare(T, x, data)\n    sl = _spinodals(T, pl)\n\n    if x[1] == 0.0 || x[2] == 0.0\n        result = _saturation(T, pl, sl)\n        result === nothing && return _bubble_failure(\"no pure-endpoint coexistence found\")\n        return (P_Pa=result.P, y_vapor=copy(x),\n                rho_liquid_mol_m3=result.rhol,\n                rho_vapor_mol_m3=result.rhov,\n                converged=true, fugacity_log_residual=abs(result.f))\n    end\n\n    volatility = zeros(2)\n    for i in 1:2\n        puredata = (m=[data.m[i]], sigma=[data.sigma[i]],\n                    epsilon=[data.epsilon[i]], kij=zeros(1, 1))\n        pp = _checked_prepare(T, [1.0], puredata)\n        sp = _spinodals(T, pp)\n        sat = _saturation(T, pp, sp)"
+        }
+      ]
+    }
+  ]
+}

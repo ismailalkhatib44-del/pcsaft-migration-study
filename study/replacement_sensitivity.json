@@ -1,0 +1,34 @@
+[
+  {
+    "view": "original",
+    "analysis": "Primary all registered lineages",
+    "n": 30,
+    "complete": 28,
+    "points": 988,
+    "expected_points": 990
+  },
+  {
+    "view": "original",
+    "analysis": "Exclude replacement R07",
+    "n": 29,
+    "complete": 27,
+    "points": 955,
+    "expected_points": 957
+  },
+  {
+    "view": "selected",
+    "analysis": "Primary all registered lineages",
+    "n": 30,
+    "complete": 28,
+    "points": 988,
+    "expected_points": 990
+  },
+  {
+    "view": "selected",
+    "analysis": "Exclude replacement R07",
+    "n": 29,
+    "complete": 27,
+    "points": 955,
+    "expected_points": 957
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "molar_density_mol_m3": {"rtol": 0.001, "atol": 0.05, "high_accuracy_rtol": 0.0001, "group": "required"},
+  "Z": {"rtol": 0.001, "atol": 0.00005, "high_accuracy_rtol": 0.0001, "group": "required"},
+  "mass_density_kg_m3": {"rtol": 0.001, "atol": 0.01, "high_accuracy_rtol": 0.0001, "group": "derived_unit_check"},
+  "Ares_J_mol": {"rtol": 0.005, "atol": 0.5, "high_accuracy_rtol": 0.001, "group": "challenge"},
+  "Hres_J_mol": {"rtol": 0.005, "atol": 0.5, "high_accuracy_rtol": 0.001, "group": "challenge"},
+  "Sres_J_mol_K": {"rtol": 0.005, "atol": 0.005, "high_accuracy_rtol": 0.001, "group": "challenge"}
+}
+

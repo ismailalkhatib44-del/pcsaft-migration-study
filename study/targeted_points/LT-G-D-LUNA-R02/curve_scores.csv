@@ -1,0 +1,6 @@
+curve_id,expected_points,converged_points,passing_points,plot_qualified,all_points_pass
+CH4_propane_230K,5,5,0,False,False
+N2_CH4_110K,7,7,7,True,True
+N2_CH4_120K,7,7,4,False,False
+propane_hexane_320K,7,7,7,True,True
+propane_hexane_360K,7,7,3,False,False

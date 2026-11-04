@@ -1,0 +1,10 @@
+{
+  "rho_mol_m3": {"reference": "rho_mol_m3", "rtol": 0.001, "atol": 0.05, "high_accuracy_rtol": 0.0001, "group": "core_state"},
+  "Z": {"reference": "Z", "rtol": 0.001, "atol": 0.00005, "high_accuracy_rtol": 0.0001, "group": "core_state"},
+  "phi1": {"reference": "phi1", "rtol": 0.001, "atol": 0.00001, "high_accuracy_rtol": 0.0001, "group": "core_fugacity"},
+  "phi2": {"reference": "phi2", "rtol": 0.001, "atol": 0.00001, "high_accuracy_rtol": 0.0001, "group": "core_fugacity", "mixtures_only": true},
+  "P_fixed_density_Pa": {"reference": "P_Pa", "rtol": 0.001, "atol": 100.0, "high_accuracy_rtol": 0.0001, "group": "core_pressure"},
+  "Ares_J_mol": {"reference": "Ares_J_mol", "rtol": 0.005, "atol": 0.5, "high_accuracy_rtol": 0.001, "group": "canonical_caloric"},
+  "Hres_J_mol": {"reference": "Hres_J_mol", "rtol": 0.005, "atol": 0.5, "high_accuracy_rtol": 0.001, "group": "canonical_caloric"},
+  "Sres_J_mol_K": {"reference": "Sres_J_mol_K", "rtol": 0.005, "atol": 0.005, "high_accuracy_rtol": 0.001, "group": "canonical_caloric"}
+}

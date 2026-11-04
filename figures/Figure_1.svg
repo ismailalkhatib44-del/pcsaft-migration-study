@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title">
+  <title id="title">Migration workflow and development firewall</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#596671"/></marker></defs>
+  <rect width="1200" height="390" fill="white"/>
+  <g font-family="Arial, sans-serif" fill="#26313b" font-size="16">
+    <text x="16" y="31" font-size="21" font-weight="bold">Generation and public development</text>
+    <text x="815" y="31" font-size="21" font-weight="bold">Withheld evaluation and analysis</text>
+    <g fill="#f3f5f7" stroke="#c9d0d6">
+      <rect x="16" y="60" width="171" height="150" rx="5"/><rect x="207" y="60" width="171" height="150" rx="5"/>
+      <rect x="398" y="60" width="171" height="150" rx="5"/><rect x="589" y="60" width="171" height="150" rx="5"/>
+      <rect x="815" y="60" width="367" height="150" rx="5"/><rect x="815" y="251" width="367" height="82" rx="5"/>
+    </g>
+    <g font-weight="bold" font-size="17">
+      <text x="28" y="88">Input packet</text><text x="219" y="88">LLM generation</text><text x="410" y="88">Public tests</text><text x="601" y="88">Select submission</text>
+      <text x="828" y="88">Private evaluation</text><text x="828" y="278">Failure analysis</text>
+    </g>
+    <text x="28" y="114">Gross / Titan /</text><text x="28" y="135">source-free material</text><text x="28" y="156">Contract + examples</text><text x="28" y="183">Single or four-stage</text>
+    <text x="219" y="114">No tool access</text><text x="219" y="135">Save final response</text><text x="219" y="156">Extract tagged files</text><text x="219" y="177">deterministically</text>
+    <text x="410" y="114">Compile and load</text><text x="410" y="135">20 disclosed states</text><text x="410" y="156">Expanded suite in</text><text x="410" y="177">coverage experiment</text>
+    <text x="601" y="114">First complete pass</text><text x="601" y="135">or final submission</text><text x="601" y="156">at the repair limit</text>
+    <text x="828" y="114">Hidden homogeneous suite (24 cases)</text><text x="828" y="135">Private VLE (33 states; Clapeyron.jl)</text><text x="828" y="156">Extra capabilities (whole-source only)</text><text x="828" y="183" font-size="14">Selected and, where recorded, initial submissions</text>
+    <text x="828" y="305">Review saved outputs and generated source</text>
+    <g fill="none" stroke="#596671" stroke-width="1.7" marker-end="url(#arrow)">
+      <path d="M187 135H205"/><path d="M378 135H396"/><path d="M569 135H587"/><path d="M760 135H812"/>
+      <path d="M998 210V248"/><path d="M483 210V250H293V213"/>
+    </g>
+    <text x="388" y="278" text-anchor="middle" font-weight="bold">If public tests fail: repair and retest</text>
+    <text x="388" y="301" text-anchor="middle">Previous project + public failure report · up to five rounds</text>
+    <path d="M787 49V340" stroke="#a92e3a" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="787" y="369" text-anchor="middle" fill="#a92e3a" font-weight="bold">Firewall: no private feedback to development</text>
+  </g>
+</svg>

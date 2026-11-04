@@ -1,0 +1,26 @@
+[
+  {
+    "model": "Luna 5.6",
+    "complete_vle": 1,
+    "selected_public_pass": 38,
+    "interpretation": "Descriptive conditional proportion; no new evaluation"
+  },
+  {
+    "model": "Sol 5.6",
+    "complete_vle": 15,
+    "selected_public_pass": 60,
+    "interpretation": "Descriptive conditional proportion; no new evaluation"
+  },
+  {
+    "model": "Astra 6",
+    "complete_vle": 56,
+    "selected_public_pass": 60,
+    "interpretation": "Descriptive conditional proportion; no new evaluation"
+  },
+  {
+    "model": "Sol 6.1",
+    "complete_vle": 57,
+    "selected_public_pass": 60,
+    "interpretation": "Descriptive conditional proportion; no new evaluation"
+  }
+]
