@@ -1,0 +1,37 @@
+{
+  "whole_source": [
+    {
+      "model": "Astra-6",
+      "initial_public": 3,
+      "selected_public": 10,
+      "initial_vle": 6,
+      "selected_vle": 7,
+      "native": 420,
+      "independent": 180
+    },
+    {
+      "model": "Sol-6.1",
+      "initial_public": 3,
+      "selected_public": 10,
+      "initial_vle": 5,
+      "selected_vle": 6,
+      "native": 420,
+      "independent": 180
+    },
+    {
+      "model": "Astra-6.2",
+      "initial_public": 10,
+      "selected_public": 10,
+      "initial_vle": 10,
+      "selected_vle": 10,
+      "native": 420,
+      "independent": 180
+    }
+  ],
+  "targeted_selected_complete_vle": {
+    "Astra-6": 10,
+    "Sol-6.1": 10
+  },
+  "targeted_denominator": 10,
+  "astra62_targeted_available": false
+}
