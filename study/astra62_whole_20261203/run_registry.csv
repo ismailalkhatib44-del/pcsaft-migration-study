@@ -1,0 +1,11 @@
+execution_order,randomization_block,run_id,condition,system,prompt_delivery,workflow_label,model_tag,model_alias,reasoning_effort,repeat,attempt,packet_origin,status
+1,1,WM62-T-S-ASTRA62-R01,titan_source,titan_source,single,whole_source_tool_free,ASTRA62,gpt-6.2-astra,high,1,1,titan_whole_20261010_unchanged,pending
+2,2,WM62-T-S-ASTRA62-R02,titan_source,titan_source,single,whole_source_tool_free,ASTRA62,gpt-6.2-astra,high,2,1,titan_whole_20261010_unchanged,pending
+3,3,WM62-T-S-ASTRA62-R03,titan_source,titan_source,single,whole_source_tool_free,ASTRA62,gpt-6.2-astra,high,3,1,titan_whole_20261010_unchanged,pending
+4,4,WM62-T-S-ASTRA62-R04,titan_source,titan_source,single,whole_source_tool_free,ASTRA62,gpt-6.2-astra,high,4,1,titan_whole_20261010_unchanged,pending
+5,5,WM62-T-S-ASTRA62-R05,titan_source,titan_source,single,whole_source_tool_free,ASTRA62,gpt-6.2-astra,high,5,1,titan_whole_20261010_unchanged,pending
+6,6,WM62-T-S-ASTRA62-R06,titan_source,titan_source,single,whole_source_tool_free,ASTRA62,gpt-6.2-astra,high,6,1,titan_whole_20261010_unchanged,pending
+7,7,WM62-T-S-ASTRA62-R07,titan_source,titan_source,single,whole_source_tool_free,ASTRA62,gpt-6.2-astra,high,7,1,titan_whole_20261010_unchanged,pending
+8,8,WM62-T-S-ASTRA62-R08,titan_source,titan_source,single,whole_source_tool_free,ASTRA62,gpt-6.2-astra,high,8,1,titan_whole_20261010_unchanged,pending
+9,9,WM62-T-S-ASTRA62-R09,titan_source,titan_source,single,whole_source_tool_free,ASTRA62,gpt-6.2-astra,high,9,1,titan_whole_20261010_unchanged,pending
+10,10,WM62-T-S-ASTRA62-R10,titan_source,titan_source,single,whole_source_tool_free,ASTRA62,gpt-6.2-astra,high,10,1,titan_whole_20261010_unchanged,pending

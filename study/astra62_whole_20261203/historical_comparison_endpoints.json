@@ -1,0 +1,442 @@
+{
+  "records": [
+    {
+      "run_id": "WM-T-S-ASTRA-R01",
+      "model": "Astra-6",
+      "view": "original",
+      "shot": 0,
+      "public": true,
+      "vle": false,
+      "passing_points": 32
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R01",
+      "model": "Astra-6",
+      "view": "selected",
+      "shot": 0,
+      "public": true,
+      "vle": false,
+      "passing_points": 32
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R02",
+      "model": "Astra-6",
+      "view": "original",
+      "shot": 0,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R02",
+      "model": "Astra-6",
+      "view": "selected",
+      "shot": 0,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R03",
+      "model": "Astra-6",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R03",
+      "model": "Astra-6",
+      "view": "selected",
+      "shot": 1,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R04",
+      "model": "Astra-6",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R04",
+      "model": "Astra-6",
+      "view": "selected",
+      "shot": 1,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R05",
+      "model": "Astra-6",
+      "view": "original",
+      "shot": 0,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R05",
+      "model": "Astra-6",
+      "view": "selected",
+      "shot": 0,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R06",
+      "model": "Astra-6",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": false,
+      "passing_points": 14
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R06",
+      "model": "Astra-6",
+      "view": "selected",
+      "shot": 1,
+      "public": true,
+      "vle": false,
+      "passing_points": 14
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R07",
+      "model": "Astra-6",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R07",
+      "model": "Astra-6",
+      "view": "selected",
+      "shot": 1,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R08",
+      "model": "Astra-6",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": false,
+      "passing_points": 0
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R08",
+      "model": "Astra-6",
+      "view": "selected",
+      "shot": 2,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R09",
+      "model": "Astra-6",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": false,
+      "passing_points": 32
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R09",
+      "model": "Astra-6",
+      "view": "selected",
+      "shot": 1,
+      "public": true,
+      "vle": false,
+      "passing_points": 32
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R10",
+      "model": "Astra-6",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-ASTRA-R10",
+      "model": "Astra-6",
+      "view": "selected",
+      "shot": 1,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R01",
+      "model": "Sol-6.1",
+      "view": "original",
+      "shot": 0,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R01",
+      "model": "Sol-6.1",
+      "view": "selected",
+      "shot": 0,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R02",
+      "model": "Sol-6.1",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R02",
+      "model": "Sol-6.1",
+      "view": "selected",
+      "shot": 1,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R03",
+      "model": "Sol-6.1",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": false,
+      "passing_points": 0
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R03",
+      "model": "Sol-6.1",
+      "view": "selected",
+      "shot": 1,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R04",
+      "model": "Sol-6.1",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R04",
+      "model": "Sol-6.1",
+      "view": "selected",
+      "shot": 1,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R05",
+      "model": "Sol-6.1",
+      "view": "original",
+      "shot": 0,
+      "public": true,
+      "vle": false,
+      "passing_points": 32
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R05",
+      "model": "Sol-6.1",
+      "view": "selected",
+      "shot": 0,
+      "public": true,
+      "vle": false,
+      "passing_points": 32
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R06",
+      "model": "Sol-6.1",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": false,
+      "passing_points": 0
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R06",
+      "model": "Sol-6.1",
+      "view": "selected",
+      "shot": 1,
+      "public": true,
+      "vle": false,
+      "passing_points": 0
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R07",
+      "model": "Sol-6.1",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": false,
+      "passing_points": 0
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R07",
+      "model": "Sol-6.1",
+      "view": "selected",
+      "shot": 2,
+      "public": true,
+      "vle": false,
+      "passing_points": 32
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R08",
+      "model": "Sol-6.1",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R08",
+      "model": "Sol-6.1",
+      "view": "selected",
+      "shot": 1,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R09",
+      "model": "Sol-6.1",
+      "view": "original",
+      "shot": 0,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R09",
+      "model": "Sol-6.1",
+      "view": "selected",
+      "shot": 0,
+      "public": true,
+      "vle": true,
+      "passing_points": 33
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R10",
+      "model": "Sol-6.1",
+      "view": "original",
+      "shot": 0,
+      "public": false,
+      "vle": false,
+      "passing_points": 0
+    },
+    {
+      "run_id": "WM-T-S-SOL61-R10",
+      "model": "Sol-6.1",
+      "view": "selected",
+      "shot": 2,
+      "public": true,
+      "vle": false,
+      "passing_points": 31
+    }
+  ],
+  "source_hashes": {
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-ASTRA-R01/public_outcome.json": "0eab4cd6a6b92693e2a73a5e2058d99f528f645d396057f1de3d1d1b5dd0a879",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-ASTRA-R01/score_summary.json": "7da52a14e5244e736096fdc13d5fa0d76c0162171d0d92208b277680bf1b75d4",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-ASTRA-R01/score_summary.json": "7da52a14e5244e736096fdc13d5fa0d76c0162171d0d92208b277680bf1b75d4",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-ASTRA-R02/public_outcome.json": "f4e5f2a398e94a0b99595488487b4ae585346f51590326f0e9049a9b3912c5c2",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-ASTRA-R02/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-ASTRA-R02/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-ASTRA-R03/public_outcome.json": "db289420e18f4ca0220d26ea8dc664abfd7c522a9b709f6b3619f63880d5bb39",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot1/WM-T-S-ASTRA-R03/public_outcome.json": "ec0ca6643f31ca907f83f4bb283fad121c5e4615a7cc83db909f6bfe9c2c5e46",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-ASTRA-R03/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-ASTRA-R03/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-ASTRA-R04/public_outcome.json": "d54c32ed7e8f0cd66192a8cf567931a9131f16e65587fd80bce6cac5570cdf70",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot1/WM-T-S-ASTRA-R04/public_outcome.json": "8f2883399b1e01048265a9643a7586062b784daa5755a8589ab1358c5e79dd84",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-ASTRA-R04/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-ASTRA-R04/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-ASTRA-R05/public_outcome.json": "969ab74c84b379d02b51df2db7abbb2478a0e95b0e7b86e8c57577ee73977809",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-ASTRA-R05/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-ASTRA-R05/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-ASTRA-R06/public_outcome.json": "10e1d16aa8e85b48ff977007fde8cb9afd9d7c1e5e5555bc7a72cdea4dfe20b2",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot1/WM-T-S-ASTRA-R06/public_outcome.json": "9000f5e4d00eebf18ea29163444bb3b3808887adb2e26c758d2acf5ac84c9b33",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-ASTRA-R06/score_summary.json": "b21d61fa84d594d792e6810ca35719b55a88983d18f64dd01881b1439f19df58",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-ASTRA-R06/score_summary.json": "b21d61fa84d594d792e6810ca35719b55a88983d18f64dd01881b1439f19df58",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-ASTRA-R07/public_outcome.json": "f2420631b252fb5072e42d2fbedcee688b92b0a7102385a098d6959d3b5d11c3",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot1/WM-T-S-ASTRA-R07/public_outcome.json": "c4902e5d94bab738b5d399b960e82953f3189702a417f4100f63f73160884de2",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-ASTRA-R07/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-ASTRA-R07/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-ASTRA-R08/public_outcome.json": "87730d6d78129069e55aa5594f115ddef2bdfa308ab7fa932a8023b88e611047",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot2/WM-T-S-ASTRA-R08/public_outcome.json": "1d0a2ea5ff3666a7e79c10717667b76911641223a15abb37334c437d6de3fde1",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-ASTRA-R08/score_summary.json": "b8e082d78f4227c0ad1cd185e45997f3603c2143ac680765a6b8a0f8f5cb0eef",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-ASTRA-R08/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-ASTRA-R09/public_outcome.json": "268ae2a099d579b8208fc2254b95c30f64f48b079e477231d32223926387b953",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot1/WM-T-S-ASTRA-R09/public_outcome.json": "d1fe81ae6f645928e3fb89a498461c9e884c06f3abc2f43276c0ccd11bf169eb",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-ASTRA-R09/score_summary.json": "394b3fba9b54daeb2a198efd6ed151665055bd49253fd8a472cc269f35dfdc52",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-ASTRA-R09/score_summary.json": "394b3fba9b54daeb2a198efd6ed151665055bd49253fd8a472cc269f35dfdc52",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-ASTRA-R10/public_outcome.json": "ba50dee584a397d924b5668ee5701f6f1998b0d206ca5410ab23c1d417e7a56f",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot1/WM-T-S-ASTRA-R10/public_outcome.json": "ce8446c89574cdd9a023e70fcddb700021e3e1ee47f4edc16ac95d1fcc30b2ac",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-ASTRA-R10/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-ASTRA-R10/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-SOL61-R01/public_outcome.json": "bd801318761196926d410a21030895ce88185d8c1612bf17b79b58160d9f5b6d",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-SOL61-R01/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-SOL61-R01/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-SOL61-R02/public_outcome.json": "323711a8c1dafba41886ac97decd7a028e81793a1393cf9ab88318cc085a0eda",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot1/WM-T-S-SOL61-R02/public_outcome.json": "539e418889975e6bf2ad82c688b3dd369edf3bc538a022ab94292b1acbba9a41",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-SOL61-R02/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-SOL61-R02/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-SOL61-R03/public_outcome.json": "1361ba07724f1d77f8f5e1b53f9b003e96dc625bab95e9896a77ab623b45dad7",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot1/WM-T-S-SOL61-R03/public_outcome.json": "2587b78b19da813190a11ce09b90035b817503aa7cfa8bfc6dd01ca1dad27a74",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-SOL61-R03/score_summary.json": "9a4096139eb71c58cd01a500bd676ca6158acf3a733c105ad8c25cf66dae5e3e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-SOL61-R03/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-SOL61-R04/public_outcome.json": "6c93a3edc4e91d2dee3f1866b3b442f373baa634d188221b2b3263075702b23d",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot1/WM-T-S-SOL61-R04/public_outcome.json": "ad282e22443aeca34fe2a3b8e876d68efc2b41d82197e601825cfaa3cafa5cdb",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-SOL61-R04/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-SOL61-R04/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-SOL61-R05/public_outcome.json": "cc8eb8259fa58ae4a078222f006c3a7ba5edb577d007dd4ac6c225f2fadc8925",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-SOL61-R05/score_summary.json": "94e9a366c1889dd31b3d8660646e8e1c1ac9b49bd10ed4eb750c12d7e6fdd2d2",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-SOL61-R05/score_summary.json": "94e9a366c1889dd31b3d8660646e8e1c1ac9b49bd10ed4eb750c12d7e6fdd2d2",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-SOL61-R06/public_outcome.json": "b84a73254e768c96a0ddae30fa05cea50f97c3d92b11acf62a523ee819023588",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot1/WM-T-S-SOL61-R06/public_outcome.json": "13cad304a8a1076a9f6e632c226adcb3348c9fd5fa217aca4c57ad3979f60cf0",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-SOL61-R06/score_summary.json": "9a4096139eb71c58cd01a500bd676ca6158acf3a733c105ad8c25cf66dae5e3e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-SOL61-R06/score_summary.json": "9a4096139eb71c58cd01a500bd676ca6158acf3a733c105ad8c25cf66dae5e3e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-SOL61-R07/public_outcome.json": "73128717121a1c6755e5b1d0485ab62a97e2b91a0ac11db384f7b17ea90a40d0",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot2/WM-T-S-SOL61-R07/public_outcome.json": "e05fdd93c974745b922c439281ce8cc4301ceeb1072e6f35cff50345fe172ab0",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-SOL61-R07/score_summary.json": "b8e082d78f4227c0ad1cd185e45997f3603c2143ac680765a6b8a0f8f5cb0eef",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-SOL61-R07/score_summary.json": "94e9a366c1889dd31b3d8660646e8e1c1ac9b49bd10ed4eb750c12d7e6fdd2d2",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-SOL61-R08/public_outcome.json": "3563d8ffc9f183da34a863ff577aa7d4dcc9182ff3cf32ada4b0517ab893e8ec",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot1/WM-T-S-SOL61-R08/public_outcome.json": "4dd9b69f400549308c80d39a0c5d34e6e44e82e18ba68f21533a73536d57622e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-SOL61-R08/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-SOL61-R08/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-SOL61-R09/public_outcome.json": "16c5222c5c27bbde64d676b2e5669184cb7e79d7209c330574c7a2aa228e5fdd",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-SOL61-R09/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-SOL61-R09/score_summary.json": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot0/WM-T-S-SOL61-R10/public_outcome.json": "9416f17ff66c7517fce57b712dc9e134cf65af16d33d88ffdc70d4c50279bd87",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/public_shot2/WM-T-S-SOL61-R10/public_outcome.json": "3d97d3d44c93c749ef28c159c4627a38f6b145faa8438e6cf237b206c2a911d0",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/original_phase_namespace/evaluation/phase_selected/WM-T-S-SOL61-R10/score_summary.json": "b8e082d78f4227c0ad1cd185e45997f3603c2143ac680765a6b8a0f8f5cb0eef",
+    "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/evaluation/phase_selected/WM-T-S-SOL61-R10/score_summary.json": "d12530ed07cbbf08696d3369f32f967773a53081e4ae609ddf0feedbfb3368e4"
+  },
+  "primary_scores_changed": false,
+  "note": "Explicit views reconstructed from primary per-run outcomes; older flat endpoint export did not reliably distinguish original and selected fields. Original export retained."
+}

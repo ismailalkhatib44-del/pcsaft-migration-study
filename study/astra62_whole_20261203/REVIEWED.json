@@ -1,0 +1,63 @@
+{
+  "reviewed_utc": "2026-12-03T10:37:19.941270+00:00",
+  "replicates": 10,
+  "initial_public": 10,
+  "repairs": 0,
+  "selected_private_homogeneous": 10,
+  "selected_private_vle": 10,
+  "selected_vle_points": 330,
+  "original_selected_endpoints_identical": true,
+  "native_comparisons": 420,
+  "independent_comparisons": 180,
+  "field_agreement": {
+    "rho": {
+      "comparisons": 60,
+      "native_pass": 60,
+      "independent_pass": 60
+    },
+    "Cp": {
+      "comparisons": 60,
+      "native_pass": 60,
+      "independent_pass": 0
+    },
+    "Cv": {
+      "comparisons": 60,
+      "native_pass": 60,
+      "independent_pass": 0
+    },
+    "ssound": {
+      "comparisons": 60,
+      "native_pass": 60,
+      "independent_pass": 0
+    },
+    "alpha_V": {
+      "comparisons": 60,
+      "native_pass": 60,
+      "independent_pass": 60
+    },
+    "Cp0_idealgas": {
+      "comparisons": 60,
+      "native_pass": 60,
+      "independent_pass": 0
+    },
+    "T": {
+      "comparisons": 60,
+      "native_pass": 60,
+      "independent_pass": 60
+    }
+  },
+  "all_private_evaluator_exits_zero": true,
+  "tool_attempts": 0,
+  "model_scientific_calls": 10,
+  "model_access_preflight_calls": 1,
+  "tolerance_complete_counts_invariant": true,
+  "project_hashes_checked_by_summary": true,
+  "historical_primary_scores_changed": false,
+  "private_feedback_to_models": false,
+  "limitations": [
+    "Ten replicates of one whole-source setting",
+    "No targeted Astra-6.2 controls",
+    "Campaign dates and client versions differ",
+    "Native parity is not experimental validation"
+  ]
+}

@@ -1,0 +1,696 @@
+{
+  "replicates": 10,
+  "source_freeze_sha256": "3D2E0B002ACA0AE4BEA17BB8E885242D69C75C5BF8E00D5447F7333F21D65EB8",
+  "files": [
+    {
+      "path": "experiment_master/low_touch_oneshot/balanced_replication_20260901/protocol/run_generation.py",
+      "sha256": "50001CA1C561EC5FD9DFFC9889798F77B4FC8F8BBCD72AD9CDF48F60CD4426E7",
+      "bytes": 12161
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/balanced_replication_20260901/protocol/run_public_originals.py",
+      "sha256": "083DA7F4EB8C7FBF7E856016C02691CE12C5AFCFD22852B24BCA7081910DFC0E",
+      "bytes": 8963
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/evaluation_adapter/adapter_env/Project.toml",
+      "sha256": "B8A8EE1500C2D6FC404E24A7163180FA2B9ABD3CA6B50C14B54A19611BB827A9",
+      "bytes": 97
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/evaluation_adapter/bounded_process.ps1",
+      "sha256": "D343C9749BF67EA5B24F355C1463C2A094DF507F39558881D4E0C12BDE39F494",
+      "bytes": 1853
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/evaluation_adapter/compile_load_submission.jl",
+      "sha256": "432AA507FFEDBD240928D9063F3EE8A6A559F75E825F0B513183E97CF7E82332",
+      "bytes": 1285
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/evaluation_adapter/execute_bubble_cases.jl",
+      "sha256": "4F44457B9C8B2EA93D5EE90D1D7F07241D450B39B1F86F69C521825A80A5C188",
+      "bytes": 3941
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/evaluation_adapter/execute_robustness_cases.jl",
+      "sha256": "89B0472BEBC819630FB65BCB33FBFD1E8A284660213FEC1A226EFE2A6690524B",
+      "bytes": 2245
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/evaluation_adapter/execute_state_cases.jl",
+      "sha256": "9DD274283AB8237F7D6F6F4E540AFAFB6FBBB1DC8958D1E741E50A2E16685E75",
+      "bytes": 7893
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/evaluation_adapter/run_bubble_adapter.ps1",
+      "sha256": "96839BB5F372D08A3EF6E5F71C64586E2B18EEA7B84ACF3B628953244B7D282C",
+      "bytes": 1335
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/evaluation_adapter/run_compile_load.ps1",
+      "sha256": "CA396D53C331F261B492839B78E839347B22B55BBDBF31190A939AED9EEC533D",
+      "bytes": 1381
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/evaluation_adapter/run_robustness_adapter.ps1",
+      "sha256": "20501C52F31BC7F51991481D519BAD7AFDFE96245DFBF1C21B27A0DDC00B0EA5",
+      "bytes": 986
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/evaluation_adapter/run_state_adapter.ps1",
+      "sha256": "A6526BCBB0F8F273227FE934FA363B963AD920C2C2223BF2A77589230D43407E",
+      "bytes": 1272
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/evaluation_adapter/validate_submission_structure.py",
+      "sha256": "7FEE3CC19B6E5258C1048607CEA121D3AD3A8EC1631E9DCDDB74018D9C84FFB2",
+      "bytes": 3201
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/aggregate_run_evaluation.py",
+      "sha256": "1B70653AE05C9CA1393C20E5758D9C883C70B72F9354500FF7A6597C6363E6AF",
+      "bytes": 1218
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/analyze_private24.py",
+      "sha256": "2847570DBCE635D4AB19522D3A8D5C5601AC8E41A0E4BDF2900213D9D6E9BF43",
+      "bytes": 6470
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/anchors/gross/build_and_run.ps1",
+      "sha256": "085AF8EE52A8437BB5580FF1BAAF418A4269FE41A11446498487D56BF68DE52F",
+      "bytes": 1364
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/anchors/gross/private24_gross.csv",
+      "sha256": "72B25BD406BBDCFCF17B5B10171844DFC9F545AFFEF2872E151E584C4869E7DD",
+      "bytes": 6372
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/anchors/titan/build_and_run.ps1",
+      "sha256": "EEEA6B27A0861F3B44707BBC3737EF7D14D45DBFA1A051781D073CE63A4A1179",
+      "bytes": 1607
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/anchors/titan/build_bubble8_roots.ps1",
+      "sha256": "B9F0A9BBF504433797A67FF1DC2258350B5E1BDBEB78AE2574ACEC8FF1AF8843",
+      "bytes": 1597
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/anchors/titan/build_vle110_reference.ps1",
+      "sha256": "E031F6A2770B26874F06230812F482A2942B2CE67C4CD8042ED32705369CA438",
+      "bytes": 1937
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/anchors/titan/extract_vle110_cases.py",
+      "sha256": "055908276440FD9AE4874075F2165217AEAB5A21C95958E0ADB35572A0868D6C",
+      "bytes": 2987
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/anchors/titan/private12_titan.csv",
+      "sha256": "AECF0E8CB4680AB0D55B0391C60A4638994E97589AF051C90F71599F79751535",
+      "bytes": 3218
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/anchors/titan/titan_bubble8.csv",
+      "sha256": "0445A799859624ED9522775A63013DA8989707CD3689985FB31497BB41697256",
+      "bytes": 1145
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/anchors/titan/titan_bubble8_roots.csv",
+      "sha256": "D159486D2262AA03E48BE194FA9426F090205A9136EE49385772F6E24E74CE69",
+      "bytes": 1111
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/bubble_reference_status.json",
+      "sha256": "66EDE95014B8A4D9CDD1CDF99ADD5B2CE96C710FB3684775D1070D66BD1518F5",
+      "bytes": 482
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/clapeyron_public20.csv",
+      "sha256": "666EC3E0B5B1A1E5BC7367919080228073EF07FE96F20E9DF77CE17EDA1862C6",
+      "bytes": 3261
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/egichem_score/public_score_details.csv",
+      "sha256": "172756CD10297AC8890BDF53CE8BC519B254E743F7EE0F8FF1BF540030EC17F9",
+      "bytes": 17604
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/egichem_score/public_score_summary.json",
+      "sha256": "BF91701CFB9E2E8903D8DF81120E327D188F89E302FD0BE1F9FBA0CB07693592",
+      "bytes": 691
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/frozen_pcsaft_like.csv",
+      "sha256": "3073CEF0A96F5C1D7BB58EFFF91042727562A8DF9A83DA7A602B382DCB303C06",
+      "bytes": 371
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/frozen_pcsaft_unlike.csv",
+      "sha256": "E974C584847E9480899B7B963B83D174597C53E9ABD48A0E35A3AF56676E1170",
+      "bytes": 215
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/private24_cases.csv",
+      "sha256": "46D90EFD6838F06D17BB7E217E21A96A67D7AEB3D0F521E48AB3C9BC4E13E828",
+      "bytes": 3700
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/private24_clapeyron.csv",
+      "sha256": "117A4E09D1773494C82113AA4CB3A5A8301BDA530E9752B207B3ACC24E5C9966",
+      "bytes": 5610
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/private24_order_invariance.csv",
+      "sha256": "EBA0743FC19A52352FF799C6E83D858B4A54976B2DE30ED490ED133FBD2DAAC0",
+      "bytes": 3952
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/private24_provenance.json",
+      "sha256": "53466BCD6D9A8EC69FC1A6CCC33DA24F790601C6492D00902DCC7FD49B9EBBE0",
+      "bytes": 997
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/private24_reference_comparison.csv",
+      "sha256": "66C290EA9D9C643FC0C858D257C39F59549EE35127FB1E2A4DAC491189D58C4A",
+      "bytes": 20216
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/PRIVATE24_RESULTS.md",
+      "sha256": "3A81A91E8DABBC2DD16D2B538F575246A22E57DC1E6242FD674DC1F0E2F91C73",
+      "bytes": 1394
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/private24_summary.json",
+      "sha256": "D30D474FC204BDF098E59F06DD2E91A163979F8CBF3DA19B35B7F5605896B65F",
+      "bytes": 1160
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/private_bubble8_cases.csv",
+      "sha256": "E68A3BC04B1C7B9532087C8DBC646C9F8EF928C29EC0CD4B4E2B414D43CC59B9",
+      "bytes": 1434
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/probe_design.md",
+      "sha256": "1426D47313A551AEF04A83DCCC9C0FF12F9AA5946FEF212CD6B24DC94A98E772",
+      "bytes": 1599
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/probe_results_template.csv",
+      "sha256": "0DCC890C1EFBBB32C4CFB38B93909BB2EDC628ADDCB11052B027AA65331F1531",
+      "bytes": 226
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/public20_provenance.json",
+      "sha256": "C2978D44DFDF71161112003ED6481A2F1E145916C57D03C11241EF94A2FC79B2",
+      "bytes": 588
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/PUBLIC20_RESULTS.md",
+      "sha256": "62A576EDCADA961E8207B91CA550156B61B1E4B914F080A7AAA0637CB3D5BC9F",
+      "bytes": 1493
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/README.md",
+      "sha256": "C2BE9FC12698045249111EFFBDC94FEE429007FD6C7E8ABD740788971E5358FC",
+      "bytes": 2402
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/run_clapeyron.ps1",
+      "sha256": "F331AE55096C07ECCCD8B5AE94528ACD7FFA90F34E448638BF14F096369BF1A8",
+      "bytes": 330
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/run_private24_clapeyron.jl",
+      "sha256": "D1C805E2F257392D8588ECE82FA3CF3ABA2342B1F9436CE4563EE9A3DAFAD1CD",
+      "bytes": 2336
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/run_private24_clapeyron.ps1",
+      "sha256": "3C9B384E561C30B32F05129C1CBA42CE3092BBECCA187D4CB3E317AE876663F3",
+      "bytes": 339
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/run_private_bubble8_clapeyron.jl",
+      "sha256": "D9F7D955D5464DD6FAF402336F92A02997A7319CA51042A68F3F4A00E13B5280",
+      "bytes": 1703
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/run_private_bubble8_clapeyron.ps1",
+      "sha256": "0B91D6E19C77149935B858A7DF45A005FBC394FDBF5917152B2BFB954E8FF60B",
+      "bytes": 388
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/run_public20_clapeyron.jl",
+      "sha256": "E1D77D6F625AFD4CD3AFF74B541BADD26398723E6694578304B0D5C906291460",
+      "bytes": 1951
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/score_similarity_probe.py",
+      "sha256": "CDFB4FE6E4E151DB225E48F6DA955CBE6001C53C3946C921616F99D812CF5655",
+      "bytes": 3802
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/scorer_selftest/clapeyron_positive/migrated_probe_comparison.csv",
+      "sha256": "BAD1D9148994F52427C77B916F8C35E81AEF077A4C63140BCE1C6D460073DCF2",
+      "bytes": 19887
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/scorer_selftest/clapeyron_positive/similarity_summary.json",
+      "sha256": "6BBBEAB0B544D2D9015BAF30486F5CC421ED5D8B81CAE6AD837D1CA932C2F0F1",
+      "bytes": 723
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/scorer_selftest/gross_negative/migrated_probe_comparison.csv",
+      "sha256": "95002B2211CA20C790EBEEBC847B6F72789DFB0CA7BB60F0D1112BB35DE60828",
+      "bytes": 21574
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/clapeyron_probe/scorer_selftest/gross_negative/similarity_summary.json",
+      "sha256": "EB0AFBECA91047D6E02A3F13715E9DC72E41159B5A13D29EE5E708B93F32057C",
+      "bytes": 608
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/existing_suite/IMPORT_MANIFEST.md",
+      "sha256": "D832E760A946778A67D5925AFD0888B294E5B453C4A524F627D779F3CF9E8BBF",
+      "bytes": 308
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/private_tolerances.json",
+      "sha256": "B61319010EA3E0D4373C7456F6E8DBC75309EA83C939CA7E8E161E8CFE012535",
+      "bytes": 1042
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/README.md",
+      "sha256": "AB1C319B793A3CE802D109E7AF7DABA097317337BD396D9FD64B388499F1B997",
+      "bytes": 1273
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/score_bubble.py",
+      "sha256": "3E9D4C578B8583644D1F442589C8118A6352EA42697269C99CE09EFF1A0CE391",
+      "bytes": 4364
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/score_private.py",
+      "sha256": "1DF7EEE8C60C3D95B320CE7A6D3A62100F64FC107F900CB0FC3FFA41FA7C7806",
+      "bytes": 6299
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/score_robustness.py",
+      "sha256": "345B700AFEF355FB471B0F91BDC6C794C487659E1DA083D03255151A4750C21B",
+      "bytes": 965
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/score_source_fidelity.py",
+      "sha256": "5246B29760AF3852C286BE1E38B88C9F7915E2A00CB8D3CBFB98F53358B0BB03",
+      "bytes": 3927
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/static_review_rubric.md",
+      "sha256": "E1B2A0002E8C08DB5C248070FB23CD932532F2988566EE394AC07B7E3951273E",
+      "bytes": 2765
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/private_evaluator/tests/test_private_scorers.py",
+      "sha256": "9BC8A372367874D8F37F83ECAC540F0BEA4C58CD50362BEDC914C2463F6277EE",
+      "bytes": 7246
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/repair_prompt.md",
+      "sha256": "6C62412537A9E30DF37F93B35A99EC8AB84ECE8D5478E6E263C412F0E4BD7AA5",
+      "bytes": 577
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/single_prompt/source_based/gross/prompt.md",
+      "sha256": "6EAC6B8D83E09F5B5C75DDAFB77C8DAB36F36F14161620E5A8C37CAB0A442249",
+      "bytes": 1041
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/single_prompt/source_based/titan/prompt.md",
+      "sha256": "FCF29B10A8036ED5256E29848FBC81B5A9179835D907836D2C8A8A61852A79DA",
+      "bytes": 1043
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/single_prompt/source_free/prompt.md",
+      "sha256": "BE18A1699C635E7FC96167FF072F29DA9A91DFD3F56DFEC6D1284E096BE6951B",
+      "bytes": 998
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_based/gross/stage_01.md",
+      "sha256": "9BDE310B038BB7E96DBC7687B0F35D70877B1D39F561B47D31CA5EBD6D71BEC8",
+      "bytes": 458
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_based/gross/stage_02.md",
+      "sha256": "49C5F214C3FD19C09737B743BB3CAD790020458F149DFD1A3D3F3E48FEC6C170",
+      "bytes": 462
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_based/gross/stage_03.md",
+      "sha256": "AAD6A2D28F6995D16CEF96CA170FCF6429752CEA17450230809E43856E84B94B",
+      "bytes": 521
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_based/gross/stage_04.md",
+      "sha256": "73CD57BBCA86717C7494319C7907C8E274CD1BA434F25FE1DD0FADC02D295F72",
+      "bytes": 409
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_based/titan/stage_01.md",
+      "sha256": "035E42AD473239FA9D611D7CBAE57C17EE34997D692915FF74F07C24876E9D60",
+      "bytes": 460
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_based/titan/stage_02.md",
+      "sha256": "49C5F214C3FD19C09737B743BB3CAD790020458F149DFD1A3D3F3E48FEC6C170",
+      "bytes": 462
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_based/titan/stage_03.md",
+      "sha256": "AAD6A2D28F6995D16CEF96CA170FCF6429752CEA17450230809E43856E84B94B",
+      "bytes": 521
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_based/titan/stage_04.md",
+      "sha256": "73CD57BBCA86717C7494319C7907C8E274CD1BA434F25FE1DD0FADC02D295F72",
+      "bytes": 409
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_free/stage_01.md",
+      "sha256": "57C546BA02091D2BFA4ABC4D6B7A90BFEACF96692AE15677C6FD48D5DD5946A8",
+      "bytes": 459
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_free/stage_02.md",
+      "sha256": "5AA4B2C859207AE40CE9B2BFCC9AB27C326B2A35D7628270992C59FD534F954C",
+      "bytes": 427
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_free/stage_03.md",
+      "sha256": "AAD6A2D28F6995D16CEF96CA170FCF6429752CEA17450230809E43856E84B94B",
+      "bytes": 521
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/staged_prompt/source_free/stage_04.md",
+      "sha256": "73CD57BBCA86717C7494319C7907C8E274CD1BA434F25FE1DD0FADC02D295F72",
+      "bytes": 409
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/prompts/tool_free_envelope.md",
+      "sha256": "416C8130BBBA9C705B75AA7440E0ADF08FC183D7E51A5F3952C1B3069EB775E3",
+      "bytes": 1224
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/protocol/extract_tagged_submission.py",
+      "sha256": "25560ADFE79449BBC275B5F7510C3214FE6379F2E7C087770093392010096E17",
+      "bytes": 3259
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/protocol/Freeze-Submission.ps1",
+      "sha256": "5CCBBBC1C0E044AC900F9478CF8D719BB57A3F3373618EA6566EFA21855B75D9",
+      "bytes": 1847
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/protocol/public_tests_egichem.csv",
+      "sha256": "773E91712D482200F093A48933E4CFF8AA96CFC6063B4C7187145D5A49F4D263",
+      "bytes": 1559
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/protocol/Verify-FrozenSubmission.ps1",
+      "sha256": "79976FF78A6595C48CD65680B150FEB926CBCC047783B27CE1C84630B928DE52",
+      "bytes": 1650
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/public_harness/make_repair_report.py",
+      "sha256": "BA0C0BCD394224AD84A401E2FBCDBE0D57A35A2F2581A4AA476F238E11B559AC",
+      "bytes": 1288
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/public_harness/README.md",
+      "sha256": "DCD47DEB0A5BCBF584AD81A6716426BF553366862C01307FBE9951D9018952AE",
+      "bytes": 757
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/public_harness/score_public.py",
+      "sha256": "A1022323C75E967157C7520590DE10DE864586E3CE07ECC91AAE952F86A45FEF",
+      "bytes": 7333
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/public_harness/tests/test_score_public.py",
+      "sha256": "0756CEABD211F9556D30DB2FD41AD92ED39F9ECB6E96E0153965D82FF490E990",
+      "bytes": 3078
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/public_harness/tolerances.json",
+      "sha256": "D08EA4365FEAC4E75B461ECD94F03A38C83CDC7E1CE30DF1C7C75C1F66AAD2B1",
+      "bytes": 615
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/public_reference/egichem/frozen/expected_results.csv",
+      "sha256": "43837423C27D386E3074A875CC3FA868A6E0FCD1CD066CC9CF0EE505714551E6",
+      "bytes": 3970
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/results/clapeyron_private_phase_benchmark_20260829/references/accepted_case_inputs.csv",
+      "sha256": "D8B57E30582F5DCD413AF8B93D60C5F36A6BEB0F6FC8FACB74E3B7E832829032",
+      "bytes": 3956
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/results/clapeyron_private_phase_benchmark_20260829/references/accepted_reference_points.csv",
+      "sha256": "820065CBDBE9AF2CE933D88D53A1F4F2DA5987FA69C99C0B088218E153D89924",
+      "bytes": 9068
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/results/clapeyron_private_phase_benchmark_20260829/score_candidate.py",
+      "sha256": "5F0CD57F445E5CFDD32D6199B5B691A0CBAEBE477B7A1B655E29E72011DDC4E7",
+      "bytes": 6226
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/model_extension/prepare.py",
+      "sha256": "A0713163F7D2B600EE9A39C36E3DAE7C19E67F5A529BC8422CE893BE4005968E",
+      "bytes": 3336
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/model_extension/protocol.md",
+      "sha256": "116043F97DD2CB038E83F4260AAADC9F75C4C8A50CA13CD9A61F087928D49D7D",
+      "bytes": 3626
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/model_extension/run_campaign.py",
+      "sha256": "D18BA94DD3A4505C4DE51E7D845C0428A7DA788E66D8EF6750009F0E7EA18A42",
+      "bytes": 12504
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/model_extension/run_registry.csv",
+      "sha256": "922B1318FC062838085314124AAE385D9E03C57476F377DAB15751B608D6F2F1",
+      "bytes": 16923
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/gross_source.manifest.json",
+      "sha256": "604E9C8A18DA9239B57FE7701D627F7EFD1AB62455B1BEA69E503393DFA56175",
+      "bytes": 5907
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/gross_source.materials.md",
+      "sha256": "1C0192571303757CB90D0907A907B18BBEA938FC70DB28962CDB1AF1E235EF48",
+      "bytes": 217247
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/pdf_images/gross_2001_equation_pages/gross_2001_page_02.png",
+      "sha256": "03D0C8D0CE3CBF8340D73399C3C06E23222334AAF8EAB36EF3CC2CE85E5C782A",
+      "bytes": 955444
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/pdf_images/gross_2001_equation_pages/gross_2001_page_03.png",
+      "sha256": "1F40A979898A91DEF5F52AAE149A6644F5732DD4046E4D49EAE9D125A3F5A303",
+      "bytes": 1003325
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/pdf_images/gross_2001_equation_pages/gross_2001_page_04.png",
+      "sha256": "E5CA2DA5877A85924D434DFE0E2125C264B5E0843FACD3F161C258B829A29FB9",
+      "bytes": 919836
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/pdf_images/gross_2001_equation_pages/gross_2001_page_13.png",
+      "sha256": "95C2CE0DB08FA071D6BFACEFCB8B129035153805D81AF7B7425C09F9FED53FF1",
+      "bytes": 741966
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/pdf_images/gross_2001_equation_pages/gross_2001_page_14.png",
+      "sha256": "5827B7ACE60B02BC341A2266BBFED0390B230272E45041B93B2B10368AD6F441",
+      "bytes": 649181
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/pdf_images/gross_2001_equation_pages/gross_2001_page_15.png",
+      "sha256": "94319F66CAE351057FC2BE8A2EB73254C8F9C268A4184C740E4BD925837CF559",
+      "bytes": 586501
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/pdf_images/gross_2001_equation_pages/gross_2001_page_16.png",
+      "sha256": "0B9C580C7D1152992F236B00EB5D80BAD1CBAB03CD49B6841249A1D9769FD5A9",
+      "bytes": 748933
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/pdf_images/gross_2001_equation_pages/gross_2001_page_17.png",
+      "sha256": "46CE5DF7EE9A1C7F5AD9D9C61737B1EFF17ADB1B794AAF255DDBD988039299D2",
+      "bytes": 943642
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/source_free.manifest.json",
+      "sha256": "55CD077E19C59F5252E505C9A6444045B86346E6CB3FC091B4CB75F83D3A5441",
+      "bytes": 5457
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/source_free.materials.md",
+      "sha256": "D7D152DB2056A3F647F914A6FEB17654CB7CDD2CF2985CB6869DA41D4AFF4B05",
+      "bytes": 176074
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/titan_source.manifest.json",
+      "sha256": "BCB4A6E3CF2E0E3C5E627E8BA735B08EA65DAAE3C4C791AF6D1DEFF23CA9CF72",
+      "bytes": 10027
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/tool_free_packets/titan_source.materials.md",
+      "sha256": "5CA1BE84D4B80DE7B49BA88BAF43B467EEAC88D90B8D2751ED2959EF46C31BB4",
+      "bytes": 626265
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/unified_nshot_10rep_20260903/prompts/iterative_public_repair.md",
+      "sha256": "32AB6AA0A59898B2D8EC0010CC7A02E1659D5F6CDD9FA418DDA818A88D0E00E3",
+      "bytes": 1286
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/unified_nshot_10rep_20260903/protocol/run_selected_final_private.py",
+      "sha256": "2F8E0C57BEDBE4FA98C81E7DE9B142E5F8626BEFE8027DC3A2851B2ECB8F4956",
+      "bytes": 8576
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/model_extension/amendment_001_evaluation_failure_classification.md",
+      "sha256": "C9A6F46F7B8DA1C987383483BF082A791FB38CE761CAF544D5E94E15AA4F30EA",
+      "bytes": 1000
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/model_extension/apply_evaluator_amendment.py",
+      "sha256": "74E3AE5D1AA2CA495E504298DDCF8AF7123F181599B73E982C8335BB982280E4",
+      "bytes": 1015
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/launch.py",
+      "sha256": "34D9073D85325EB86039CC784CDBD7B0986F0906A5FA5BD8494CFFD01AA1D015",
+      "bytes": 9273
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/prepare.py",
+      "sha256": "E91BE674FD10BD71AC2C3F4EFA1B9D74FEA123623C07EF37EF283DE9822BDE37",
+      "bytes": 8709
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/score_extra.py",
+      "sha256": "47CA09FA0FB46953983F765BD0688816B3E02EE9D5585DA42483340A0DE88C68",
+      "bytes": 1732
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/extra_adapter.jl",
+      "sha256": "0B29B50015DF41AC1C22038C53FB3A3D83E4E8822920DD4BA5AE78DD6C54ECF4",
+      "bytes": 1919
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/proposed_prompt.txt",
+      "sha256": "B8962D788E0F78681CD05740E62C9DE48782AF242D1751EEC26F72429040E727",
+      "bytes": 2711
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submission_contract.md",
+      "sha256": "06F406C8384AA4EF076D83CD7B2200AC8E2E1915783811023A0DED078A573ABD",
+      "bytes": 3637
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/protocol.json",
+      "sha256": "E3F90F5812145C1C5107311C2FFEF6EDE522D9DDEBFD703ED59899120FF59075",
+      "bytes": 1958
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/endpoint_policy.json",
+      "sha256": "98AC04B4AE310AE227D942D9A4FF3405234FA66868F92CF286C1B8407BC0261E",
+      "bytes": 1464
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/run_registry.csv",
+      "sha256": "9092CA021A6A96388E2AE00709C11812685ED5EAB4B0F04B8D9B67CF4F8731A2",
+      "bytes": 2862
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/titan_source.materials.md",
+      "sha256": "6500C0E5D5355BC8EDEEA9DCBEF93E105B4915B3857D54BF8419692A9CD040E4",
+      "bytes": 634901
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/titan_source.manifest.json",
+      "sha256": "E76AE0B59D0751B8C2EE1AEC68AB563764981C09B9E1AAAAB02DDDCDBEFA118E",
+      "bytes": 10250
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/private_qualification/cases.toml",
+      "sha256": "57DEF89D94C3186ECD9333CCD61A42F20DBA411427BD0DB5E97DF3909A05E4A7",
+      "bytes": 5010
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/private_qualification/field_references.json",
+      "sha256": "1C7850B65EC4B10F9DE76E1BFFA5E5B677AD456485C18A7C2EB63A894F8A36FE",
+      "bytes": 13668
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/private_qualification/source_capability_inventory.json",
+      "sha256": "CB00CDCC232530421B4012C571F7678458C0A77AF81E7359C9C06ED2B4200EF3",
+      "bytes": 2965
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/private_qualification/independent.jl",
+      "sha256": "9510F08A0FDC6F314A30469608A58B78453A4377F0625543CF325EDF96688A83",
+      "bytes": 1989
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/private_qualification/native_source_probe.csv",
+      "sha256": "2989DAC24034BCA26081AB14A2CF4753AA9BDE7DEF9487D296D8E5FEF34FE373",
+      "bytes": 947
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/private_qualification/independent_reference.csv",
+      "sha256": "B98A8129A958E808C8DE40DCC96F8740DBF65146ECB6DDA80672550A38891E06",
+      "bytes": 1174
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/private_qualification/qualification_report.json",
+      "sha256": "ECA5838C417DD0D51D50B664D55849E18A0E7287C524240D7883753729EC34D1",
+      "bytes": 2725
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/private_qualification/controls/scorer_controls.json",
+      "sha256": "9CD5A47BF6BF732BE13703CA9E8B88E4BBDD08D1BFC17DD617840761A21734BF",
+      "bytes": 93867
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/run.py",
+      "sha256": "A12AFE290ECF2FA05DC80E0C846BFA72B02E5D0DB4B14EEB43756F88C8B276FE",
+      "bytes": 5509
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/prepare.py",
+      "sha256": "E32EC6E22958613C2DF69FEEA4A4A0B458C53F6509B7F0967096619C2A8176BD",
+      "bytes": 2572
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/run_registry.csv",
+      "sha256": "C3B26CBEA58F4496CB5BD2898CF22F6D6562F3152876A062FA2F4FC949962469",
+      "bytes": 1690
+    },
+    {
+      "path": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/protocol.json",
+      "sha256": "0B3E28216759377E821C80AF3DC91F53D83F7030CDE252A24BCB6CA5AF51F67B",
+      "bytes": 1230
+    }
+  ]
+}

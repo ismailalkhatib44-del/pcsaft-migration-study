@@ -1,0 +1,282 @@
+[
+  {
+    "run_id": "WM62-T-S-ASTRA62-R01",
+    "multiplier": 0.5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R01",
+    "multiplier": 1,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R01",
+    "multiplier": 2,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R01",
+    "multiplier": 5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R02",
+    "multiplier": 0.5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R02",
+    "multiplier": 1,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R02",
+    "multiplier": 2,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R02",
+    "multiplier": 5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R03",
+    "multiplier": 0.5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R03",
+    "multiplier": 1,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R03",
+    "multiplier": 2,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R03",
+    "multiplier": 5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R04",
+    "multiplier": 0.5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R04",
+    "multiplier": 1,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R04",
+    "multiplier": 2,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R04",
+    "multiplier": 5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R05",
+    "multiplier": 0.5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R05",
+    "multiplier": 1,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R05",
+    "multiplier": 2,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R05",
+    "multiplier": 5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R06",
+    "multiplier": 0.5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R06",
+    "multiplier": 1,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R06",
+    "multiplier": 2,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R06",
+    "multiplier": 5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R07",
+    "multiplier": 0.5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R07",
+    "multiplier": 1,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R07",
+    "multiplier": 2,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R07",
+    "multiplier": 5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R08",
+    "multiplier": 0.5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R08",
+    "multiplier": 1,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R08",
+    "multiplier": 2,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R08",
+    "multiplier": 5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R09",
+    "multiplier": 0.5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R09",
+    "multiplier": 1,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R09",
+    "multiplier": 2,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R09",
+    "multiplier": 5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R10",
+    "multiplier": 0.5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R10",
+    "multiplier": 1,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R10",
+    "multiplier": 2,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R10",
+    "multiplier": 5,
+    "passing_states": 33,
+    "complete": true,
+    "changed_states": 0
+  }
+]

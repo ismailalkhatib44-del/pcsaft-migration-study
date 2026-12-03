@@ -3548,5 +3548,95 @@
     ],
     "coverage_control_reused": false,
     "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R01",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R02",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R03",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R04",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R05",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R06",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R07",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R08",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R09",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R10",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
   }
 ]

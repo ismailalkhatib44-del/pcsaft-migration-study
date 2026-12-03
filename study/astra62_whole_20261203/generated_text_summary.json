@@ -1,0 +1,80 @@
+{
+  "replicates": 10,
+  "model_calls": 0,
+  "candidate_executions": 0,
+  "calibration_warning_replicates": 10,
+  "self_test_constant_replicates": 10,
+  "clapeyron_reference_replicates": 0,
+  "records": [
+    {
+      "run_id": "WM62-T-S-ASTRA62-R01",
+      "readme_sha256": "8fcf41e9c022d8048c8e1f84b6df9f78fe750aafdbe9abf92b4d5ca7e937b80f",
+      "cp_calibration_or_extrapolation_warning": true,
+      "source_constant_16_8_mentioned_in_readme": true,
+      "self_test_asserts_16_8": true
+    },
+    {
+      "run_id": "WM62-T-S-ASTRA62-R02",
+      "readme_sha256": "9607564de91f33d141b273521f06d2da8a9ccc1174ad8d5064c94ef06c97b314",
+      "cp_calibration_or_extrapolation_warning": true,
+      "source_constant_16_8_mentioned_in_readme": true,
+      "self_test_asserts_16_8": true
+    },
+    {
+      "run_id": "WM62-T-S-ASTRA62-R03",
+      "readme_sha256": "64f051da47d6575dcf7b06c35fe2f5758550a5584992fc02adc36ae3e7cc41a6",
+      "cp_calibration_or_extrapolation_warning": true,
+      "source_constant_16_8_mentioned_in_readme": true,
+      "self_test_asserts_16_8": true
+    },
+    {
+      "run_id": "WM62-T-S-ASTRA62-R04",
+      "readme_sha256": "663ea602e82bd45d2287bf644d06f894f798614b37e33cb6d6a5d7ab13243fc8",
+      "cp_calibration_or_extrapolation_warning": true,
+      "source_constant_16_8_mentioned_in_readme": true,
+      "self_test_asserts_16_8": true
+    },
+    {
+      "run_id": "WM62-T-S-ASTRA62-R05",
+      "readme_sha256": "ba06955efae618ee0f60ea0723e06c6d8070f1a06f58ed9ac2133308284f6454",
+      "cp_calibration_or_extrapolation_warning": true,
+      "source_constant_16_8_mentioned_in_readme": true,
+      "self_test_asserts_16_8": true
+    },
+    {
+      "run_id": "WM62-T-S-ASTRA62-R06",
+      "readme_sha256": "5b6f998e6b27a4ee9a3cb7d0dd5911928f08ca13c940eb13c53320fee337ef62",
+      "cp_calibration_or_extrapolation_warning": true,
+      "source_constant_16_8_mentioned_in_readme": true,
+      "self_test_asserts_16_8": true
+    },
+    {
+      "run_id": "WM62-T-S-ASTRA62-R07",
+      "readme_sha256": "811891a7fbe89131e4c101f5e27bbf412e56423c161de24d5238606a3d6b63d5",
+      "cp_calibration_or_extrapolation_warning": true,
+      "source_constant_16_8_mentioned_in_readme": true,
+      "self_test_asserts_16_8": true
+    },
+    {
+      "run_id": "WM62-T-S-ASTRA62-R08",
+      "readme_sha256": "992265210f5748096d94575423b633f0e44664c9d1f4b58a0bdfc81d2325509d",
+      "cp_calibration_or_extrapolation_warning": true,
+      "source_constant_16_8_mentioned_in_readme": true,
+      "self_test_asserts_16_8": true
+    },
+    {
+      "run_id": "WM62-T-S-ASTRA62-R09",
+      "readme_sha256": "730aa65bfdd1e2caf58ad87bc17fbd15e3dc427d1b94dda963a02159ff896fa4",
+      "cp_calibration_or_extrapolation_warning": true,
+      "source_constant_16_8_mentioned_in_readme": true,
+      "self_test_asserts_16_8": true
+    },
+    {
+      "run_id": "WM62-T-S-ASTRA62-R10",
+      "readme_sha256": "c0146bb20c4b3eae02b3068be3590940d40bcba2955535e7c6f25444d64376d9",
+      "cp_calibration_or_extrapolation_warning": true,
+      "source_constant_16_8_mentioned_in_readme": true,
+      "self_test_asserts_16_8": true
+    }
+  ]
+}
