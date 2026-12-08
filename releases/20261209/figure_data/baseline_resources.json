@@ -1,0 +1,122 @@
+[
+  {
+    "model": "Luna 5.6",
+    "phase": "Original",
+    "expected": 30,
+    "records": 30,
+    "seconds": 8675.01300000018,
+    "seconds_recorded": 30,
+    "input_tokens": 3310662.0,
+    "input_tokens_recorded": 30,
+    "output_tokens": 455218.0,
+    "output_tokens_recorded": 30
+  },
+  {
+    "model": "Luna 5.6",
+    "phase": "Repair",
+    "expected": 101,
+    "records": 89,
+    "seconds": 18654.27913770007,
+    "seconds_recorded": 89,
+    "input_tokens": 10189179.0,
+    "input_tokens_recorded": 89,
+    "output_tokens": 906060.0,
+    "output_tokens_recorded": 89
+  },
+  {
+    "model": "Sol 5.6",
+    "phase": "Original",
+    "expected": 30,
+    "records": 30,
+    "seconds": 8508.935000000056,
+    "seconds_recorded": 30,
+    "input_tokens": 3368792.0,
+    "input_tokens_recorded": 30,
+    "output_tokens": 384745.0,
+    "output_tokens_recorded": 30
+  },
+  {
+    "model": "Sol 5.6",
+    "phase": "Repair",
+    "expected": 28,
+    "records": 28,
+    "seconds": 5236.218000000081,
+    "seconds_recorded": 28,
+    "input_tokens": 3097286.0,
+    "input_tokens_recorded": 28,
+    "output_tokens": 240488.0,
+    "output_tokens_recorded": 28
+  },
+  {
+    "model": "Astra 6",
+    "phase": "Original",
+    "expected": 30,
+    "records": 30,
+    "seconds": 25950.95200000005,
+    "seconds_recorded": 30,
+    "input_tokens": 3456793.0,
+    "input_tokens_recorded": 30,
+    "output_tokens": 703178.0,
+    "output_tokens_recorded": 30
+  },
+  {
+    "model": "Astra 6",
+    "phase": "Repair",
+    "expected": 4,
+    "records": 4,
+    "seconds": 1985.2049999999872,
+    "seconds_recorded": 4,
+    "input_tokens": 401389.0,
+    "input_tokens_recorded": 4,
+    "output_tokens": 59465.0,
+    "output_tokens_recorded": 4
+  },
+  {
+    "model": "Sol 6.1",
+    "phase": "Original",
+    "expected": 30,
+    "records": 30,
+    "seconds": 24714.530999999843,
+    "seconds_recorded": 30,
+    "input_tokens": 3483115.0,
+    "input_tokens_recorded": 30,
+    "output_tokens": 776552.0,
+    "output_tokens_recorded": 30
+  },
+  {
+    "model": "Sol 6.1",
+    "phase": "Repair",
+    "expected": 7,
+    "records": 7,
+    "seconds": 2055.485999999917,
+    "seconds_recorded": 7,
+    "input_tokens": 808443.0,
+    "input_tokens_recorded": 7,
+    "output_tokens": 104859.0,
+    "output_tokens_recorded": 7
+  },
+  {
+    "model": "Astra 6.2",
+    "phase": "Original",
+    "expected": 30,
+    "records": 30,
+    "seconds": 11730.828000000212,
+    "seconds_recorded": 30,
+    "input_tokens": 3614482,
+    "input_tokens_recorded": 30,
+    "output_tokens": 606707,
+    "output_tokens_recorded": 30
+  },
+  {
+    "model": "Astra 6.2",
+    "phase": "Repair",
+    "expected": 2,
+    "records": 2,
+    "seconds": 761.0779999998631,
+    "seconds_recorded": 2,
+    "input_tokens": 192338,
+    "input_tokens_recorded": 2,
+    "output_tokens": 31404,
+    "output_tokens_recorded": 2
+  }
+]

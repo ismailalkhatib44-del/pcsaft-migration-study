@@ -1,0 +1,54 @@
+{
+  "extract_species_prop": {
+    "implemented": 10
+  },
+  "Zandmu_pcsaft_PT": {
+    "implemented": 10
+  },
+  "Zandmu_pcsaft_Prho": {
+    "changed": 9,
+    "implemented": 1
+  },
+  "read_database_pcsaft": {
+    "implemented": 10
+  },
+  "P_pcsaft_rho": {
+    "implemented": 10
+  },
+  "P_pcsaft_eta": {
+    "implemented": 10
+  },
+  "pcsaft_rhoT": {
+    "implemented": 10
+  },
+  "pcsaft_PT": {
+    "implemented": 10
+  },
+  "pcsaft_Prho": {
+    "changed": 9,
+    "implemented": 1
+  },
+  "alphaV": {
+    "implemented": 10
+  },
+  "cp_solid": {
+    "changed": 5,
+    "implemented": 5
+  },
+  "cpcv_ssound": {
+    "implemented": 10
+  },
+  "cp0_idealgas_joback": {
+    "implemented": 10
+  },
+  "univ_cst": {
+    "implemented": 10
+  },
+  "association_terms": {
+    "unsupported": 10
+  },
+  "intext_linear": {
+    "changed": 9,
+    "implemented": 1
+  }
+}

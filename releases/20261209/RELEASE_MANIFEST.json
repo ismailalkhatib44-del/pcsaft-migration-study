@@ -1,0 +1,2107 @@
+{
+  "date": "2026-12-09",
+  "unique_originals": 480,
+  "experiment_observations": 510,
+  "main_single_prompt_replicates": 150,
+  "exploratory_runs_included": false,
+  "new_model_calls": 0,
+  "new_scientific_executions": 0,
+  "source_files": {
+    "figures/main/Figure_2.svg": {
+      "source": "outputs/section31_figures_20261208/Figure_2.svg",
+      "source_sha256": "21f19d0f32ecd9d95c3ad82e8157039eab3686c1ae28f558152b5a4fbb8c6342",
+      "release_sha256": "c421b1500912d23a39f2e5239f7c73bf2cb8b3ba05382f4ddab4fe1e5d3647ba",
+      "bytes": 31504
+    },
+    "figures/main/Figure_2.png": {
+      "source": "outputs/section31_figures_20261208/Figure_2.png",
+      "source_sha256": "e21d69f899b6b04b1ca81d9afd9d01f732608fb529b6b8fc130d26da3a81173d",
+      "release_sha256": "e21d69f899b6b04b1ca81d9afd9d01f732608fb529b6b8fc130d26da3a81173d",
+      "bytes": 147107
+    },
+    "figures/main/Figure_2.pdf": {
+      "source": "outputs/section31_figures_20261208/Figure_2.pdf",
+      "source_sha256": "bfd2b60c95b870d4f84343e36f26213ba465750f064b9a5f5c0b5b7e0c8210aa",
+      "release_sha256": "bfd2b60c95b870d4f84343e36f26213ba465750f064b9a5f5c0b5b7e0c8210aa",
+      "bytes": 54850
+    },
+    "figures/main/Figure_3.svg": {
+      "source": "outputs/section31_figures_20261208/Figure_3.svg",
+      "source_sha256": "c7d25be7c306290407fc52b3eeaab2490769e187341f209d0ca0f7700db00c38",
+      "release_sha256": "bf65ddda5f64c5cebef0d4aa3427abfe6cc8fe380933aac650333c0df1eeb7e6",
+      "bytes": 35488
+    },
+    "figures/main/Figure_3.png": {
+      "source": "outputs/section31_figures_20261208/Figure_3.png",
+      "source_sha256": "0630a072e6b53ab713a488e57ee545052443cb40178b22098c7df4cb23255cd7",
+      "release_sha256": "0630a072e6b53ab713a488e57ee545052443cb40178b22098c7df4cb23255cd7",
+      "bytes": 167877
+    },
+    "figures/main/Figure_3.pdf": {
+      "source": "outputs/section31_figures_20261208/Figure_3.pdf",
+      "source_sha256": "f11a6ca4b4f8d5032f3c96a9a810559dd91349b2cb31f7b50e5fb66e8e992789",
+      "release_sha256": "f11a6ca4b4f8d5032f3c96a9a810559dd91349b2cb31f7b50e5fb66e8e992789",
+      "bytes": 50890
+    },
+    "figures/main/Figure_4.svg": {
+      "source": "outputs/section31_figures_20261208/Figure_4.svg",
+      "source_sha256": "2e67925cca48fad8ea398c5a12870bfa14a3f2cf2cacd30142f00e36444570a1",
+      "release_sha256": "98da0a21d28e63366b5b9bc6361138fb4ef4036e594683930e6fe596bf2db898",
+      "bytes": 28451
+    },
+    "figures/main/Figure_4.png": {
+      "source": "outputs/section31_figures_20261208/Figure_4.png",
+      "source_sha256": "6f0cb08133a3ad85296e200e61e73e9f197220b30495765814fea59a07ba3294",
+      "release_sha256": "6f0cb08133a3ad85296e200e61e73e9f197220b30495765814fea59a07ba3294",
+      "bytes": 198023
+    },
+    "figures/main/Figure_4.pdf": {
+      "source": "outputs/section31_figures_20261208/Figure_4.pdf",
+      "source_sha256": "abef062b2ece6cb1c652d57df69fe111c7e48029295db40a568acbf0849d8665",
+      "release_sha256": "abef062b2ece6cb1c652d57df69fe111c7e48029295db40a568acbf0849d8665",
+      "bytes": 43073
+    },
+    "figures/main/Figure_5.svg": {
+      "source": "outputs/section31_figures_20261208/Figure_5.svg",
+      "source_sha256": "1ca6df25c6854db37c444397f4ea834bb1d1c3b2fe8f6ee978267e2fba26a31b",
+      "release_sha256": "61778bc8e7edb7e1b6e0f835e7c2db5c0676bb3edc440f8962e4a77db30039d3",
+      "bytes": 37381
+    },
+    "figures/main/Figure_5.png": {
+      "source": "outputs/section31_figures_20261208/Figure_5.png",
+      "source_sha256": "fa79f731db28f0e2d305d4a832a99afe9e1544e1e9c0adf3f174a21c8f0a5440",
+      "release_sha256": "fa79f731db28f0e2d305d4a832a99afe9e1544e1e9c0adf3f174a21c8f0a5440",
+      "bytes": 278535
+    },
+    "figures/main/Figure_5.pdf": {
+      "source": "outputs/section31_figures_20261208/Figure_5.pdf",
+      "source_sha256": "b2eefad0371091d887ab82a6a2beb61a4847824a08716c146655c01638b87331",
+      "release_sha256": "b2eefad0371091d887ab82a6a2beb61a4847824a08716c146655c01638b87331",
+      "bytes": 52654
+    },
+    "figures/main/Figure_6.svg": {
+      "source": "outputs/section31_figures_20261208/Figure_6.svg",
+      "source_sha256": "075425e6daf0b4c7fb9c4eac9b3857367ffabe438b522c65191476e792e6e9c1",
+      "release_sha256": "75f00d27366cf667d1379c6b3d86b083abe3d7070e1401a5f68fdd7b721f3232",
+      "bytes": 25610
+    },
+    "figures/main/Figure_6.png": {
+      "source": "outputs/section31_figures_20261208/Figure_6.png",
+      "source_sha256": "2176fe2e3b2d05b1ef8a280050b91342f7ddd6c0e10d72e85c76b3bbc4b849ef",
+      "release_sha256": "2176fe2e3b2d05b1ef8a280050b91342f7ddd6c0e10d72e85c76b3bbc4b849ef",
+      "bytes": 112792
+    },
+    "figures/main/Figure_6.pdf": {
+      "source": "outputs/section31_figures_20261208/Figure_6.pdf",
+      "source_sha256": "f1c38f926bb1426bc84cd722dd463b4dabc58ef2ffe0f1e2bf2d9a0fed7dd394",
+      "release_sha256": "f1c38f926bb1426bc84cd722dd463b4dabc58ef2ffe0f1e2bf2d9a0fed7dd394",
+      "bytes": 44889
+    },
+    "figures/main/Figure_7.svg": {
+      "source": "outputs/section31_figures_20261208/Figure_7.svg",
+      "source_sha256": "693b56e5575d8760465e6514e6db23bbe47d53ec30ab9cb953928a700b048029",
+      "release_sha256": "641d27737e3dc74fe8c9d5ea5ad4adb327b2abadfde4a48065f332aa845e2a13",
+      "bytes": 217499
+    },
+    "figures/main/Figure_7.png": {
+      "source": "outputs/section31_figures_20261208/Figure_7.png",
+      "source_sha256": "395167e91f478d1ee5d6a7d55e605f391dfcb157b2d0e022adbf2a25d12bf1ed",
+      "release_sha256": "395167e91f478d1ee5d6a7d55e605f391dfcb157b2d0e022adbf2a25d12bf1ed",
+      "bytes": 366057
+    },
+    "figures/main/Figure_7.pdf": {
+      "source": "outputs/section31_figures_20261208/Figure_7.pdf",
+      "source_sha256": "9f1659f74dd6e6c2ca1c680ac9aa70b2212bb83c8147a3b5a5f70737f54ffb71",
+      "release_sha256": "9f1659f74dd6e6c2ca1c680ac9aa70b2212bb83c8147a3b5a5f70737f54ffb71",
+      "bytes": 71548
+    },
+    "figures/main/Figure_8.svg": {
+      "source": "outputs/section31_figures_20261208/Figure_8.svg",
+      "source_sha256": "07709bb0be3384a6659be68b206b448fcb57b495be832a8187ce4ee8b884e0ce",
+      "release_sha256": "73799ff77e631a948fddc186d885ed3cf32c2e73950127ac577ff810c03f9888",
+      "bytes": 38448
+    },
+    "figures/main/Figure_8.png": {
+      "source": "outputs/section31_figures_20261208/Figure_8.png",
+      "source_sha256": "9560cfdedf2acd5a5eff38b62cc9bdebdac3e7f3d863f6735507177c120d5548",
+      "release_sha256": "9560cfdedf2acd5a5eff38b62cc9bdebdac3e7f3d863f6735507177c120d5548",
+      "bytes": 194290
+    },
+    "figures/main/Figure_8.pdf": {
+      "source": "outputs/section31_figures_20261208/Figure_8.pdf",
+      "source_sha256": "f02f760510fae7d3c6578d64a1460cbd3168fbe5c94029bf4093e0e11ba3dc57",
+      "release_sha256": "f02f760510fae7d3c6578d64a1460cbd3168fbe5c94029bf4093e0e11ba3dc57",
+      "bytes": 72948
+    },
+    "figures/main/Figure_1.svg": {
+      "source": "outputs/workflow_figure_20261207/Figure_1_old_style.svg",
+      "source_sha256": "39cdb6795f465565b74a1250c523c6a8d9570739b220e9df6025098eec88b7cf",
+      "release_sha256": "a16f7965c0e96e88352dcc24f9514d6bb83344f5d1c9afb4358b4f18e22d1bf2",
+      "bytes": 15234
+    },
+    "figures/main/Figure_1.png": {
+      "source": "outputs/workflow_figure_20261207/Figure_1_old_style.png",
+      "source_sha256": "2370fe211fabf9f832169285ba14f81800f837d74ff474be9839d3840a3921e0",
+      "release_sha256": "2370fe211fabf9f832169285ba14f81800f837d74ff474be9839d3840a3921e0",
+      "bytes": 230397
+    },
+    "figures/main/Figure_1.pdf": {
+      "source": "outputs/workflow_figure_20261207/Figure_1_old_style.pdf",
+      "source_sha256": "cdc3e94fd9b18c63186a992a1bd9a8771112eb0ec020e40ad5d2fbc877353620",
+      "release_sha256": "cdc3e94fd9b18c63186a992a1bd9a8771112eb0ec020e40ad5d2fbc877353620",
+      "bytes": 49834
+    },
+    "figures/si/Figure_S1.svg": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S1.svg",
+      "source_sha256": "53c467caea48c50f5d269ed1b95661812d3f9781c2569d4aa1cb0273717f0dd5",
+      "release_sha256": "2a2ef40f3f8b599285236f8c88155111cc28f6bfc16855025fbe4c9a3414c5ac",
+      "bytes": 42943
+    },
+    "figures/si/Figure_S1.png": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S1.png",
+      "source_sha256": "4684ba477e54d1d15b702881a8e65c9d80542ad19dd79302343dd89e59e1310d",
+      "release_sha256": "4684ba477e54d1d15b702881a8e65c9d80542ad19dd79302343dd89e59e1310d",
+      "bytes": 292493
+    },
+    "figures/si/Figure_S1.pdf": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S1.pdf",
+      "source_sha256": "4c0dad733942f1cac20365c913a286ae563e9a1c3d12e068f1d164d1054a44aa",
+      "release_sha256": "4c0dad733942f1cac20365c913a286ae563e9a1c3d12e068f1d164d1054a44aa",
+      "bytes": 48979
+    },
+    "figures/si/Figure_S2.svg": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S2.svg",
+      "source_sha256": "d40834d33ebdfc2ea9fed5bb6ca209173b2b97262082f6146fbcefaa29bb7450",
+      "release_sha256": "b6b2874d5e8afbeb96daf46bfd0bfa95d056256afb4dfbf750d91d543bad71bf",
+      "bytes": 31851
+    },
+    "figures/si/Figure_S2.png": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S2.png",
+      "source_sha256": "2d39b19e41b9f58e0f88de4fc7b300181ce95757e0feeb6f3a631e43b106d4fb",
+      "release_sha256": "2d39b19e41b9f58e0f88de4fc7b300181ce95757e0feeb6f3a631e43b106d4fb",
+      "bytes": 229335
+    },
+    "figures/si/Figure_S2.pdf": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S2.pdf",
+      "source_sha256": "ef3169f0129f7e5ec6147ffcc8f903e66fd9f8db5a07e9921e371c1e43f46379",
+      "release_sha256": "ef3169f0129f7e5ec6147ffcc8f903e66fd9f8db5a07e9921e371c1e43f46379",
+      "bytes": 43694
+    },
+    "figures/si/Figure_S3.svg": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S3.svg",
+      "source_sha256": "e5710f8772f755911639d6d995d839be3133b7a8f24e09e036a421946b1bdf7b",
+      "release_sha256": "1607e74bfbc3fcf09bb9b2bd2e8d6e13b1f8251177b3203e40ac73223306b166",
+      "bytes": 23130
+    },
+    "figures/si/Figure_S3.png": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S3.png",
+      "source_sha256": "081d9f4df9d53c32527870cbf84fd2ff8a3244f29495cf8f9350d42bfc987501",
+      "release_sha256": "081d9f4df9d53c32527870cbf84fd2ff8a3244f29495cf8f9350d42bfc987501",
+      "bytes": 133720
+    },
+    "figures/si/Figure_S3.pdf": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S3.pdf",
+      "source_sha256": "aeee37cd4a2b11e7d563a33c3bcef47ad14dba49d9f800cf14f9e70713527477",
+      "release_sha256": "aeee37cd4a2b11e7d563a33c3bcef47ad14dba49d9f800cf14f9e70713527477",
+      "bytes": 38385
+    },
+    "figures/si/Figure_S4.svg": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S4.svg",
+      "source_sha256": "221afbaa5c33d2645a85a9697e425342bc20710cb4483e7f72e421b4a1b6f75f",
+      "release_sha256": "dc891a26da4406f99937334a8b66216a113915fa81e99c4d90bc364feee0acad",
+      "bytes": 45039
+    },
+    "figures/si/Figure_S4.png": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S4.png",
+      "source_sha256": "c0b9ef8dcdd098a4d08bed21b80ead211cda51fec9aeeae545c307cc9670f7a0",
+      "release_sha256": "c0b9ef8dcdd098a4d08bed21b80ead211cda51fec9aeeae545c307cc9670f7a0",
+      "bytes": 221240
+    },
+    "figures/si/Figure_S4.pdf": {
+      "source": "outputs/si_revision_20261209/figures/Figure_S4.pdf",
+      "source_sha256": "6e6a683930f13c95b75093ddd2472261c4a501651d49cca1cbdb3016f5aa3607",
+      "release_sha256": "6e6a683930f13c95b75093ddd2472261c4a501651d49cca1cbdb3016f5aa3607",
+      "bytes": 56907
+    },
+    "figure_data/Captions.txt": {
+      "source": "outputs/section31_figures_20261208/Captions.txt",
+      "source_sha256": "e0f9c6e1ccfefe084d9fa21de773ff57b51d410fce53e79ba5c883024cb1d58c",
+      "release_sha256": "e0f9c6e1ccfefe084d9fa21de773ff57b51d410fce53e79ba5c883024cb1d58c",
+      "bytes": 2525
+    },
+    "figure_data/Figure_5_caption.txt": {
+      "source": "outputs/section31_figures_20261208/Figure_5_caption.txt",
+      "source_sha256": "84116ea013cf6f6800cd69afc754134a6567a5f98358949341d7274742bbf2ab",
+      "release_sha256": "84116ea013cf6f6800cd69afc754134a6567a5f98358949341d7274742bbf2ab",
+      "bytes": 822
+    },
+    "figure_data/Figure_8_caption.txt": {
+      "source": "outputs/section31_figures_20261208/Figure_8_caption.txt",
+      "source_sha256": "2cdd34ddb7fc5539a6f2285eab850cf417a76010dfcf49a5e19ad8a1a4cc4cab",
+      "release_sha256": "2cdd34ddb7fc5539a6f2285eab850cf417a76010dfcf49a5e19ad8a1a4cc4cab",
+      "bytes": 2000
+    },
+    "figure_data/Figure_8_property_data.csv": {
+      "source": "outputs/section31_figures_20261208/Figure_8_property_data.csv",
+      "source_sha256": "184b20318a5c236592a3f9e4fc1b615dcd4d0c32705f77d402fc15bf90d64d83",
+      "release_sha256": "c94c491385e3e0b5d831bd277a3a766607d457c9353710c7d4d0cebca380f340",
+      "bytes": 5565
+    },
+    "figure_data/Figure_8_cp_curves.csv": {
+      "source": "outputs/section31_figures_20261208/Figure_8_cp_curves.csv",
+      "source_sha256": "a5f355903c294990d9f3676a1cff9d39bfd97070c2d158e7e6ae585652a05c4d",
+      "release_sha256": "d309768095fc566dcd357ffaeb53f12c05f0a13be93ab79853d8d9115053f170",
+      "bytes": 19827
+    },
+    "figure_data/baseline_150.json": {
+      "source": "outputs/final_layout_20261205/figure_data.json",
+      "source_sha256": "0e0396525c6099604f0818bea094f3555f9435fa6c1dba5b243a5727a1fe2c47",
+      "release_sha256": "ef905f78e7bbc924b59551736faacf992ce26d433fe7f4dc5b24549e27418e26",
+      "bytes": 59380
+    },
+    "figure_data/baseline_resources.json": {
+      "source": "outputs/final_layout_20261205/resource_data.json",
+      "source_sha256": "e0543861c4054197da4b178b973dc95482918f05b7f853fd99ea2753fa254e89",
+      "release_sha256": "28a8f9e52f85d9323599ceb106066dc4e9651a96de0e1cbb82f74f2d44c09ee2",
+      "bytes": 2845
+    },
+    "figure_data/whole_source_30.json": {
+      "source": "outputs/astra62_extension_20261203/figure_data.json",
+      "source_sha256": "ec22aec11d37e4ee646d4629f771ce0058b0f87b37eece36511052bab98b09df",
+      "release_sha256": "75408bb5afb461e19fea279d34673d2b66da8476e7afd84fcea6dc9a8e01790e",
+      "bytes": 524
+    },
+    "figure_data/whole_source_original_selected.json": {
+      "source": "outputs/astra62_extension_20261203/historical_comparison_endpoints.json",
+      "source_sha256": "402c5c71bddee83e0799f3ae4ebe5ddfb3e684113763105c3f81c9f2361ec342",
+      "release_sha256": "121a9cbb0f2ecfe89c95e6964662e51b6e85600907c234eeda10443ca7fd103b",
+      "bytes": 24625
+    },
+    "figure_data/whole_source_failure_examples.json": {
+      "source": "outputs/jcim_manuscript_20261013_mixed_figures/figure_data.json",
+      "source_sha256": "897c31a2fb09727d10b61f29ce2dbc3d86eac7942a83579c7fc40aab42e2565d",
+      "release_sha256": "cc40a4bdceec86ced105dfcfb12a080d0a4d826b03b802ed0cd61b8f91764d78",
+      "bytes": 66053
+    },
+    "figure_data/coverage_endpoints.json": {
+      "source": "outputs/jcim_external_review_20261030/data/coverage_endpoints.json",
+      "source_sha256": "f3a19f15d663c3fe321d70c3b41a50b6267890031f38e457806d99718b888147",
+      "release_sha256": "3a299b85d8715de851b6a355b57b911cb236a7cc76ea50c069af9a3617b21b11",
+      "bytes": 99631
+    },
+    "figure_data/baseline_original_four_models.csv": {
+      "source": "outputs/jcim_external_review_20261030/data/targeted/matched_lineages.csv",
+      "source_sha256": "d8f43cf9d36e16dd4a6d225f3949f26d982ba12653c05877f1c30fbab21bf988",
+      "release_sha256": "688ee3393e241f70b3f1c29ade29bfb48362af68528cabdb910bf64fe09a012b",
+      "bytes": 21419
+    },
+    "figure_data/documentation_endpoints.json": {
+      "source": "outputs/jcim_external_review_20261030/data/information_endpoints.json",
+      "source_sha256": "77f8a75a58b1157b1dfe88704fb7cc01e9156f7ffc579dab18882f0e452419f5",
+      "release_sha256": "b035359aef450ad54582878ac70c6038ff713c8d7617b970afc2e07ff6e977a2",
+      "bytes": 7535
+    },
+    "figure_data/prompt_resource_summary.json": {
+      "source": "outputs/targeted_resource_audit_20261103/resource_summary.json",
+      "source_sha256": "6f8a18c112d7fa59a753b398ed27e07817631e96fb3b4651bae5deab4de7a88f",
+      "release_sha256": "e207e63a434b5a4cef968a8cbaca901ee7bcf9e162089360654233625c2f2d5b",
+      "bytes": 8714
+    },
+    "figure_data/resources_by_condition_prompt.json": {
+      "source": "outputs/targeted_resource_audit_20261103/source_prompt_detail.json",
+      "source_sha256": "a14b326b828bc56a603210faf2adecb9307bfb1e23dfd423782716cfb86f3cda",
+      "release_sha256": "aafbc9bec0b60b29cf50f8d7ee70b64781d2ad01dc3c3b94bf16acbdb35ec9ec",
+      "bytes": 5492
+    },
+    "figure_data/documentation_resources.json": {
+      "source": "outputs/jcim_information_revision_20261103/information_resource_summary.json",
+      "source_sha256": "d346a86bafdaa66f1011e8a3bd5c51ab3b9f756401cf0825a5612ed29f954825",
+      "release_sha256": "99a784cedd9a6afa69ab0d488fb040dfc6eefc9b14cceecc313879b28b191b23",
+      "bytes": 2081
+    },
+    "figure_data/single_prompt_original_four_models.json": {
+      "source": "outputs/review_structure_20261204/single_prompt_results.json",
+      "source_sha256": "97790fdf04556f1ff0db01856ab763f25706e0d9a4666762d9f9759ef3ffa467",
+      "release_sha256": "613f52471b39955a962a164002d642f037fb92659d12af6702d873dde45bd4ff",
+      "bytes": 13026
+    },
+    "study/astra62_capability_declarations.json": {
+      "source": "outputs/si_revision_20261209/capability_counts.json",
+      "source_sha256": "4454e683222864d60bef364d2b66db1d0280fd01c1c46e32599e62b7056d8799",
+      "release_sha256": "9794730f34ccb6b75515cd2fd4cc92ca645f324751fc27c7561bf23815458869",
+      "bytes": 842
+    },
+    "figure_data/si_crosswalk.txt": {
+      "source": "outputs/si_revision_20261209/figure_table_crosswalk.txt",
+      "source_sha256": "5094e3b4719617622c98220b8bd7e2adbd7bbb4fb738bde2812a170f7cdd83f7",
+      "release_sha256": "b67390309cff9e73aace6f6abe18ed83c030570f8fc278cfbd209727ad6b0b77",
+      "bytes": 508
+    },
+    "plotting/make_figures.py": {
+      "source": "outputs/section31_figures_20261208/make_figures.py",
+      "source_sha256": "ecd2f9b3446e5f1bab9919add5d4d71005d5428839c4a9ca8a793011dc82e488",
+      "release_sha256": "ecd2f9b3446e5f1bab9919add5d4d71005d5428839c4a9ca8a793011dc82e488",
+      "bytes": 7253
+    },
+    "plotting/make_figure5.py": {
+      "source": "outputs/section31_figures_20261208/make_figure5.py",
+      "source_sha256": "736ae391395d07e8d4c84bb2f9e26608d502f1ec8cb2f438ab489b8c5fc67251",
+      "release_sha256": "736ae391395d07e8d4c84bb2f9e26608d502f1ec8cb2f438ab489b8c5fc67251",
+      "bytes": 3578
+    },
+    "plotting/make_figures678.py": {
+      "source": "outputs/section31_figures_20261208/make_figures678.py",
+      "source_sha256": "aba6ba0fbb8953a92c34a7ea0308adc367b152d675397ccbc6fafef38da898f0",
+      "release_sha256": "aba6ba0fbb8953a92c34a7ea0308adc367b152d675397ccbc6fafef38da898f0",
+      "bytes": 11124
+    },
+    "plotting/make_figure8_cause.py": {
+      "source": "outputs/section31_figures_20261208/make_figure8_cause.py",
+      "source_sha256": "bf808d07bc3327b97e17237d87c69686843e9c166134d044112b708228d6ef61",
+      "release_sha256": "bf808d07bc3327b97e17237d87c69686843e9c166134d044112b708228d6ef61",
+      "bytes": 4711
+    },
+    "plotting/si_build.py": {
+      "source": "outputs/si_revision_20261209/build.py",
+      "source_sha256": "9e6b9721ff8d82d9f97c398f55f4aa0dd05480896941c18b025a21d81f7e0637",
+      "release_sha256": "9e6b9721ff8d82d9f97c398f55f4aa0dd05480896941c18b025a21d81f7e0637",
+      "bytes": 26599
+    },
+    "study/astra62_targeted/protocol.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/protocol.json",
+      "source_sha256": "5962aa02d3aa862c9c7b5404b4b4259d0b316ef906b4c4a68546f378ecad4b40",
+      "release_sha256": "0aa66c32b01b47ce3d6abd5159751f20459ee861d8ab5a1c832465a67a43ca4d",
+      "bytes": 1347
+    },
+    "study/astra62_targeted/run_registry.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/run_registry.csv",
+      "source_sha256": "c851388747b404b6a309e7fac2664af342c1bb7e23bb5415327294ebdb5a0006",
+      "release_sha256": "8d85382988f65dd4e4e0393cd53d8baf1003c2bc309c11d37c609a1ec861da50",
+      "bytes": 4583
+    },
+    "study/astra62_targeted/selected_final_registry.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/selected_final_registry.csv",
+      "source_sha256": "c6f0acf9b1b28ea637c3c76b39f2737f21df062ec28a4b7ce8dac5500bea2829",
+      "release_sha256": "01a296d37cbb9c0af93d20c9714cca928dfc9f23af45e570aec04750df99abec",
+      "bytes": 14780
+    },
+    "study/astra62_targeted/input_freeze.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/input_freeze.json",
+      "source_sha256": "7c66bfd0f9159d6d6fccfd08c4f49915c65402a679fb6268726a5f434536de92",
+      "release_sha256": "8e014cb52616610e22763589ba7ea346b9617b7d3e82a7d284f847ee852a4830",
+      "bytes": 26986
+    },
+    "study/astra62_targeted/analysis/summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/analysis/summary.json",
+      "source_sha256": "14b2a0d7cb81a4211e9f5f81e5ad4a4f7f6f94765cf0cdd00e3e0788e49a0df9",
+      "release_sha256": "7f1b791ca6ddb93da58e21efaabb1885ff13aa6094c18ea0e59ea12c2daa6553",
+      "bytes": 61073
+    },
+    "study/astra62_targeted/analysis/replicate_summary.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/analysis/replicate_summary.csv",
+      "source_sha256": "aae5e212a0b9291884acc62feb388e1f6a1e3bc1980d5885ca3da74bdde08f01",
+      "release_sha256": "af2e5c409a38dcd13336a307ba40a34e0c120ae75d6c6ca8a825701d8b8497b0",
+      "bytes": 2333
+    },
+    "study/astra62_targeted/audit_20261204/summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/summary.json",
+      "source_sha256": "ad1cfc6a83af9a9a422baf3b62717749a7f707f21f9a6df8dc4b2ce99fc1ed20",
+      "release_sha256": "4b760ddf2c79cf932616c800bc1fa077fc8cc0a2b9d514ddf06fb584a93fb874",
+      "bytes": 1238
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R01/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R01/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R01/score_details.csv",
+      "source_sha256": "503df60f8c6bcf291e79e2646707535891781252faf87e260a8a2321de98079b",
+      "release_sha256": "84eeeb430c2d8d9feca0c2d6ec46e3cde735bb90d4a11e7732d24761b04c0067",
+      "bytes": 21211
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R01/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R02/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R02/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R02/score_details.csv",
+      "source_sha256": "3e00a6c2f23b8e37149a54025d1cc5c7dd15bf7c3a0f132780dc9e3d91c881cd",
+      "release_sha256": "7f407a8e976749c1491a1b18ddedfd71ac268c17c5b514bfe84056de3e1e04af",
+      "bytes": 21198
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R02/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R03/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R03/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R03/score_details.csv",
+      "source_sha256": "64cb8fc0fe8c387ebbca9e4eac3d9f61203dde8bca45db37e316c765e89e687e",
+      "release_sha256": "9aedcf26e3f6b58f63a4e5dbcec1de3c2a49efa59714f32d2c35e4ed8c88771d",
+      "bytes": 21162
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R03/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_details.csv",
+      "source_sha256": "77b28383d7f5c6755177427156b1d98cdea1e03d0b703162329042e8059a098d",
+      "release_sha256": "7300f74ab55cb0e5e89ab5194da1441883b89f614a19dc67b6005b73e9c71515",
+      "bytes": 21210
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R05/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R05/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R05/score_details.csv",
+      "source_sha256": "875137f13b9b6d20cc05cc0c0ec5bd388b876af4b8d120c121ef12335c01fc59",
+      "release_sha256": "a59cf1762be9654ddd8a04bc60f7f751d3d0119f2b5dfcd46e3e81b2abf2cc81",
+      "bytes": 21185
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R05/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R06/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R06/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R06/score_details.csv",
+      "source_sha256": "1c0ec5a4b46553d8117e647ad921cff479437d6da1e5c79467666f3182227658",
+      "release_sha256": "4cc6f6948b8fbaedf17f092bd38fa1bbe5cb5cc4b50b1247d70c7559ea7febc3",
+      "bytes": 21189
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R06/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R07/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R07/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R07/score_details.csv",
+      "source_sha256": "0076d6623da10df16235e7844caba83deec285d0ef3693c60a113403ee2e586c",
+      "release_sha256": "4d7921a9bc52cbafd83f4aed8802647b9bef759c0bd7c8485cc77ff04cea8ed5",
+      "bytes": 21179
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R07/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R08/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R08/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R08/score_details.csv",
+      "source_sha256": "8c52060d1e4543ca639bb18718d81fa3a0062bf45aa5fd9b0e32f07d63ef5a79",
+      "release_sha256": "04e5d9179cd803eabcb067995ad38ad515a34cda341d9ce9469b017c14b3ed38",
+      "bytes": 21198
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R08/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R09/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R09/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R09/score_details.csv",
+      "source_sha256": "00c8ed2bc744383a4bf2d3a1f1f8695aa1915274567d7a9680ea541677bf0a0b",
+      "release_sha256": "fbbe82386eec11ee705c3fb6b753d983ae1ff25fc35505659c4d4ef1af7b219d",
+      "bytes": 21150
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R09/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R10/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R10/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R10/score_details.csv",
+      "source_sha256": "944a13bd6ffdf87b446204d62d69fb1087f1f9dee91e7e330c055e1a2632e5ce",
+      "release_sha256": "3cde903452e3f70dca56e9a525c9b410591e4ffbece9e8db097fc4bf0c2d2133",
+      "bytes": 21202
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-F-S-ASTRA62-R10/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R01/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R01/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R01/score_details.csv",
+      "source_sha256": "3a64b310b179d491d9002340b3c910eb40c4a4e5870d9f78e7497e04220e7289",
+      "release_sha256": "905303af39f987909d81c0a1e104d9b82e6b7ed79230aec5dd61d20ee541091c",
+      "bytes": 21199
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R01/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R02/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R02/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R02/score_details.csv",
+      "source_sha256": "0dbaf6ccbd954cb9bacd51552cc1a39050b78dda58a344511a831cbf01b9d430",
+      "release_sha256": "628b1f913a70cd0b9ce55b7c6ebd52507e1c9df287294700748dd514427d524b",
+      "bytes": 21200
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R02/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R03/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R03/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R03/score_details.csv",
+      "source_sha256": "4ffde0fa0d10a8f9d130494f48f778388113b14f1a0e90b381b6f44abb1d7528",
+      "release_sha256": "546ed46b028bb71f123e465b814e3bfe72c2129f2a68501ae0581093c00848bb",
+      "bytes": 21189
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R03/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R04/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R04/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R04/score_details.csv",
+      "source_sha256": "c75312f3d41324082a2cf8e05fdaa2dd44b28d05324ada6082c73c56266235de",
+      "release_sha256": "077404ac4fde8126f9ba646e50d923dd6128ab5bcb917fb13f6419c7fda1ac89",
+      "bytes": 21204
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R04/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R05/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R05/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R05/score_details.csv",
+      "source_sha256": "9f44ea0962dd83ae2ae44e14326ce44c51454be11c71e21ec37382977dfe74ed",
+      "release_sha256": "a11cf85f332810411346cf9ff0c03ded9bd6dc2b0d3adee205a2689545cd5636",
+      "bytes": 21220
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R05/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R06/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R06/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R06/score_details.csv",
+      "source_sha256": "5c2f089471e4365b94d6eb099482614051a07a792e6f48b8beda0290f115dd37",
+      "release_sha256": "25e1402683c61e2239babbd6f1ff44bf8789fd4e9de410f0302ee75f0f045ea9",
+      "bytes": 21189
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R06/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R07/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R07/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R07/score_details.csv",
+      "source_sha256": "7485fba71735eb9a19004402a38febe300f239039e484f65ae57fbaf76c94b6a",
+      "release_sha256": "308a86d8de1366dd80d312de0783aa07ba1fa19025b8168bec426c1b37660b70",
+      "bytes": 21205
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R07/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R08/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R08/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R08/score_details.csv",
+      "source_sha256": "f75fb87c677063ca542ec2095c19da99341183bed2d0da9fae5adc24c1137487",
+      "release_sha256": "14aacd41327584d12d2711b7831082e31f4ea61c0b385b4e06c4cff9c611c892",
+      "bytes": 21192
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R08/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R09/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R09/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R09/score_details.csv",
+      "source_sha256": "efee8599f075ef284f2eff4506086a45b43062fd6ca27ff45b47b9859dbf8964",
+      "release_sha256": "5b3b9f937a882b396a0abc93e4111b967b0914b8a30760821fb3131421a8ec6d",
+      "bytes": 21203
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R09/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R10/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R10/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R10/score_details.csv",
+      "source_sha256": "9c274e55b39de5209ae3fca142d186e801e9e1d9f8ae4a7b067e33112f6603a0",
+      "release_sha256": "cf5aec435139ef49033e224cadae73f866f28301ddc08fa44e78d5761f817239",
+      "bytes": 21196
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-G-S-ASTRA62-R10/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R01/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R01/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R01/score_details.csv",
+      "source_sha256": "606984dd36d3679169d33a0fd7585119a8d73cd3b085c83a21060fd281b91fc3",
+      "release_sha256": "1c51399955ca4078a577e4291dce238a3483745f48d70374d43fd26c8696980e",
+      "bytes": 21203
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R01/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R02/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R02/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R02/score_details.csv",
+      "source_sha256": "525a1ad0c6045f8032a012963ee3f7cb0beae7ed1c5ac4ae484ca94b1e7391bb",
+      "release_sha256": "9389cab181b48baad9157e47fc27dbc701e912da1dbea43761b114f3c73655ad",
+      "bytes": 21175
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R02/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R03/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R03/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R03/score_details.csv",
+      "source_sha256": "9627a3270ae5aafb54e992588642636867be560b66a2b16a93d5c474a7dd1ef3",
+      "release_sha256": "28d01aebd517e3cdcd5b01551e0d6551eadd9871a49cfe3e01c1ae9bb75afa5d",
+      "bytes": 21205
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R03/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R04/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R04/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R04/score_details.csv",
+      "source_sha256": "cb7f1fd2e2c41f2e2b22d90ae6167c40d84fd4de205202aba7fbc8e47db9a63d",
+      "release_sha256": "98079b8e433a8d0044d3828b5abdd3195ffd7350573b2d64af1aebdc9bec94ea",
+      "bytes": 21209
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R04/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R05/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R05/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R05/score_details.csv",
+      "source_sha256": "f75042f7b5855ca9e78e969eacbd003508696d58d5a12d84d09f25a426944faf",
+      "release_sha256": "480ba9f1c8e25d64283b5d1697e9009293d3b7b86dddcca025e255770f7c0255",
+      "bytes": 21184
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R05/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R06/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R06/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R06/score_details.csv",
+      "source_sha256": "6c201c90bf83b4ab0db73ffc153a15dee30f13d4d8213adb1b50cc9911a24d8a",
+      "release_sha256": "45cbac221e63f0d7d3d81d106bcfe8c13afdc535873ccd6d223850f447482a8a",
+      "bytes": 21199
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R06/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R07/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R07/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R07/score_details.csv",
+      "source_sha256": "9e2c48a031ab733e66c66aa4fd360b9c88bedacc0823211305eb6d83a12c3598",
+      "release_sha256": "87d8c439cc3ff420936e831a49a256b6181fce1492ba82ed1d4747a99a5ec7fe",
+      "bytes": 21188
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R07/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R08/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R08/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R08/score_details.csv",
+      "source_sha256": "7009b2c9dbd1ecaf0eeabebee98a46f4ce5487eafe077294b56ee1ae4ed127d3",
+      "release_sha256": "a6e9d8a77a1506f353febb978a810d7490604269cfdc659162062eea2f991b14",
+      "bytes": 21195
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R08/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R09/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R09/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R09/score_details.csv",
+      "source_sha256": "a24eb08d3ed93ad5607159932db8b9255aa1a41fa5828dd0114dc04bc718b651",
+      "release_sha256": "ca5267a04b90954efb3d4af0d833079c95a0eeff86c868b98f10ed944cebe6a0",
+      "bytes": 21191
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R09/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R10/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R10/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/score_details.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R10/score_details.csv",
+      "source_sha256": "29be4e34a350b9902221102fdecb6646a065bf0e1bf84333423b36370e2d2830",
+      "release_sha256": "eb4db85d936d25b91c4704feafa493b49a053f11c890029f7a2c6d196cfbdb6c",
+      "bytes": 21183
+    },
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/phase_selected/A62-T-S-ASTRA62-R10/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R01/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-F-S-ASTRA62-R01/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R02/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-F-S-ASTRA62-R02/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R03/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-F-S-ASTRA62-R03/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R05/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-F-S-ASTRA62-R05/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R06/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-F-S-ASTRA62-R06/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R07/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-F-S-ASTRA62-R07/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R08/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-F-S-ASTRA62-R08/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R09/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-F-S-ASTRA62-R09/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R10/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-F-S-ASTRA62-R10/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R01/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-G-S-ASTRA62-R01/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R02/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-G-S-ASTRA62-R02/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R03/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-G-S-ASTRA62-R03/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R04/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-G-S-ASTRA62-R04/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R05/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-G-S-ASTRA62-R05/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R06/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-G-S-ASTRA62-R06/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R07/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-G-S-ASTRA62-R07/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R08/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-G-S-ASTRA62-R08/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R09/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-G-S-ASTRA62-R09/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R10/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-G-S-ASTRA62-R10/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R01/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-T-S-ASTRA62-R01/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R02/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-T-S-ASTRA62-R02/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R03/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-T-S-ASTRA62-R03/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R04/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-T-S-ASTRA62-R04/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R05/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-T-S-ASTRA62-R05/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R06/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-T-S-ASTRA62-R06/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R07/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-T-S-ASTRA62-R07/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R08/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-T-S-ASTRA62-R08/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R09/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-T-S-ASTRA62-R09/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R10/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/private_selected/A62-T-S-ASTRA62-R10/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R01/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-F-S-ASTRA62-R01/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R02/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-F-S-ASTRA62-R02/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R03/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-F-S-ASTRA62-R03/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R04/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-F-S-ASTRA62-R04/public_score_summary.json",
+      "source_sha256": "03443b1aed96c5dd53aa7208ce7c4460593d9c98065ffe28434394fb3e20711b",
+      "release_sha256": "99ea5e6bcd6bf641ae3a81106a50c720801d78f60be05ee282e2913835e05cd7",
+      "bytes": 976
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R05/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-F-S-ASTRA62-R05/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R06/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-F-S-ASTRA62-R06/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R07/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-F-S-ASTRA62-R07/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R08/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-F-S-ASTRA62-R08/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R09/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-F-S-ASTRA62-R09/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R10/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-F-S-ASTRA62-R10/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R01/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-G-S-ASTRA62-R01/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R02/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-G-S-ASTRA62-R02/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R03/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-G-S-ASTRA62-R03/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R04/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-G-S-ASTRA62-R04/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R05/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-G-S-ASTRA62-R05/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R06/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-G-S-ASTRA62-R06/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R07/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-G-S-ASTRA62-R07/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R08/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-G-S-ASTRA62-R08/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R09/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-G-S-ASTRA62-R09/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R10/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-G-S-ASTRA62-R10/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R01/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-T-S-ASTRA62-R01/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R02/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-T-S-ASTRA62-R02/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R03/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-T-S-ASTRA62-R03/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R04/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-T-S-ASTRA62-R04/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R05/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-T-S-ASTRA62-R05/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R06/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-T-S-ASTRA62-R06/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R07/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-T-S-ASTRA62-R07/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R08/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-T-S-ASTRA62-R08/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R09/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-T-S-ASTRA62-R09/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R10/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot0/A62-T-S-ASTRA62-R10/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/evaluation/public_shot1/A62-F-S-ASTRA62-R04/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot1/A62-F-S-ASTRA62-R04/public_score_summary.json",
+      "source_sha256": "03443b1aed96c5dd53aa7208ce7c4460593d9c98065ffe28434394fb3e20711b",
+      "release_sha256": "99ea5e6bcd6bf641ae3a81106a50c720801d78f60be05ee282e2913835e05cd7",
+      "bytes": 976
+    },
+    "study/astra62_targeted/evaluation/public_shot2/A62-F-S-ASTRA62-R04/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/evaluation/public_shot2/A62-F-S-ASTRA62-R04/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/audit/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/audit/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/audit/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/audit/shot0/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot0/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/audit/shot0/public/A62-F-S-ASTRA62-R04/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot0/public/A62-F-S-ASTRA62-R04/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/audit/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/audit/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/audit/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/audit/shot1/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot1/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/audit/shot1/public/A62-F-S-ASTRA62-R04/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot1/public/A62-F-S-ASTRA62-R04/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    },
+    "study/astra62_targeted/audit/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv",
+      "source_sha256": "e8ef4e5a49c491e5af87e06f5ae89eede9190064997800facf50911510ae4f84",
+      "release_sha256": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+      "bytes": 249
+    },
+    "study/astra62_targeted/audit/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv",
+      "source_sha256": "b939d6dfac701613e3c01a6b41438d63eb99df493f64962de1745c358c80d47d",
+      "release_sha256": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+      "bytes": 1922
+    },
+    "study/astra62_targeted/audit/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json",
+      "source_sha256": "7100b18c4e34db91fadd97ad00aa1dd132aeb4df2db3dd10d7159f717d61e11e",
+      "release_sha256": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+      "bytes": 332
+    },
+    "study/astra62_targeted/audit/shot2/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot2/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json",
+      "source_sha256": "2efe399023549a9b64cc9d31673b1134098a75fd0be18a16f231ce2c8131eacb",
+      "release_sha256": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+      "bytes": 938
+    },
+    "study/astra62_targeted/audit/shot2/public/A62-F-S-ASTRA62-R04/public_score_summary.json": {
+      "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_targeted_20261204/audit_20261204/shot2/public/A62-F-S-ASTRA62-R04/public_score_summary.json",
+      "source_sha256": "0b1aa93c05b4cd1ab92ddcab748fd5defa2d72e8fb3b747a5f4cc8b10836ef34",
+      "release_sha256": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+      "bytes": 698
+    }
+  },
+  "text_exports_normalized_or_redacted": [
+    "figures/main/Figure_2.svg",
+    "figures/main/Figure_3.svg",
+    "figures/main/Figure_4.svg",
+    "figures/main/Figure_5.svg",
+    "figures/main/Figure_6.svg",
+    "figures/main/Figure_7.svg",
+    "figures/main/Figure_8.svg",
+    "figures/main/Figure_1.svg",
+    "figures/si/Figure_S1.svg",
+    "figures/si/Figure_S2.svg",
+    "figures/si/Figure_S3.svg",
+    "figures/si/Figure_S4.svg",
+    "figure_data/Figure_8_property_data.csv",
+    "figure_data/Figure_8_cp_curves.csv",
+    "figure_data/baseline_150.json",
+    "figure_data/baseline_resources.json",
+    "figure_data/whole_source_30.json",
+    "figure_data/whole_source_original_selected.json",
+    "figure_data/whole_source_failure_examples.json",
+    "figure_data/coverage_endpoints.json",
+    "figure_data/baseline_original_four_models.csv",
+    "figure_data/documentation_endpoints.json",
+    "figure_data/prompt_resource_summary.json",
+    "figure_data/resources_by_condition_prompt.json",
+    "figure_data/documentation_resources.json",
+    "figure_data/single_prompt_original_four_models.json",
+    "study/astra62_capability_declarations.json",
+    "figure_data/si_crosswalk.txt",
+    "study/astra62_targeted/protocol.json",
+    "study/astra62_targeted/run_registry.csv",
+    "study/astra62_targeted/selected_final_registry.csv",
+    "study/astra62_targeted/input_freeze.json",
+    "study/astra62_targeted/analysis/summary.json",
+    "study/astra62_targeted/analysis/replicate_summary.csv",
+    "study/astra62_targeted/audit_20261204/summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/score_summary.json",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/curve_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/point_scores.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/score_details.csv",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R01/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R02/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R03/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R05/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R06/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R07/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R08/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R09/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R10/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R01/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R02/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R03/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R04/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R05/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R06/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R07/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R08/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R09/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R10/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R01/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R02/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R03/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R04/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R05/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R06/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R07/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R08/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R09/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R10/private_score/private_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R01/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R02/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R03/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R04/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R05/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R06/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R07/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R08/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R09/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R10/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R01/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R02/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R03/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R04/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R05/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R06/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R07/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R08/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R09/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R10/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R01/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R02/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R03/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R04/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R05/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R06/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R07/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R08/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R09/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R10/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot1/A62-F-S-ASTRA62-R04/public_score_summary.json",
+    "study/astra62_targeted/evaluation/public_shot2/A62-F-S-ASTRA62-R04/public_score_summary.json",
+    "study/astra62_targeted/audit/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv",
+    "study/astra62_targeted/audit/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv",
+    "study/astra62_targeted/audit/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json",
+    "study/astra62_targeted/audit/shot0/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json",
+    "study/astra62_targeted/audit/shot0/public/A62-F-S-ASTRA62-R04/public_score_summary.json",
+    "study/astra62_targeted/audit/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv",
+    "study/astra62_targeted/audit/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv",
+    "study/astra62_targeted/audit/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json",
+    "study/astra62_targeted/audit/shot1/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json",
+    "study/astra62_targeted/audit/shot1/public/A62-F-S-ASTRA62-R04/public_score_summary.json",
+    "study/astra62_targeted/audit/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv",
+    "study/astra62_targeted/audit/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv",
+    "study/astra62_targeted/audit/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json",
+    "study/astra62_targeted/audit/shot2/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json",
+    "study/astra62_targeted/audit/shot2/public/A62-F-S-ASTRA62-R04/public_score_summary.json"
+  ],
+  "exclusions": [
+    "full setup files",
+    "legacy sources",
+    "papers and reproduced contents",
+    "generated projects",
+    "raw responses",
+    "raw evaluator logs"
+  ],
+  "visibility_change_requested": false,
+  "release_file_hashes": {
+    "figure_data/baseline_150.json": "ef905f78e7bbc924b59551736faacf992ce26d433fe7f4dc5b24549e27418e26",
+    "figure_data/baseline_original_four_models.csv": "688ee3393e241f70b3f1c29ade29bfb48362af68528cabdb910bf64fe09a012b",
+    "figure_data/baseline_resources.json": "28a8f9e52f85d9323599ceb106066dc4e9651a96de0e1cbb82f74f2d44c09ee2",
+    "figure_data/Captions.txt": "e0f9c6e1ccfefe084d9fa21de773ff57b51d410fce53e79ba5c883024cb1d58c",
+    "figure_data/coverage_endpoints.json": "3a299b85d8715de851b6a355b57b911cb236a7cc76ea50c069af9a3617b21b11",
+    "figure_data/documentation_endpoints.json": "b035359aef450ad54582878ac70c6038ff713c8d7617b970afc2e07ff6e977a2",
+    "figure_data/documentation_resources.json": "99a784cedd9a6afa69ab0d488fb040dfc6eefc9b14cceecc313879b28b191b23",
+    "figure_data/Figure_5_caption.txt": "84116ea013cf6f6800cd69afc754134a6567a5f98358949341d7274742bbf2ab",
+    "figure_data/Figure_8_caption.txt": "2cdd34ddb7fc5539a6f2285eab850cf417a76010dfcf49a5e19ad8a1a4cc4cab",
+    "figure_data/Figure_8_cp_curves.csv": "d309768095fc566dcd357ffaeb53f12c05f0a13be93ab79853d8d9115053f170",
+    "figure_data/Figure_8_property_data.csv": "c94c491385e3e0b5d831bd277a3a766607d457c9353710c7d4d0cebca380f340",
+    "figure_data/prompt_resource_summary.json": "e207e63a434b5a4cef968a8cbaca901ee7bcf9e162089360654233625c2f2d5b",
+    "figure_data/resources_by_condition_prompt.json": "aafbc9bec0b60b29cf50f8d7ee70b64781d2ad01dc3c3b94bf16acbdb35ec9ec",
+    "figure_data/single_prompt_original_four_models.json": "613f52471b39955a962a164002d642f037fb92659d12af6702d873dde45bd4ff",
+    "figure_data/si_captions.txt": "9fa5ca5023bbf32b0a3a8ab063e3c64624e5903aa2f6a5ecbe17ff0b6a1630d4",
+    "figure_data/si_crosswalk.txt": "b67390309cff9e73aace6f6abe18ed83c030570f8fc278cfbd209727ad6b0b77",
+    "figure_data/si_tables.json": "67d17a195be4f7030f2408e8c69094d6fa44dc849084cd15c79a5bba413e9d8d",
+    "figure_data/whole_source_30.json": "75408bb5afb461e19fea279d34673d2b66da8476e7afd84fcea6dc9a8e01790e",
+    "figure_data/whole_source_failure_examples.json": "cc40a4bdceec86ced105dfcfb12a080d0a4d826b03b802ed0cd61b8f91764d78",
+    "figure_data/whole_source_original_selected.json": "121a9cbb0f2ecfe89c95e6964662e51b6e85600907c234eeda10443ca7fd103b",
+    "plotting/make_figure5.py": "736ae391395d07e8d4c84bb2f9e26608d502f1ec8cb2f438ab489b8c5fc67251",
+    "plotting/make_figure8_cause.py": "bf808d07bc3327b97e17237d87c69686843e9c166134d044112b708228d6ef61",
+    "plotting/make_figures.py": "ecd2f9b3446e5f1bab9919add5d4d71005d5428839c4a9ca8a793011dc82e488",
+    "plotting/make_figures678.py": "aba6ba0fbb8953a92c34a7ea0308adc367b152d675397ccbc6fafef38da898f0",
+    "plotting/si_build.py": "9e6b9721ff8d82d9f97c398f55f4aa0dd05480896941c18b025a21d81f7e0637",
+    "study/astra62_capability_declarations.json": "9794730f34ccb6b75515cd2fd4cc92ca645f324751fc27c7561bf23815458869",
+    "study/replicate_index.json": "39efc09367c0cb642a7dd26ccb2f6a28c8129dd25447cf85eb2d5c7aad5ea4a7",
+    "figures/main/Figure_1.pdf": "cdc3e94fd9b18c63186a992a1bd9a8771112eb0ec020e40ad5d2fbc877353620",
+    "figures/main/Figure_1.png": "2370fe211fabf9f832169285ba14f81800f837d74ff474be9839d3840a3921e0",
+    "figures/main/Figure_1.svg": "a16f7965c0e96e88352dcc24f9514d6bb83344f5d1c9afb4358b4f18e22d1bf2",
+    "figures/main/Figure_2.pdf": "bfd2b60c95b870d4f84343e36f26213ba465750f064b9a5f5c0b5b7e0c8210aa",
+    "figures/main/Figure_2.png": "e21d69f899b6b04b1ca81d9afd9d01f732608fb529b6b8fc130d26da3a81173d",
+    "figures/main/Figure_2.svg": "c421b1500912d23a39f2e5239f7c73bf2cb8b3ba05382f4ddab4fe1e5d3647ba",
+    "figures/main/Figure_3.pdf": "f11a6ca4b4f8d5032f3c96a9a810559dd91349b2cb31f7b50e5fb66e8e992789",
+    "figures/main/Figure_3.png": "0630a072e6b53ab713a488e57ee545052443cb40178b22098c7df4cb23255cd7",
+    "figures/main/Figure_3.svg": "bf65ddda5f64c5cebef0d4aa3427abfe6cc8fe380933aac650333c0df1eeb7e6",
+    "figures/main/Figure_4.pdf": "abef062b2ece6cb1c652d57df69fe111c7e48029295db40a568acbf0849d8665",
+    "figures/main/Figure_4.png": "6f0cb08133a3ad85296e200e61e73e9f197220b30495765814fea59a07ba3294",
+    "figures/main/Figure_4.svg": "98da0a21d28e63366b5b9bc6361138fb4ef4036e594683930e6fe596bf2db898",
+    "figures/main/Figure_5.pdf": "b2eefad0371091d887ab82a6a2beb61a4847824a08716c146655c01638b87331",
+    "figures/main/Figure_5.png": "fa79f731db28f0e2d305d4a832a99afe9e1544e1e9c0adf3f174a21c8f0a5440",
+    "figures/main/Figure_5.svg": "61778bc8e7edb7e1b6e0f835e7c2db5c0676bb3edc440f8962e4a77db30039d3",
+    "figures/main/Figure_6.pdf": "f1c38f926bb1426bc84cd722dd463b4dabc58ef2ffe0f1e2bf2d9a0fed7dd394",
+    "figures/main/Figure_6.png": "2176fe2e3b2d05b1ef8a280050b91342f7ddd6c0e10d72e85c76b3bbc4b849ef",
+    "figures/main/Figure_6.svg": "75f00d27366cf667d1379c6b3d86b083abe3d7070e1401a5f68fdd7b721f3232",
+    "figures/main/Figure_7.pdf": "9f1659f74dd6e6c2ca1c680ac9aa70b2212bb83c8147a3b5a5f70737f54ffb71",
+    "figures/main/Figure_7.png": "395167e91f478d1ee5d6a7d55e605f391dfcb157b2d0e022adbf2a25d12bf1ed",
+    "figures/main/Figure_7.svg": "641d27737e3dc74fe8c9d5ea5ad4adb327b2abadfde4a48065f332aa845e2a13",
+    "figures/main/Figure_8.pdf": "f02f760510fae7d3c6578d64a1460cbd3168fbe5c94029bf4093e0e11ba3dc57",
+    "figures/main/Figure_8.png": "9560cfdedf2acd5a5eff38b62cc9bdebdac3e7f3d863f6735507177c120d5548",
+    "figures/main/Figure_8.svg": "73799ff77e631a948fddc186d885ed3cf32c2e73950127ac577ff810c03f9888",
+    "figures/si/Figure_S1.pdf": "4c0dad733942f1cac20365c913a286ae563e9a1c3d12e068f1d164d1054a44aa",
+    "figures/si/Figure_S1.png": "4684ba477e54d1d15b702881a8e65c9d80542ad19dd79302343dd89e59e1310d",
+    "figures/si/Figure_S1.svg": "2a2ef40f3f8b599285236f8c88155111cc28f6bfc16855025fbe4c9a3414c5ac",
+    "figures/si/Figure_S2.pdf": "ef3169f0129f7e5ec6147ffcc8f903e66fd9f8db5a07e9921e371c1e43f46379",
+    "figures/si/Figure_S2.png": "2d39b19e41b9f58e0f88de4fc7b300181ce95757e0feeb6f3a631e43b106d4fb",
+    "figures/si/Figure_S2.svg": "b6b2874d5e8afbeb96daf46bfd0bfa95d056256afb4dfbf750d91d543bad71bf",
+    "figures/si/Figure_S3.pdf": "aeee37cd4a2b11e7d563a33c3bcef47ad14dba49d9f800cf14f9e70713527477",
+    "figures/si/Figure_S3.png": "081d9f4df9d53c32527870cbf84fd2ff8a3244f29495cf8f9350d42bfc987501",
+    "figures/si/Figure_S3.svg": "1607e74bfbc3fcf09bb9b2bd2e8d6e13b1f8251177b3203e40ac73223306b166",
+    "figures/si/Figure_S4.pdf": "6e6a683930f13c95b75093ddd2472261c4a501651d49cca1cbdb3016f5aa3607",
+    "figures/si/Figure_S4.png": "c0b9ef8dcdd098a4d08bed21b80ead211cda51fec9aeeae545c307cc9670f7a0",
+    "figures/si/Figure_S4.svg": "dc891a26da4406f99937334a8b66216a113915fa81e99c4d90bc364feee0acad",
+    "study/astra62_targeted/input_freeze.json": "8e014cb52616610e22763589ba7ea346b9617b7d3e82a7d284f847ee852a4830",
+    "study/astra62_targeted/protocol.json": "0aa66c32b01b47ce3d6abd5159751f20459ee861d8ab5a1c832465a67a43ca4d",
+    "study/astra62_targeted/run_registry.csv": "8d85382988f65dd4e4e0393cd53d8baf1003c2bc309c11d37c609a1ec861da50",
+    "study/astra62_targeted/selected_final_registry.csv": "01a296d37cbb9c0af93d20c9714cca928dfc9f23af45e570aec04750df99abec",
+    "study/astra62_targeted/analysis/replicate_summary.csv": "af2e5c409a38dcd13336a307ba40a34e0c120ae75d6c6ca8a825701d8b8497b0",
+    "study/astra62_targeted/analysis/summary.json": "7f1b791ca6ddb93da58e21efaabb1885ff13aa6094c18ea0e59ea12c2daa6553",
+    "study/astra62_targeted/audit_20261204/summary.json": "4b760ddf2c79cf932616c800bc1fa077fc8cc0a2b9d514ddf06fb584a93fb874",
+    "study/astra62_targeted/audit/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/audit/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/audit/shot0/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/audit/shot0/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/audit/shot0/public/A62-F-S-ASTRA62-R04/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/audit/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/audit/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/audit/shot1/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/audit/shot1/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/audit/shot1/public/A62-F-S-ASTRA62-R04/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/audit/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/audit/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/audit/shot2/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/audit/shot2/private/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/audit/shot2/public/A62-F-S-ASTRA62-R04/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/score_details.csv": "84eeeb430c2d8d9feca0c2d6ec46e3cde735bb90d4a11e7732d24761b04c0067",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R01/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/score_details.csv": "7f407a8e976749c1491a1b18ddedfd71ac268c17c5b514bfe84056de3e1e04af",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R02/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/score_details.csv": "9aedcf26e3f6b58f63a4e5dbcec1de3c2a49efa59714f32d2c35e4ed8c88771d",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R03/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_details.csv": "7300f74ab55cb0e5e89ab5194da1441883b89f614a19dc67b6005b73e9c71515",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R04/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/score_details.csv": "a59cf1762be9654ddd8a04bc60f7f751d3d0119f2b5dfcd46e3e81b2abf2cc81",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R05/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/score_details.csv": "4cc6f6948b8fbaedf17f092bd38fa1bbe5cb5cc4b50b1247d70c7559ea7febc3",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R06/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/score_details.csv": "4d7921a9bc52cbafd83f4aed8802647b9bef759c0bd7c8485cc77ff04cea8ed5",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R07/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/score_details.csv": "04e5d9179cd803eabcb067995ad38ad515a34cda341d9ce9469b017c14b3ed38",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R08/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/score_details.csv": "fbbe82386eec11ee705c3fb6b753d983ae1ff25fc35505659c4d4ef1af7b219d",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R09/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/score_details.csv": "3cde903452e3f70dca56e9a525c9b410591e4ffbece9e8db097fc4bf0c2d2133",
+    "study/astra62_targeted/evaluation/phase_selected/A62-F-S-ASTRA62-R10/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/score_details.csv": "905303af39f987909d81c0a1e104d9b82e6b7ed79230aec5dd61d20ee541091c",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R01/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/score_details.csv": "628b1f913a70cd0b9ce55b7c6ebd52507e1c9df287294700748dd514427d524b",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R02/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/score_details.csv": "546ed46b028bb71f123e465b814e3bfe72c2129f2a68501ae0581093c00848bb",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R03/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/score_details.csv": "077404ac4fde8126f9ba646e50d923dd6128ab5bcb917fb13f6419c7fda1ac89",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R04/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/score_details.csv": "a11cf85f332810411346cf9ff0c03ded9bd6dc2b0d3adee205a2689545cd5636",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R05/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/score_details.csv": "25e1402683c61e2239babbd6f1ff44bf8789fd4e9de410f0302ee75f0f045ea9",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R06/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/score_details.csv": "308a86d8de1366dd80d312de0783aa07ba1fa19025b8168bec426c1b37660b70",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R07/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/score_details.csv": "14aacd41327584d12d2711b7831082e31f4ea61c0b385b4e06c4cff9c611c892",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R08/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/score_details.csv": "5b3b9f937a882b396a0abc93e4111b967b0914b8a30760821fb3131421a8ec6d",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R09/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/score_details.csv": "cf5aec435139ef49033e224cadae73f866f28301ddc08fa44e78d5761f817239",
+    "study/astra62_targeted/evaluation/phase_selected/A62-G-S-ASTRA62-R10/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/score_details.csv": "1c51399955ca4078a577e4291dce238a3483745f48d70374d43fd26c8696980e",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R01/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/score_details.csv": "9389cab181b48baad9157e47fc27dbc701e912da1dbea43761b114f3c73655ad",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R02/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/score_details.csv": "28d01aebd517e3cdcd5b01551e0d6551eadd9871a49cfe3e01c1ae9bb75afa5d",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R03/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/score_details.csv": "98079b8e433a8d0044d3828b5abdd3195ffd7350573b2d64af1aebdc9bec94ea",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R04/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/score_details.csv": "480ba9f1c8e25d64283b5d1697e9009293d3b7b86dddcca025e255770f7c0255",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R05/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/score_details.csv": "45cbac221e63f0d7d3d81d106bcfe8c13afdc535873ccd6d223850f447482a8a",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R06/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/score_details.csv": "87d8c439cc3ff420936e831a49a256b6181fce1492ba82ed1d4747a99a5ec7fe",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R07/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/score_details.csv": "a6e9d8a77a1506f353febb978a810d7490604269cfdc659162062eea2f991b14",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R08/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/score_details.csv": "ca5267a04b90954efb3d4af0d833079c95a0eeff86c868b98f10ed944cebe6a0",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R09/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/curve_scores.csv": "90a160951e365d016934f39297970299e27faee26a76d2c385c243e15238b1a4",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/point_scores.csv": "34e0d7e35b10636c59f466942b69738b51f1738f78b284cdfec66e751394d9d6",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/score_details.csv": "eb4db85d936d25b91c4704feafa493b49a053f11c890029f7a2c6d196cfbdb6c",
+    "study/astra62_targeted/evaluation/phase_selected/A62-T-S-ASTRA62-R10/score_summary.json": "2987f5fcc9603d02c380afa26bc453c182a6c5076a97ed9db87b5e3c95082086",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R01/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R02/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R03/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R04/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R05/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R06/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R07/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R08/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R09/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-F-S-ASTRA62-R10/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R01/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R02/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R03/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R04/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R05/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R06/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R07/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R08/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R09/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-G-S-ASTRA62-R10/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R01/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R02/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R03/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R04/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R05/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R06/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R07/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R08/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R09/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/private_selected/A62-T-S-ASTRA62-R10/private_score/private_score_summary.json": "0569053a132e62e184aed37f6b99e6f33dd3d2168e1e227471f5278337868c41",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R01/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R02/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R03/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R04/public_score_summary.json": "99ea5e6bcd6bf641ae3a81106a50c720801d78f60be05ee282e2913835e05cd7",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R05/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R06/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R07/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R08/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R09/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-F-S-ASTRA62-R10/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R01/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R02/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R03/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R04/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R05/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R06/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R07/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R08/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R09/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-G-S-ASTRA62-R10/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R01/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R02/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R03/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R04/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R05/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R06/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R07/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R08/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R09/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R10/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
+    "study/astra62_targeted/evaluation/public_shot1/A62-F-S-ASTRA62-R04/public_score_summary.json": "99ea5e6bcd6bf641ae3a81106a50c720801d78f60be05ee282e2913835e05cd7",
+    "study/astra62_targeted/evaluation/public_shot2/A62-F-S-ASTRA62-R04/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2"
+  }
+}

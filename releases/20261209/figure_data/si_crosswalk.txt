@@ -1,0 +1,13 @@
+Old figure S2 -> S1
+Old figure S5 -> S2
+Old figure S3 -> S3
+Old figure S1 -> S4
+Old figure S4 -> Table S3
+Table S1: resource summary
+Old Table S8 -> Table S2: single-prompt failures by repair
+Table S3: initial resources by condition and prompt
+Old tolerance Tables S3/S6/S13 -> S4
+Old capability Table S2 -> S5
+Detailed failure examples -> S6 prose
+Per-replicate outcome tables and standalone Astra-6.2 sections removed; original evidence retained.
+Main manuscript cross-references must follow this mapping.

@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="306pt" viewBox="0 0 864 306" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T19:06:45.581614</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 306 
+L 864 306 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 13.68 43.2 
+L 132.48 43.2 
+Q 134.64 43.2 134.64 45.36 
+L 134.64 169.2 
+Q 134.64 171.36 132.48 171.36 
+L 13.68 171.36 
+Q 11.52 171.36 11.52 169.2 
+L 11.52 45.36 
+Q 11.52 43.2 13.68 43.2 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #f3f5f7; stroke: #c9d0d6; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 151.2 43.2 
+L 270 43.2 
+Q 272.16 43.2 272.16 45.36 
+L 272.16 169.2 
+Q 272.16 171.36 270 171.36 
+L 151.2 171.36 
+Q 149.04 171.36 149.04 169.2 
+L 149.04 45.36 
+Q 149.04 43.2 151.2 43.2 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #f3f5f7; stroke: #c9d0d6; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 288.72 43.2 
+L 407.52 43.2 
+Q 409.68 43.2 409.68 45.36 
+L 409.68 169.2 
+Q 409.68 171.36 407.52 171.36 
+L 288.72 171.36 
+Q 286.56 171.36 286.56 169.2 
+L 286.56 45.36 
+Q 286.56 43.2 288.72 43.2 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #f3f5f7; stroke: #c9d0d6; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 426.24 43.2 
+L 545.04 43.2 
+Q 547.2 43.2 547.2 45.36 
+L 547.2 169.2 
+Q 547.2 171.36 545.04 171.36 
+L 426.24 171.36 
+Q 424.08 171.36 424.08 169.2 
+L 424.08 45.36 
+Q 424.08 43.2 426.24 43.2 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #f3f5f7; stroke: #c9d0d6; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 136.640391 97.2 
+Q 141.83969 97.2 145.920955 97.2 
+" clip-path="url(#p8a21a01a73)" style="fill: none; stroke: #596671; stroke-linecap: round"/>
+    <path d="M 141.520955 95 
+L 145.920955 97.2 
+L 141.520955 99.4 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #596671; stroke: #596671; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 274.160391 97.2 
+Q 279.35969 97.2 283.440955 97.2 
+" clip-path="url(#p8a21a01a73)" style="fill: none; stroke: #596671; stroke-linecap: round"/>
+    <path d="M 279.040955 95 
+L 283.440955 97.2 
+L 279.040955 99.4 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #596671; stroke: #596671; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 411.680391 97.2 
+Q 416.87969 97.2 420.960955 97.2 
+" clip-path="url(#p8a21a01a73)" style="fill: none; stroke: #596671; stroke-linecap: round"/>
+    <path d="M 416.560955 95 
+L 420.960955 97.2 
+L 416.560955 99.4 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #596671; stroke: #596671; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 549.196436 97.2 
+Q 566.999832 97.2 583.685195 97.2 
+" clip-path="url(#p8a21a01a73)" style="fill: none; stroke: #596671; stroke-linecap: round"/>
+    <path d="M 579.285195 95 
+L 583.685195 97.2 
+L 579.285195 99.4 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #596671; stroke: #596671; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 588.96 43.2 
+L 848.88 43.2 
+Q 851.04 43.2 851.04 45.36 
+L 851.04 203.76 
+Q 851.04 205.92 848.88 205.92 
+L 588.96 205.92 
+Q 586.8 205.92 586.8 203.76 
+L 586.8 45.36 
+Q 586.8 43.2 588.96 43.2 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #f3f5f7; stroke: #c9d0d6; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 347.76 174.79916 
+Q 347.76 185.039303 347.76 194.161413 
+" clip-path="url(#p8a21a01a73)" style="fill: none; stroke: #596671; stroke-linecap: round"/>
+    <path d="M 349.96 189.761413 
+L 347.76 194.161413 
+L 345.56 189.761413 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #596671; stroke: #596671; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 210.24 195.28084 
+Q 210.24 185.040697 210.24 175.918587 
+" clip-path="url(#p8a21a01a73)" style="fill: none; stroke: #596671; stroke-linecap: round"/>
+    <path d="M 208.04 180.318587 
+L 210.24 175.918587 
+L 212.44 180.318587 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #596671; stroke: #596671; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 588.96 233.28 
+L 848.88 233.28 
+Q 851.04 233.28 851.04 235.44 
+L 851.04 281.52 
+Q 851.04 283.68 848.88 283.68 
+L 588.96 283.68 
+Q 586.8 283.68 586.8 281.52 
+L 586.8 235.44 
+Q 586.8 233.28 588.96 233.28 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #f3f5f7; stroke: #c9d0d6; stroke-width: 0.65; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 718.56 209.35916 
+Q 718.56 219.599303 718.56 228.721413 
+" clip-path="url(#p8a21a01a73)" style="fill: none; stroke: #596671; stroke-linecap: round"/>
+    <path d="M 720.76 224.321413 
+L 718.56 228.721413 
+L 716.36 224.321413 
+z
+" clip-path="url(#p8a21a01a73)" style="fill: #596671; stroke: #596671; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 347.76 197.28 
+L 210.24 197.28 
+" clip-path="url(#p8a21a01a73)" style="fill: none; stroke: #596671; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 567.36 34.56 
+L 567.36 284.4 
+" clip-path="url(#p8a21a01a73)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #bd1e2d"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="11.52" y="21.105469" transform="rotate(-0 11.52 21.105469)">Generation and public development</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="586.8" y="21.105352" transform="rotate(-0 586.8 21.105352)">Withheld evaluation and analysis</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="20.16" y="60.778403" transform="rotate(-0 20.16 60.778403)">Migration inputs</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="20.16" y="77.799707" transform="rotate(-0 20.16 77.799707)">Gross / Titan / code-free</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="20.16" y="91.479624" transform="rotate(-0 20.16 91.479624)">Assigned source, papers</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="20.16" y="105.159707" transform="rotate(-0 20.16 105.159707)">and documentation</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="20.16" y="118.839707" transform="rotate(-0 20.16 118.839707)">Common instructions,</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="20.16" y="132.519707" transform="rotate(-0 20.16 132.519707)">parameters and examples</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="20.16" y="146.199624" transform="rotate(-0 20.16 146.199624)">Information level as assigned</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="157.68" y="60.778403" transform="rotate(-0 157.68 60.778403)">LLM generation</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="157.68" y="77.799624" transform="rotate(-0 157.68 77.799624)">Targeted or whole-source</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="157.68" y="91.479624" transform="rotate(-0 157.68 91.479624)">Single or four-stage</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="157.68" y="105.159707" transform="rotate(-0 157.68 105.159707)">No tool access</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="157.68" y="118.839707" transform="rotate(-0 157.68 118.839707)">Save response; extract files</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="157.68" y="132.519624" transform="rotate(-0 157.68 132.519624)">Compile and test externally</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="295.2" y="60.778496" transform="rotate(-0 295.2 60.778496)">Public test suite</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="295.2" y="77.799624" transform="rotate(-0 295.2 77.799624)">Disclosed homogeneous cases</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="295.2" y="91.482031" transform="rotate(-0 295.2 91.482031)">Original suite or</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="295.2" y="105.159707" transform="rotate(-0 295.2 105.159707)">expanded suite with</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="295.2" y="118.839624" transform="rotate(-0 295.2 118.839624)">fugacity and bubble examples</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="295.2" y="132.519624" transform="rotate(-0 295.2 132.519624)">(coverage experiment)</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="432.72" y="60.778496" transform="rotate(-0 432.72 60.778496)">Select submission</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="432.72" y="77.799707" transform="rotate(-0 432.72 77.799707)">First complete public pass</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="432.72" y="91.479707" transform="rotate(-0 432.72 91.479707)">or final submission</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="432.72" y="105.159707" transform="rotate(-0 432.72 105.159707)">at the five-repair limit</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="595.44" y="60.778496" transform="rotate(-0 595.44 60.778496)">Private evaluation</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="595.44" y="77.929102" transform="rotate(-0 595.44 77.929102)">Suite A</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="595.44" y="91.479624" transform="rotate(-0 595.44 91.479624)">Withheld homogeneous cases</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="595.44" y="109.609102" transform="rotate(-0 595.44 109.609102)">Suite B</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="595.44" y="123.159624" transform="rotate(-0 595.44 123.159624)">Withheld VLE; separate coverage holdout</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="595.44" y="141.879624" transform="rotate(-0 595.44 141.879624)">Additional capabilities (whole-source only)</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="595.44" y="164.790313" transform="rotate(-0 595.44 164.790313)">Selected and, where recorded, initial submissions</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="595.44" y="183.510313" transform="rotate(-0 595.44 183.510313)">Native and independent references, as applicable</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="180" y="219.049102" transform="rotate(-0 180 219.049102)">If public tests fail: repair and retest</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="122.4" y="234.759707" transform="rotate(-0 122.4 234.759707)">Previous code + public failure report · up to five rounds</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="595.44" y="250.858403" transform="rotate(-0 595.44 250.858403)">Failure analysis</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #26313b" x="595.44" y="267.879624" transform="rotate(-0 595.44 267.879624)">Review saved outputs and generated source</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #596671" x="11.52" y="270.630234" transform="rotate(-0 11.52 270.630234)">Shared workflow: targeted migration, public-test coverage,</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #596671" x="11.52" y="283.590313" transform="rotate(-0 11.52 283.590313)">information-level comparisons and whole-source preservation</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #bd1e2d" x="426.96" y="300.409014" transform="rotate(-0 426.96 300.409014)">Firewall: no private feedback to generation, repair or selection</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8a21a01a73">
+   <rect x="0" y="0" width="864" height="306"/>
+  </clipPath>
+ </defs>
+</svg>

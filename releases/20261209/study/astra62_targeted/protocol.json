@@ -1,0 +1,23 @@
+{
+  "authorized_date": "2026-12-04",
+  "authorization": "User approved 30 targeted Astra-6.2 replicates and integration after assessment",
+  "model": "gpt-6.2-astra",
+  "reasoning_effort": "high",
+  "replicates": 30,
+  "seed": 20261204,
+  "design": "Single prompt, Gross full package / Titan full package / code-free with papers; ten per condition",
+  "maximum_public_repairs": 5,
+  "maximum_scientific_calls": 180,
+  "preflight_access_calls": 1,
+  "reference_campaign": "experiment_master/low_touch_oneshot/revision_20260916/model_extension",
+  "unchanged_prompts_materials_evaluators": true,
+  "private_feedback_to_models": false,
+  "private_evaluation": "Selected submissions only, after all public repair closes; same suites and 33 VLE states",
+  "stop_on_incomplete_original": true,
+  "stop_on_service_failure": true,
+  "stop_on_tool_attempt": true,
+  "execution_route": "Existing ChatGPT-authenticated Codex CLI, not API-key billing",
+  "reporting": "150 single-prompt targeted replicates; 480 unique study originals after this extension; 510 observations including reused controls",
+  "exclusions": "No staged, no augmented gate, no additional information ablation, no replacement draws, no historical score changes",
+  "integration": "Use 4Dec2026 single_prompt_purple manuscript and SI; changes purple; only after completed assessment"
+}

@@ -1,19 +1,38 @@
 # PC-SAFT migration study
 
-The study index covers 450 unique migration replicates. This folder includes shareable-input candidates, exact prompt templates and contracts, scoring materials, archived results, and figure material. The delivery manifest export covers 150 unique replicates. This is not a complete replay bundle.
+Companion evidence for the scientific-software migration case study. This repository remains **private for author review**; no visibility change is part of this update.
 
-This folder excludes the full input packets, legacy Fortran, papers, generated Julia projects, raw logs, and the private archive. The original 816 project versions are in the earlier private records ZIP; the Astra-6.2 extension projects and raw logs remain in the local archive, not here. The original packets can contain reproduced third-party material.
+## Current paper materials
 
-## Astra-6.2 whole-source Titan extension
+Use [`releases/20261209/`](releases/20261209/), not the older figure exports at the repository root. The current set contains main Figures 1–8, SI Figures S1–S4, supporting numeric data, the audited Astra-6.2 targeted results, and the three-model whole-source comparison. The SI has seven sections and five tables, with no standalone Astra-6.2 section. Full manuscript drafts are not deposited here.
 
-The updated main-text Figure 5 is `figures/Figure5_with_Astra62.svg` (also PNG/PDF), with data in `study/astra62_whole_20261203/main_figure5_data.json`. It retains the original targeted comparison and adds three-model whole-source public acceptance, VLE completion, and native-versus-independent agreement. The earlier extension-only figure is retained as a historical export; its SI placement has been superseded by main-text Figure 5.
+## Study accounting
 
-Ten additional single-prompt whole-source Titan replicates were registered on 3 December 2026 using unchanged task instructions, supplied material, public tests, a five-repair limit, and the existing withheld evaluations. This brings the study to 450 unique originals and 480 experiment observations, including 30 reused controls. The original 440-replicate results are retained separately. There are no targeted Astra-6.2 controls.
+The study contains **480 unique initial migration replicates** and **510 experiment observations**, including 30 reused coverage controls:
 
-Initial public acceptance was 10/10 and selected public acceptance 10/10 after 0 repair rounds. Selected complete private VLE was 10/10 with 330/330 passing states. Additional-capability agreement totaled 420/420 native-source and 180/420 independent scalar comparisons; these are dependent comparisons, not 420 independent replicates.
+| Experiment | Unique initial replicates | Experiment observations |
+| --- | ---: | ---: |
+| Baseline, original four models (single and four-stage prompts) | 240 | 240 |
+| Astra-6.2 baseline, single prompt | 30 | 30 |
+| Public-coverage comparison | 150 | 180 |
+| Documentation-level comparison | 30 | 30 |
+| Whole-source Titan comparison, three models | 30 | 30 |
+| Total | 480 | 510 |
 
-Derived scores, per-replicate results, resource records, registered protocol, input identities, project hashes, and the analysis scripts are in `study/astra62_whole_20261203/`. The additional figure is `figures/Astra62_whole_source_extension.svg`. Operational scripts retain their local archive-relative dependencies and are provenance records, not a standalone replay bundle. No legacy Fortran, papers, full material packets, generated projects, raw responses, or raw evaluator logs have been added. The repository remains private for review.
+The main single-prompt baseline uses 150 replicates (five models × three starting conditions × ten replicates). The original four-stage comparison contains 120 replicates and is reported in the SI. Repairs are additional model calls and saved submissions, not new replicates. Reused controls are not counted twice as unique originals. Exploratory runs are excluded.
 
-`STAGING_MANIFEST.json` and `provenance/file_hashes.json` retain the original staging record. `provenance/extension_release_manifest_20261203.json` describes the updated file set.
+## Included and excluded
 
-For the initial-versus-selected historical whole-source comparison, use `study/astra62_whole_20261203/historical_comparison_endpoints.json`, reconstructed from per-run public outcomes, selection markers, and original/selected phase scores with source hashes. The earlier flat `whole_source_endpoints.json` did not reliably distinguish views; it is retained as a historical export, not used for Figure S5. Primary scores and the established selected endpoints (7/10 Astra-6 and 6/10 Sol-6.1) are unchanged.
+See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for the manuscript wording. Included materials comprise shareable manifests, prompt/instruction templates, evaluation definitions and tolerances, reference data, derived scores, scientific failure summaries, resource records, and figure data. Older `study/` and `figure_data/` exports remain as provenance; current release files identify their source and checksums.
+
+**Not included:** full input/setup files, legacy Fortran, scientific papers or reproduced contents, generated Julia projects, raw responses, and raw evaluator logs. They remain in the local archive. The earlier private ZIP contains the original 816 versions; it does not by itself cover later extensions. This repository is not a complete standalone replay bundle. A manifest or score is not a substitute for an omitted project or log. Some pre-existing operational scripts depend on local archive paths. Newly exported text redacts personal filesystem paths; original local evidence is unchanged.
+
+## Astra-6.2 evaluation record
+
+The whole-source extension contains ten replicates, all initially accepted, with all 330 VLE states passing. The targeted extension contains thirty replicates. The recorded initial public result was 29/30 after an evaluator memory failure; scientific re-evaluation of the saved original and both resulting repairs passed public, private suite A, and all 33 private-suite-B states. The audited initial scientific result is 30/30, as is the selected result. The two actual repair calls remain in the resource records and are not presented as necessary scientific corrections. Original scores, logs, and selection history remain unchanged locally.
+
+## Reference and publication limits
+
+Native-source agreement, independent computational agreement, and experimental validation are different claims. These generated codes are research outputs, not a recommendation to replace a community-maintained thermodynamic package. Publication, licensing clearance, and any external archival deposit remain separate author decisions.
+
+The older staging manifests describe earlier snapshots (440 and 450 originals); they are retained without rewriting history. `releases/20261209/RELEASE_MANIFEST.json` describes the current addition. Archived field names such as `trial`, `lineage`, `artifact`, `source_free`, and `augmented` are retained in machine-readable records; narrative equivalents are replicate, saved submission, code-free, and extended public suite.

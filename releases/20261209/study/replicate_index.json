@@ -1,0 +1,3852 @@
+[
+  {
+    "run_id": "AS-F-D-ASTRA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-ASTRA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-ASTRA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-ASTRA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-ASTRA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-ASTRA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-ASTRA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-ASTRA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-ASTRA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-ASTRA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-SOL-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-SOL-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-SOL-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-SOL-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-SOL-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-SOL-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-SOL-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-SOL-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-SOL-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-D-SOL-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-ASTRA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-ASTRA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-ASTRA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-ASTRA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-ASTRA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-ASTRA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-ASTRA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-ASTRA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-ASTRA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-ASTRA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-SOL-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-SOL-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-SOL-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-SOL-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-SOL-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-SOL-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-SOL-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-SOL-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-SOL-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-F-S-SOL-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-ASTRA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-ASTRA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-ASTRA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-ASTRA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-ASTRA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-ASTRA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-ASTRA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-ASTRA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-ASTRA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-ASTRA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-SOL-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-SOL-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-SOL-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-SOL-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-SOL-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-SOL-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-SOL-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-SOL-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-SOL-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-D-SOL-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-ASTRA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-ASTRA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-ASTRA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-ASTRA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-ASTRA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-ASTRA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-ASTRA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-ASTRA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-ASTRA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-ASTRA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-SOL-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-SOL-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-SOL-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-SOL-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-SOL-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-SOL-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-SOL-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-SOL-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-SOL-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-G-S-SOL-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-ASTRA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-ASTRA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-ASTRA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-ASTRA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-ASTRA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-ASTRA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-ASTRA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-ASTRA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-ASTRA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-ASTRA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-SOL-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-SOL-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-SOL-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-SOL-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-SOL-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-SOL-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-SOL-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-SOL-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-SOL-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-D-SOL-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-ASTRA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-ASTRA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-ASTRA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-ASTRA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-ASTRA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-ASTRA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-ASTRA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-ASTRA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-ASTRA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-ASTRA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-SOL-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-SOL-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-SOL-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-SOL-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-SOL-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-SOL-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-SOL-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-SOL-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-SOL-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "AS-T-S-SOL-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "C61-F-A-SOL61-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-F-A-SOL61-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-F-A-SOL61-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-F-A-SOL61-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-F-A-SOL61-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-F-A-SOL61-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-F-A-SOL61-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-F-A-SOL61-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-F-A-SOL61-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-F-A-SOL61-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-G-A-SOL61-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-G-A-SOL61-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-G-A-SOL61-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-G-A-SOL61-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-G-A-SOL61-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-G-A-SOL61-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-G-A-SOL61-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-G-A-SOL61-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-G-A-SOL61-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-G-A-SOL61-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-T-A-SOL61-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-T-A-SOL61-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-T-A-SOL61-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-T-A-SOL61-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-T-A-SOL61-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-T-A-SOL61-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-T-A-SOL61-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-T-A-SOL61-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-T-A-SOL61-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "C61-T-A-SOL61-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-A-ASTRA-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-A-ASTRA-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-A-ASTRA-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-A-ASTRA-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-A-ASTRA-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-A-ASTRA-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-A-ASTRA-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-A-ASTRA-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-A-ASTRA-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-A-ASTRA-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-A-SOL-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-A-SOL-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-A-SOL-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-A-SOL-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-A-SOL-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-A-SOL-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-A-SOL-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-A-SOL-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-A-SOL-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-A-SOL-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-C-ASTRA-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-C-ASTRA-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-C-ASTRA-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-C-ASTRA-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-C-ASTRA-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-C-ASTRA-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-C-ASTRA-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-C-ASTRA-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-C-ASTRA-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-C-ASTRA-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-F-C-SOL-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-C-SOL-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-C-SOL-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-C-SOL-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-C-SOL-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-C-SOL-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-C-SOL-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-C-SOL-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-C-SOL-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-F-C-SOL-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-A-ASTRA-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-A-ASTRA-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-A-ASTRA-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-A-ASTRA-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-A-ASTRA-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-A-ASTRA-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-A-ASTRA-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-A-ASTRA-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-A-ASTRA-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-A-ASTRA-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-A-SOL-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-A-SOL-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-A-SOL-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-A-SOL-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-A-SOL-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-A-SOL-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-A-SOL-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-A-SOL-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-A-SOL-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-A-SOL-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-C-ASTRA-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-C-ASTRA-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-C-ASTRA-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-C-ASTRA-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-C-ASTRA-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-C-ASTRA-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-C-ASTRA-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-C-ASTRA-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-C-ASTRA-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-C-ASTRA-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-G-C-SOL-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-C-SOL-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-C-SOL-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-C-SOL-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-C-SOL-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-C-SOL-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-C-SOL-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-C-SOL-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-C-SOL-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-G-C-SOL-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-A-ASTRA-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-A-ASTRA-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-A-ASTRA-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-A-ASTRA-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-A-ASTRA-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-A-ASTRA-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-A-ASTRA-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-A-ASTRA-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-A-ASTRA-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-A-ASTRA-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-A-SOL-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-A-SOL-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-A-SOL-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-A-SOL-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-A-SOL-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-A-SOL-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-A-SOL-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-A-SOL-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-A-SOL-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-A-SOL-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-C-ASTRA-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-C-ASTRA-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-C-ASTRA-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-C-ASTRA-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-C-ASTRA-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-C-ASTRA-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-C-ASTRA-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-C-ASTRA-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-C-ASTRA-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-C-ASTRA-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "CV-T-C-SOL-R01",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-C-SOL-R02",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-C-SOL-R03",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-C-SOL-R04",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-C-SOL-R05",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-C-SOL-R06",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-C-SOL-R07",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-C-SOL-R08",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-C-SOL-R09",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "CV-T-C-SOL-R10",
+    "experiments": [
+      "coverage"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "IT-C-ASTRA-R01",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-C-ASTRA-R02",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-C-ASTRA-R03",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-C-ASTRA-R04",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-C-ASTRA-R05",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-C-SOL61-R01",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-C-SOL61-R02",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-C-SOL61-R03",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-C-SOL61-R04",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-C-SOL61-R05",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-F-ASTRA-R01",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-F-ASTRA-R02",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-F-ASTRA-R03",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-F-ASTRA-R04",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-F-ASTRA-R05",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-F-SOL61-R01",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-F-SOL61-R02",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-F-SOL61-R03",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-F-SOL61-R04",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-F-SOL61-R05",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-R-ASTRA-R01",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-R-ASTRA-R02",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-R-ASTRA-R03",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-R-ASTRA-R04",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-R-ASTRA-R05",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-R-SOL61-R01",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-R-SOL61-R02",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-R-SOL61-R03",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-R-SOL61-R04",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "IT-R-SOL61-R05",
+    "experiments": [
+      "information"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "LT-F-D-LUNA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-D-LUNA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-D-LUNA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-D-LUNA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-D-LUNA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-D-LUNA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-D-LUNA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-D-LUNA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-D-LUNA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-D-LUNA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-S-LUNA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-S-LUNA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-S-LUNA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-S-LUNA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-S-LUNA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-S-LUNA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-S-LUNA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-S-LUNA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-S-LUNA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-F-S-LUNA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-D-LUNA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-D-LUNA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-D-LUNA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-D-LUNA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-D-LUNA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-D-LUNA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-D-LUNA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-D-LUNA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-D-LUNA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-D-LUNA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-S-LUNA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-S-LUNA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-S-LUNA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-S-LUNA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-S-LUNA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-S-LUNA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-S-LUNA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-S-LUNA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-S-LUNA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-G-S-LUNA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-D-LUNA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-D-LUNA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-D-LUNA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-D-LUNA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-D-LUNA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-D-LUNA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-D-LUNA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-D-LUNA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-D-LUNA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-D-LUNA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-S-LUNA-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-S-LUNA-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-S-LUNA-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-S-LUNA-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-S-LUNA-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-S-LUNA-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-S-LUNA-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-S-LUNA-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-S-LUNA-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "LT-T-S-LUNA-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-D-SOL61-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-D-SOL61-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-D-SOL61-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-D-SOL61-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-D-SOL61-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-D-SOL61-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-D-SOL61-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-D-SOL61-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-D-SOL61-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-D-SOL61-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-S-SOL61-R01",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-S-SOL61-R02",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-S-SOL61-R03",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-S-SOL61-R04",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-S-SOL61-R05",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-S-SOL61-R06",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-S-SOL61-R07",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-S-SOL61-R08",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-S-SOL61-R09",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-F-S-SOL61-R10",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-D-SOL61-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-D-SOL61-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-D-SOL61-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-D-SOL61-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-D-SOL61-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-D-SOL61-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-D-SOL61-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-D-SOL61-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-D-SOL61-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-D-SOL61-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-S-SOL61-R01",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-S-SOL61-R02",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-S-SOL61-R03",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-S-SOL61-R04",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-S-SOL61-R05",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-S-SOL61-R06",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-S-SOL61-R07",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-S-SOL61-R08",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-S-SOL61-R09",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-G-S-SOL61-R10",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-D-SOL61-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-D-SOL61-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-D-SOL61-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-D-SOL61-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-D-SOL61-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-D-SOL61-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-D-SOL61-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-D-SOL61-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-D-SOL61-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-D-SOL61-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-S-SOL61-R01",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-S-SOL61-R02",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-S-SOL61-R03",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-S-SOL61-R04",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-S-SOL61-R05",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-S-SOL61-R06",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-S-SOL61-R07",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-S-SOL61-R08",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-S-SOL61-R09",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "S61-T-S-SOL61-R10",
+    "experiments": [
+      "targeted",
+      "coverage"
+    ],
+    "coverage_control_reused": true,
+    "delivery_manifest_available": false
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R01",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R02",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R03",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R04",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R05",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R07",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R08",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R09",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R10",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R01",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R02",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R04",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R05",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R06",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R08",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R09",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R10",
+    "experiments": [
+      "whole_source"
+    ],
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R01",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R02",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R03",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R04",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R05",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R06",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R07",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R08",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R09",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R10",
+    "experiments": [
+      "whole_source"
+    ],
+    "temporal_extension": "astra62_whole_20261203",
+    "coverage_control_reused": false,
+    "delivery_manifest_available": true
+  },
+  {
+    "run_id": "A62-F-S-ASTRA62-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-T-S-ASTRA62-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-G-S-ASTRA62-R01",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-T-S-ASTRA62-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-F-S-ASTRA62-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-G-S-ASTRA62-R02",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-T-S-ASTRA62-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-G-S-ASTRA62-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-F-S-ASTRA62-R03",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-G-S-ASTRA62-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-F-S-ASTRA62-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-T-S-ASTRA62-R04",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-F-S-ASTRA62-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-T-S-ASTRA62-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-G-S-ASTRA62-R05",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-T-S-ASTRA62-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-F-S-ASTRA62-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-G-S-ASTRA62-R06",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-T-S-ASTRA62-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-G-S-ASTRA62-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-F-S-ASTRA62-R07",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-T-S-ASTRA62-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-F-S-ASTRA62-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-G-S-ASTRA62-R08",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-T-S-ASTRA62-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-G-S-ASTRA62-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-F-S-ASTRA62-R09",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-T-S-ASTRA62-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-F-S-ASTRA62-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  },
+  {
+    "run_id": "A62-G-S-ASTRA62-R10",
+    "experiments": [
+      "targeted"
+    ],
+    "coverage_control_reused": false
+  }
+]

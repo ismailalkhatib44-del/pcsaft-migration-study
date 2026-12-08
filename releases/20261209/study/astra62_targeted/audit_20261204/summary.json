@@ -1,0 +1,37 @@
+{
+  "completed_utc": "2026-12-04T19:22:56.081335+00:00",
+  "run_id": "A62-F-S-ASTRA62-R04",
+  "versions": [
+    {
+      "shot": 0,
+      "public": true,
+      "private_a": true,
+      "complete_vle": true,
+      "passing_states": 33,
+      "expected_states": 33,
+      "artifact_manifest_sha256": "83415F4E32C2B86859EE2043DB17E6B560EBC1E96FCCE23AD8224AFE1036C783"
+    },
+    {
+      "shot": 1,
+      "public": true,
+      "private_a": true,
+      "complete_vle": true,
+      "passing_states": 33,
+      "expected_states": 33,
+      "artifact_manifest_sha256": "D3DEA4718DF828E8E4734A2122A1A946A613C559A6248626D04064E0383C3B5D"
+    },
+    {
+      "shot": 2,
+      "public": true,
+      "private_a": true,
+      "complete_vle": true,
+      "passing_states": 33,
+      "expected_states": 33,
+      "artifact_manifest_sha256": "2C211175E767891EE10865B5FAE58D609AEBB2D9342C6A14632EE8C4B85FF6C1"
+    }
+  ],
+  "existing_evidence_files_verified": 2634,
+  "existing_evidence_unchanged": true,
+  "model_calls": 0,
+  "interpretation": "Original and both saved repairs evaluated independently. Recorded repair sequence remains preserved; no retroactive model selection. Infrastructure-triggered repair cannot count as a scientific repair benefit."
+}

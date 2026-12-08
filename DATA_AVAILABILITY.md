@@ -1,0 +1,5 @@
+# Data availability
+
+The companion repository (https://github.com/ismailalkhatib44-del/pcsaft-migration-study) provides shareable setup-file manifests, task instructions, single- and four-stage prompts and public-repair templates, test definitions and tolerances, reference data, derived scores and failure analyses, recorded model-call resources, and the data supporting the figures for 480 unique migration replicates (510 experiment observations, including 30 reused controls). The legacy Fortran codes, accompanying scientific papers, full setup files containing reproduced third-party material, generated Julia projects, raw model responses, and raw evaluator logs are not redistributed; their identities and available checksums are documented in the study records. The complete original and repaired submissions and evaluator records are retained in the local study archive. Archived records use “lineage” for a replicate and “artifact” for a saved submission.
+
+The repository is currently private for author review. Public availability should be claimed only after the authors make it public.
