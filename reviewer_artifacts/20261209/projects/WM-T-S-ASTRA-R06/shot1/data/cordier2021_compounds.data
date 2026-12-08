@@ -1,0 +1,5 @@
+# Explicit opt-in extension from Cordier et al. 2021, page 4 Table 1 and accompanying text.
+# name molmass_kg_mol m sigma_A epsilon_K association_flag association_energy_K association_volume reference
+N2 0.0280134 1.2414 3.2992 89.2230 0 0 0 Cordier2021 Table1; same as supplied Titan database
+CH4 0.0160425 1.0000 3.7039 150.0300 0 0 0 Supplied Titan mass; Cordier2021 Table1
+C2H6 0.0300690 1.6114 3.5245 190.9926 0 0 0 Cordier2021 page4 Table1 and text

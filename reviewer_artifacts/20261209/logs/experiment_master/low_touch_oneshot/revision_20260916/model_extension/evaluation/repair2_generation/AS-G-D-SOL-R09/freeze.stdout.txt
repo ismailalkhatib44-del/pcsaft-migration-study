@@ -1,0 +1,7 @@
+{
+    "run_id":  "AS-G-D-SOL-R09",
+    "source":  "C:\\Users\\ismai\\AppData\\Local\\Temp\\pcsaft_as_AS-G-D-SOL-R09_2_3ftridm0\\extracted",
+    "frozen_path":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\model_extension\\submissions\\shot2\\AS-G-D-SOL-R09",
+    "file_count":  4,
+    "manifest":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\model_extension\\submissions\\shot2\\AS-G-D-SOL-R09\\artifact_manifest.sha256.csv"
+}

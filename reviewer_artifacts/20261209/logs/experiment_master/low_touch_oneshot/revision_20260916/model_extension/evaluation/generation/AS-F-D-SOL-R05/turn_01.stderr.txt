@@ -1,0 +1,5 @@
+Reading prompt from stdin...
+2026-09-17T17:20:24.940990Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell
+2026-09-17T17:20:25.664120Z  WARN codex_analytics::client: failed to send events request: error sending request for url (https://chatgpt.com/backend-api/codex/analytics-events/events)
+2026-09-17T17:20:44.875023Z  WARN codex_core_plugins::manager: failed to refresh cached remote plugin catalog error=failed to send remote plugin catalog request to https://chatgpt.com/backend-api/ps/plugins/list?scope=GLOBAL&limit=200: error sending request for url (https://chatgpt.com/backend-api/ps/plugins/list?scope=GLOBAL&limit=200) scope=Global
+2026-09-17T17:21:38.353980Z  WARN codex_core::tasks: failed to flush rollout after emitting terminal turn event: thread 01a0b062-4364-75d3-8767-23c15332b2db not found

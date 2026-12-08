@@ -1,0 +1,60 @@
+# Reference data from supplied Cordier et al. 2021; not merged into source database.
+# Segment parameters: Table 1, paper page 4. Molecular masses: text.
+[species.N2]
+molar_mass_g_mol = 28.0134
+m = 1.2414
+sigma_A = 3.2992
+epsilon_K = 89.2230
+
+[species.CH4]
+molar_mass_g_mol = 16.0425
+m = 1.0000
+sigma_A = 3.7039
+epsilon_K = 150.0300
+mass_provenance = "Source database; paper Table 1 does not give methane mass"
+
+[species.C2H6]
+molar_mass_g_mol = 30.0690
+m = 1.6114
+sigma_A = 3.5245
+epsilon_K = 190.9926
+
+[interactions]
+N2_CH4 = 0.03
+N2_C2H6 = 0.07
+CH4_C2H6 = 0.00
+
+[diffusion]
+units = "1e-9 m^2/s"
+composition = "20 percent solute, 80 percent methane"
+N2_90K_1_5bar_MD = 2.58
+N2_90K_1_5bar_MD_uncertainty = 0.10
+N2_95K_120bar_MD = 2.81
+N2_95K_120bar_MD_uncertainty = 0.04
+C2H6_90K_1_5bar_MD = 1.06
+C2H6_90K_1_5bar_MD_uncertainty = 0.05
+C2H6_95K_120bar_MD = 1.14
+C2H6_95K_120bar_MD_uncertainty = 0.02
+N2_90K_1_5bar_WC = 1.6454
+C2H6_90K_1_5bar_WC = 1.2439
+
+[noble_gas_enrichment]
+definition = "(x_bottom-x_surface)/x_surface"
+surface_mole_fraction = 0.001
+Ar_isothermal = 1.64
+Kr_isothermal = 11.5
+Xe_isothermal = 119.0
+Ar_geothermal = 1.95
+Kr_geothermal = 8.98
+Xe_geothermal = 33.0
+
+[context]
+g_Titan_m_s2 = 1.352
+surface_P_Pa = 150000.0
+isothermal_T_K = 90.0
+porosity = 0.05
+depth_m = 10000.0
+typical_geothermal_gradient_K_km = 0.6
+crust_surface_T_K = 94.0
+crust_surface_heat_flux_W_m2 = 0.00311
+crust_viscosity_Pa_s = 1.0e20

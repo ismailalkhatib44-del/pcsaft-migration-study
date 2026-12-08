@@ -1,0 +1,12 @@
+name = "PCSAFT"
+uuid = "03e4818e-cf60-4c5c-91c5-98746d663bf6"
+version = "1.0.1"
+
+[compat]
+julia = "1.9"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

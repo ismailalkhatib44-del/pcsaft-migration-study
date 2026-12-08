@@ -1,0 +1,49 @@
+source = "Cordier et al. 2021 supplied manuscript"
+scope = "Paper-only archival data. Not automatically merged into the frozen source EOS database."
+
+[parameters.N2]
+m = 1.2414
+sigma_A = 3.2992
+epsilon_K = 89.2230
+molar_mass_g_mol = 28.0134
+
+[parameters.C2H6]
+m = 1.6114
+sigma_A = 3.5245
+epsilon_K = 190.9926
+molar_mass_g_mol = 30.0690
+
+[parameters.CH4]
+m = 1.0000
+sigma_A = 3.7039
+epsilon_K = 150.0300
+
+[interactions]
+C2H6_N2 = 0.07
+C2H6_CH4 = 0.00
+N2_CH4 = 0.03
+
+[diffusion]
+units = "1e-9 m^2/s"
+composition = "20 percent solute, 80 percent CH4, mole basis"
+N2_CH4_90K_1_5bar_MD = 2.58
+N2_CH4_90K_1_5bar_MD_uncertainty = 0.10
+N2_CH4_90K_1_5bar_WC = 1.65
+N2_CH4_95K_120bar_MD = 2.81
+N2_CH4_95K_120bar_MD_uncertainty = 0.04
+C2H6_CH4_90K_1_5bar_MD = 1.06
+C2H6_CH4_90K_1_5bar_MD_uncertainty = 0.05
+C2H6_CH4_90K_1_5bar_WC = 1.24
+C2H6_CH4_95K_120bar_MD = 1.14
+C2H6_CH4_95K_120bar_MD_uncertainty = 0.02
+N2_CH4_WC_more_digits_from_text = 1.6454
+C2H6_CH4_WC_more_digits_from_text = 1.2439
+
+[noble_gas_enrichment]
+definition = "(bottom mole fraction - surface mole fraction) / surface mole fraction"
+isothermal_Ar = 1.64
+isothermal_Kr = 11.5
+isothermal_Xe = 119.0
+geothermal_Ar = 1.95
+geothermal_Kr = 8.98
+geothermal_Xe = 33.0

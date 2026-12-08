@@ -1,0 +1,16 @@
+# PCSAFT
+
+Self-contained Julia 1.6 implementation of the non-associating Gross–Sadowski PC-SAFT equation of state.
+
+External units are K, Pa, mol/m³, kg/m³, J/mol, and J/(mol K). Segment diameters are supplied in Å and molar masses in g/mol. The implementation uses:
+
+- `R = 8.31446261815324 J/(mol K)`
+- `NA = 6.02214076e23 mol⁻¹`
+
+Public interfaces are defined in `submission.toml`:
+
+- `evaluate_state`
+- `evaluate_pressure`
+- `bubble_point`
+
+Only Julia standard-library functionality is used.

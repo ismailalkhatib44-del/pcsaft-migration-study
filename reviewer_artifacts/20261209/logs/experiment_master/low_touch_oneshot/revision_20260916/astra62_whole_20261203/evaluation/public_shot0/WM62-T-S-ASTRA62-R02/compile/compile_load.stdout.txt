@@ -1,0 +1,4 @@
+﻿status=pass
+module=TitanPCSAFT
+entry_file=src/TitanPCSAFT.jl
+

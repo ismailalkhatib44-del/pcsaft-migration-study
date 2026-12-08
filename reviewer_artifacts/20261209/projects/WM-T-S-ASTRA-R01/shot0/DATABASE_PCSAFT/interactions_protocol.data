@@ -1,0 +1,4 @@
+# Supplied protocol/binary_parameters.csv; no default for other pairs.
+N2 CH4 0.030 0 Titan/study frozen fixture
+CH4 propane 0.000 0 Pre-registered predictive zero-kij test; not optimized fit
+propane n-hexane 0.000 0 Pre-registered predictive zero-kij test; not optimized fit

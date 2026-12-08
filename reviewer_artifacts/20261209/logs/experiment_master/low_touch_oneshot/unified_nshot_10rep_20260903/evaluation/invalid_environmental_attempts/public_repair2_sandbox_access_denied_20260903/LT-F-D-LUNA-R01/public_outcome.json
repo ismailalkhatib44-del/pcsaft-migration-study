@@ -1,0 +1,22 @@
+{
+  "run_id": "LT-F-D-LUNA-R01",
+  "execution_order": 2,
+  "started_utc": "2026-09-03T10:22:12.829140+00:00",
+  "finished_utc": "2026-09-03T10:22:23.825530+00:00",
+  "artifact_integrity_pass": true,
+  "compile_load_pass": false,
+  "state_adapter_pass": false,
+  "state_adapter_returncode": null,
+  "scoring_source": "empty_normalized_table_after_missing_or_malformed_adapter_output",
+  "public_core_pass": false,
+  "public_caloric_pass": false,
+  "public_full_pass": false,
+  "required_suite_pass_raw": false,
+  "challenge_suite_pass_raw": false,
+  "complete_identifier_set": false,
+  "candidate_case_count": 0,
+  "compile_seconds": 10.46799999999348,
+  "state_adapter_seconds": 0.0,
+  "score_seconds": 0.23500000004423782,
+  "artifact_manifest_sha256": "91D6ABD03E148593C5EF9B04F184164521E17FE48035647332671FDE7395E26A"
+}

@@ -1,0 +1,13 @@
+name = "TitanPCSAFT"
+uuid = "28cd5317-239b-476e-a54f-2703c7438b10"
+version = "0.1.0"
+authors = ["Titan PC-SAFT modernization contributors"]
+
+[compat]
+julia = "1.9"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

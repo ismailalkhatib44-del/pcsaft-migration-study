@@ -1,0 +1,25 @@
+system,kij_PC_SAFT,kij_SAFT,kij_PR,T_range_C_as_printed
+methane-butane,0.022,0.074,0.038,21 to 121
+methane-pentane,0.024,0.077,0.033,71 to 171
+methane-hexane,0.021,0.076,0.040,0.01 to 138
+methane-heptane,0.016,0.053,0.017,4 to 238
+methane-decane,0.056,0.121,0.073,150 to 310
+methane-isobutane,0.028,0.076,0.046,38 to 104
+methane-cyclohexane,0.045,0.078,0.048,38 to 171
+methane-benzene,0.037,0.091,0.064,148 to 228
+methane-toluene,0.052,0.111,0.091,149 to 270
+methane-m-xylene,0.045,0.122,0.092,188 to 309
+methane-tetralin,0.075,0.125,0.140,189 to 391
+nitrogen-ethylene,0.075,0.059,0.084,-7 to -13
+nitrogen-hexane,0.119,0.127,0.124,38 to 171
+ethylene-heptane,0.018,0.051,0.019,60 to 243
+ethylene-propylene,-0.001,0.024,-0.007,10 to 25
+propane-butane,0.003,0.011,-0.002,60 to 140
+propylene-isobutane,-0.006,0.007,-0.019,42 to 124
+pentane-heptane,0.011,0.017,0.014,131 to 249
+CO2-methane,0.065,0.091,0.107,-43 to -3
+CO2-propane,0.109,0.108,0.128,-33 to 57
+CO2-butane,0.120,0.116,0.124,-45 to 145
+CO2-pentane,0.143,0.149,0.141,4 to 104
+CO2-heptane,0.129,0.129,0.107,37 to 204
+CO2-methylcyclohexane,0.144,0.121,0.129,65 to 204

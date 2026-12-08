@@ -1,0 +1,16 @@
+name = "PCSAFT"
+uuid = "72d8418a-aee5-4a93-b94f-e608d261b7ab"
+authors = ["PC-SAFT scientific implementation"]
+version = "1.0.0"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+
+[compat]
+julia = "1.6"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

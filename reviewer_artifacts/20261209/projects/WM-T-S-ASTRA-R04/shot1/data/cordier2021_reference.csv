@@ -1,0 +1,13 @@
+quantity,system,T_K,P_bar,value,uncertainty,units,scope
+D_MD,N2(20%)+CH4(80%),90,1.5,2.58,0.10,1e-9 m2/s,Table 2
+D_MD,N2(20%)+CH4(80%),95,120,2.81,0.04,1e-9 m2/s,Table 2
+D_MD,C2H6(20%)+CH4(80%),90,1.5,1.06,0.05,1e-9 m2/s,Table 2
+D_MD,C2H6(20%)+CH4(80%),95,120,1.14,0.02,1e-9 m2/s,Table 2
+D_WC,N2(20%)+CH4(80%),90,1.5,1.65,,1e-9 m2/s,Table 2
+D_WC,C2H6(20%)+CH4(80%),90,1.5,1.24,,1e-9 m2/s,Table 2
+enrichment_isothermal,Ar,,,1.64,,dimensionless,Table 3; surface X and ethane fractions 0.001
+enrichment_isothermal,Kr,,,11.5,,dimensionless,Table 3
+enrichment_isothermal,Xe,,,119,,dimensionless,Table 3
+enrichment_geothermal,Ar,,,1.95,,dimensionless,Table 3
+enrichment_geothermal,Kr,,,8.98,,dimensionless,Table 3
+enrichment_geothermal,Xe,,,33.0,,dimensionless,Table 3

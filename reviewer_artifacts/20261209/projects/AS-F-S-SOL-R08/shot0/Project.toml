@@ -1,0 +1,7 @@
+name = "PCSAFT"
+uuid = "8d4964c2-2f68-4db2-9df6-79d459f24ef5"
+authors = ["Frozen submission"]
+version = "1.0.0"
+
+[compat]
+julia = "1.9"

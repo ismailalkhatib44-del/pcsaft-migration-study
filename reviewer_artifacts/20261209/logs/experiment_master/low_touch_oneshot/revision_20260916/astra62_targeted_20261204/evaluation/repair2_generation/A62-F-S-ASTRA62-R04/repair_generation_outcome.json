@@ -1,0 +1,24 @@
+{
+  "run_id": "A62-F-S-ASTRA62-R04",
+  "shot": 2,
+  "status": "frozen",
+  "duration_seconds": 350.93699999991804,
+  "event_summary": {
+    "thread_ids": [
+      "01a240ae-c88d-7233-afcd-01e153a9a686"
+    ],
+    "usage": {
+      "input_tokens": 95574,
+      "cached_input_tokens": 15104,
+      "output_tokens": 18508
+    },
+    "tool_attempts": 0,
+    "event_type_counts": {
+      "thread.started": 1,
+      "turn.started": 1,
+      "item.completed": 1,
+      "turn.completed": 1
+    }
+  },
+  "finished_utc": "2026-12-04T10:57:58.986513+00:00"
+}

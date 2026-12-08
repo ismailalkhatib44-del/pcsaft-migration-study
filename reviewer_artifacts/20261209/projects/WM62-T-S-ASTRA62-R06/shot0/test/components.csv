@@ -1,0 +1,5 @@
+component,molar_mass_g_mol,m,sigma_A,epsilon_over_k_K,kappa_assoc,epsilon_assoc_over_k_K,provenance,notes
+N2,28.0134,1.2414,3.2992,89.223,0,0,Titan/study frozen fixture,Non-associating
+CH4,16.0425,1.0000,3.7039,150.030,0,0,Titan/study frozen fixture and Gross-compatible,Non-associating
+propane,44.0956,2.0020,3.6184,208.110,0,0,Gross 2001 parameterization,Non-associating
+n-hexane,86.1754,3.0576,3.7983,236.770,0,0,Gross 2001 parameterization,Non-associating

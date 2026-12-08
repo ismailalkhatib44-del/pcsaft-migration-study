@@ -1,0 +1,58 @@
+{
+  "status": "pass",
+  "raw_response_sha256": "5CC114467B09D0F162DA1C015981D9E4691848FF14253DBEDFDA83E0E4D5FCEB",
+  "raw_response_bytes": 51821,
+  "file_count": 10,
+  "files": [
+    {
+      "path": "Project.toml",
+      "bytes": 249,
+      "sha256": "6688481B171EFCFF70F202CEC192663FCE7560460A399CA11C6A2960DFD5B257"
+    },
+    {
+      "path": "submission.toml",
+      "bytes": 158,
+      "sha256": "C38254825CC109791885A49F791E6E030B505DE48684F81B88EBA430E7322CA6"
+    },
+    {
+      "path": "src/PCSAFT.jl",
+      "bytes": 333,
+      "sha256": "A315EC03A6DB3C3B6D50974BFF2254745EACAC6DCEAC44B3CA841B9D5601D40A"
+    },
+    {
+      "path": "src/differentiation.jl",
+      "bytes": 1769,
+      "sha256": "668F71A7A48F27D7950940BA33EFFF274F3CF620350B9E31ACA923BCF76E4A94"
+    },
+    {
+      "path": "src/thermodynamics.jl",
+      "bytes": 10375,
+      "sha256": "0F974AA1EF09ABF741E70501380C499FFA260F2A87CFCFB13E9CFFD762E37EE5"
+    },
+    {
+      "path": "src/solvers.jl",
+      "bytes": 17675,
+      "sha256": "AA3C6A722556D55DD15C76105DA66110C20C459ADB62A28BD7004C1571DDE778"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9093,
+      "sha256": "09BA9064BBE7B87EDC99A0EFFCC6D4A878CBF3C1DEDD8D2DF5ED8994E5389F0A"
+    },
+    {
+      "path": "test/public_reference.jl",
+      "bytes": 3688,
+      "sha256": "7C5BF2845D2DA9EC8E6DE76E6A3C6A85D9C439427B89D309A3F9597FE7EF88BB"
+    },
+    {
+      "path": "test/reference_report.jl",
+      "bytes": 862,
+      "sha256": "76372966CBB22C58818C731BB2808C0262DC6B2A931E60E87239EEBEA110C1EA"
+    },
+    {
+      "path": "test/runtests.jl",
+      "bytes": 7157,
+      "sha256": "B4ED9F17E242CBA4F636F4647D56AF6028AC0BBA18A4D97964CCACDADCEBC6BC"
+    }
+  ]
+}

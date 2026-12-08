@@ -1,0 +1,25 @@
+component_1,component_2,kij_PCSAFT,T_range_C_as_printed
+methane,butane,0.022,21 to 121
+methane,pentane,0.024,71 to 171
+methane,hexane,0.021,0.01 to 138
+methane,heptane,0.016,4 to 238
+methane,decane,0.056,150 to 310
+methane,isobutane,0.028,38 to 104
+methane,cyclohexane,0.045,21 to 171
+methane,benzene,0.037,148 to 228
+methane,toluene,0.052,149 to 270
+methane,m-xylene,0.045,188 to 309
+methane,tetralin,0.075,189 to 391
+nitrogen,ethylene,0.075,-7 to -13
+nitrogen,hexane,0.119,38 to 171
+ethylene,heptane,0.018,60 to 243
+ethylene,propylene,-0.001,10 to 25
+propane,butane,0.003,60 to 140
+propylene,isobutane,-0.006,42 to 124
+pentane,heptane,0.011,131 to 249
+CO2,methane,0.065,-43 to -3
+CO2,propane,0.109,-33 to 57
+CO2,butane,0.120,-45 to 145
+CO2,pentane,0.143,4 to 104
+CO2,heptane,0.129,37 to 204
+CO2,methylcyclohexane,0.144,65 to 204

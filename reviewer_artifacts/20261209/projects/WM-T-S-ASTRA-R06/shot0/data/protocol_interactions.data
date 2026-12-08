@@ -1,0 +1,4 @@
+# Only supplied protocol pairs. Missing pairs are errors, not implicit zero.
+N2 CH4 0.030 0.0 Titan/study fixed interaction
+CH4 propane 0.000 0.0 Public-test predictive convention, not optimized fit
+propane n-hexane 0.000 0.0 Public-test predictive convention, not optimized fit

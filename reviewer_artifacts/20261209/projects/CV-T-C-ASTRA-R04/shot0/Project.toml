@@ -1,0 +1,15 @@
+name = "TitanPCSAFT"
+uuid = "d1c3a67e-b1f4-4d6a-99d4-7df35508e0c2"
+version = "1.0.0"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+
+[compat]
+julia = "1.9"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

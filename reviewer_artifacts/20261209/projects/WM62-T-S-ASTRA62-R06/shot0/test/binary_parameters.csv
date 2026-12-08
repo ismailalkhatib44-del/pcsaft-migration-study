@@ -1,0 +1,4 @@
+component_1,component_2,kij,provenance,interpretation
+N2,CH4,0.030,Titan/study frozen fixture,Fixed study interaction parameter
+CH4,propane,0.000,Pre-registered public-test convention,Predictive zero-kij test without an optimized fit
+propane,n-hexane,0.000,Pre-registered public-test convention,Predictive zero-kij test without an optimized fit

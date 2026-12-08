@@ -1,0 +1,10 @@
+name = "PCSAFT"
+uuid = "d16ab6b4-3ef7-4b8d-985f-e596ca981f61"
+authors = ["OpenAI Codex"]
+version = "1.0.1"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+
+[compat]
+julia = "1.8"

@@ -1,0 +1,6 @@
+name = "PCSAFTModel"
+uuid = "4f2d40f6-5d26-4d9c-8d67-1e06e2f4db4e"
+version = "1.0.1"
+
+[compat]
+julia = "1.6"

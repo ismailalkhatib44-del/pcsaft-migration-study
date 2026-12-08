@@ -1,0 +1,2 @@
+2026-09-19T04:10:19.076030Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell
+2026-09-19T04:17:36.049811Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (1/5 in 184ms)... turn_id=01a0b7db-a0b8-7af0-ab45-927f613a0476 retries=1 max_retries=5 sampling_error=stream disconnected before completion: idle timeout waiting for websocket

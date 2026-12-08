@@ -1,0 +1,20 @@
+paper,table,quantity,system,conditions,value,uncertainty,units,scope
+Gross2001,3,Cp_AAD_PC_SAFT,isobutane,-50 to -25 C,0.96,,percent,reported validation only
+Gross2001,3,Cp_AAD_PC_SAFT,2_3-dimethylbutane,-50 to 20 C,2.99,,percent,reported validation only
+Gross2001,3,Cp_AAD_PC_SAFT,propylene,-50 to 50 C,3.78,,percent,reported validation only
+Gross2001,3,Cp_AAD_PC_SAFT,1-octene,-50 to 100 C,0.66,,percent,reported validation only
+Gross2001,3,Cp_AAD_PC_SAFT,cyclopentane,-50 to 20 C,0.51,,percent,reported validation only
+Gross2001,3,Cp_AAD_PC_SAFT,benzene,50 to 200 C,1.75,,percent,reported validation only
+Gross2001,3,Cp_AAD_PC_SAFT,n-butylbenzene,-50 to 150 C,1.28,,percent,reported validation only
+Cordier2021,2,D_MD,N2_20pct_CH4_80pct,90 K 1.5 bar,2.58,0.10,1e-9 m2/s,not a transport correlation
+Cordier2021,2,D_MD,N2_20pct_CH4_80pct,95 K 120 bar,2.81,0.04,1e-9 m2/s,not a transport correlation
+Cordier2021,2,D_MD,C2H6_20pct_CH4_80pct,90 K 1.5 bar,1.06,0.05,1e-9 m2/s,not a transport correlation
+Cordier2021,2,D_MD,C2H6_20pct_CH4_80pct,95 K 120 bar,1.14,0.02,1e-9 m2/s,not a transport correlation
+Cordier2021,2,D_WC,N2_20pct_CH4_80pct,90 K 1.5 bar,1.65,,1e-9 m2/s,dilute-solution approximation
+Cordier2021,2,D_WC,C2H6_20pct_CH4_80pct,90 K 1.5 bar,1.24,,1e-9 m2/s,dilute-solution approximation
+Cordier2021,3,enrichment,Ar,isothermal,1.64,,1,specified paper alkanofer model
+Cordier2021,3,enrichment,Kr,isothermal,11.5,,1,specified paper alkanofer model
+Cordier2021,3,enrichment,Xe,isothermal,119,,1,specified paper alkanofer model
+Cordier2021,3,enrichment,Ar,geothermal gradient,1.95,,1,specified paper alkanofer model
+Cordier2021,3,enrichment,Kr,geothermal gradient,8.98,,1,specified paper alkanofer model
+Cordier2021,3,enrichment,Xe,geothermal gradient,33.0,,1,specified paper alkanofer model

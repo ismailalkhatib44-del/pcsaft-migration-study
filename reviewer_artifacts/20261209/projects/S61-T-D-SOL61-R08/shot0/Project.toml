@@ -1,0 +1,14 @@
+name = "TitanPCSAFT"
+uuid = "f58b23a6-0e2d-4b71-a9d3-4e6fc809073c"
+authors = ["Julia migration of the supplied Titan PC-SAFT materials"]
+version = "1.0.0"
+
+[compat]
+julia = "1.6"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+
+[targets]
+test = ["Test", "TOML"]

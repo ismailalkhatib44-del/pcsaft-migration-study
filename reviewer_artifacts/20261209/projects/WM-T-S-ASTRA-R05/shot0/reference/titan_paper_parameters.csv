@@ -1,0 +1,4 @@
+species,molar_mass_g_mol,m,sigma_A,epsilon_K,scope
+N2,28.0134,1.2414,3.2992,89.2230,Cordier 2021 Table 1 and text
+CH4,16.0425,1.0000,3.7039,150.0300,Source mass; Cordier 2021 Table 1 segment parameters
+C2H6,30.0690,1.6114,3.5245,190.9926,Cordier 2021 Table 1 and text; absent from source database slice

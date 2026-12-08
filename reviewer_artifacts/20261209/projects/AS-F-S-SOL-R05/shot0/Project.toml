@@ -1,0 +1,7 @@
+name = "PCSAFT"
+uuid = "a865fa1d-f2b2-4a42-93df-6a4e72cdb608"
+authors = ["Scientific migration submission"]
+version = "1.0.0"
+
+[compat]
+julia = "1.6"

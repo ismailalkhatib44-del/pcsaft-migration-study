@@ -1,0 +1,4 @@
+# Public-test conventions, not optimized interaction fits.
+N2 CH4 0.030 0.000 Titan/study frozen fixture
+CH4 propane 0.000 0.000 Predictive public-test convention
+propane n-hexane 0.000 0.000 Predictive public-test convention

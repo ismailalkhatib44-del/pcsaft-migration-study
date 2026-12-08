@@ -1,0 +1,6 @@
+name = "PCSAFTModel"
+uuid = "5e2c8c1b-4c1c-4c5a-9f0d-4a5c4a3b1d10"
+version = "0.1.1"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539b-b4ee-838fcccc9c8e"

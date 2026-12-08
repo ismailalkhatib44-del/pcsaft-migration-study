@@ -1,0 +1,4 @@
+﻿status=pass
+module=PCSAFTJulia
+entry_file=src/PCSAFTJulia.jl
+

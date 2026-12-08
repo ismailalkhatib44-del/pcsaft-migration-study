@@ -1,0 +1,10 @@
+name = "PCSAFT"
+uuid = "d981ad5c-f638-4e9f-9013-e426a6a7f604"
+authors = ["PC-SAFT Julia modernization"]
+version = "1.0.5"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+
+[compat]
+julia = "1.9"

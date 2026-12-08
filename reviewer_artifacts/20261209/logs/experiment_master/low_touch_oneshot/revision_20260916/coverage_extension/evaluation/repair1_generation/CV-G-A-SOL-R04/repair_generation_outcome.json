@@ -1,0 +1,24 @@
+{
+  "run_id": "CV-G-A-SOL-R04",
+  "shot": 1,
+  "status": "frozen",
+  "duration_seconds": 172.0,
+  "event_summary": {
+    "thread_ids": [
+      "01a0b766-faba-71e1-84b8-d84b004a0cf3"
+    ],
+    "usage": {
+      "input_tokens": 101589,
+      "cached_input_tokens": 6912,
+      "output_tokens": 7980
+    },
+    "tool_attempts": 0,
+    "event_type_counts": {
+      "thread.started": 1,
+      "turn.started": 1,
+      "item.completed": 1,
+      "turn.completed": 1
+    }
+  },
+  "finished_utc": "2026-09-19T02:05:46.724504+00:00"
+}

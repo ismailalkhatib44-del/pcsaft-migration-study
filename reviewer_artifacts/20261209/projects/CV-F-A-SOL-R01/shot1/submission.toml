@@ -1,0 +1,5 @@
+entry_file = "src/PCSAFTSubmission.jl"
+module_name = "PCSAFTSubmission"
+state_function = "evaluate_state"
+pressure_function = "evaluate_pressure"
+bubble_function = "bubble_point"

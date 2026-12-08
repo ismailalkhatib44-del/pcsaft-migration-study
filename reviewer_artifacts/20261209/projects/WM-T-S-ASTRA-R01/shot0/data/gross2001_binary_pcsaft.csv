@@ -1,0 +1,30 @@
+component1,component2,kij,Tmin_C,Tmax_C,scope
+methane,butane,0.022,21,121,Table 4 fitted
+methane,pentane,0.024,71,171,Table 4 fitted
+methane,hexane,0.021,0.01,138,Table 4 fitted
+methane,heptane,0.016,4,238,Table 4 fitted
+methane,decane,0.056,150,310,Table 4 fitted
+methane,isobutane,0.028,38,104,Table 4 fitted
+methane,cyclohexane,0.045,21,171,Table 4 fitted
+methane,benzene,0.037,148,228,Table 4 fitted
+methane,toluene,0.052,149,270,Table 4 fitted
+methane,m-xylene,0.045,188,309,Table 4 fitted
+methane,tetralin,0.075,189,391,Table 4 fitted
+nitrogen,ethylene,0.075,-13,-7,Table 4 fitted; range endpoints sorted
+nitrogen,hexane,0.119,38,171,Table 4 fitted
+ethylene,heptane,0.018,60,243,Table 4 fitted
+ethylene,propylene,-0.001,10,25,Table 4 fitted
+propane,butane,0.003,60,140,Table 4 fitted
+propylene,isobutane,-0.006,42,124,Table 4 fitted
+pentane,heptane,0.011,131,249,Table 4 fitted
+carbon dioxide,methane,0.065,-43,-3,Table 4 fitted
+carbon dioxide,propane,0.109,-33,57,Table 4 fitted
+carbon dioxide,butane,0.120,-45,145,Table 4 fitted
+carbon dioxide,pentane,0.143,4,104,Table 4 fitted
+carbon dioxide,heptane,0.129,37,204,Table 4 fitted
+carbon dioxide,methylcyclohexane,0.144,65,204,Table 4 fitted
+carbon dioxide,decane,0.128,,,Figure 12
+carbon dioxide,cyclohexane,0.130,,,Figure 13
+carbon dioxide,ethane,0.095,-23.15,-3.15,Text page 1254; fit at 250 and 270 K
+1-chlorobutane,hexane,0.017,,,Figures 15 and 16
+polyethylene,pentane,-0.0195,186.85,186.85,Figure 18; running text rounds to -0.019

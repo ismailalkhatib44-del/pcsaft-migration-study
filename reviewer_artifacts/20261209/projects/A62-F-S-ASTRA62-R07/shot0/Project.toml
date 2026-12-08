@@ -1,0 +1,6 @@
+name = "ChainEOS"
+uuid = "3de1f947-62eb-4ad9-a691-cbf804adb3d8"
+version = "1.0.0"
+
+[compat]
+julia = "1.6"

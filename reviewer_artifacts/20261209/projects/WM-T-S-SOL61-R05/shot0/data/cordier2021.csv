@@ -1,0 +1,26 @@
+category,name,value_1,value_2,value_3,value_4,units,scope
+component,N2,1.2414,3.2992,89.2230,28.0134,m;angstrom;K;g/mol,Table 1 and text
+component,C2H6,1.6114,3.5245,190.9926,30.0690,m;angstrom;K;g/mol,Table 1 and text
+component,CH4,1.0000,3.7039,150.0300,16.0425,m;angstrom;K;g/mol,Table 1 and supplied database mass
+interaction,C2H6-N2,0.07,,,,dimensionless,Constant study interaction
+interaction,C2H6-CH4,0.00,,,,dimensionless,Constant study interaction
+interaction,N2-CH4,0.03,,,,dimensionless,Constant study interaction
+MD,N2-CH4,90,1.5,2.58,0.10,K;bar;1e-9 m2/s;1e-9 m2/s,20 percent N2 and 80 percent CH4
+MD,N2-CH4,95,120,2.81,0.04,K;bar;1e-9 m2/s;1e-9 m2/s,20 percent N2 and 80 percent CH4
+MD,C2H6-CH4,90,1.5,1.06,0.05,K;bar;1e-9 m2/s;1e-9 m2/s,20 percent C2H6 and 80 percent CH4
+MD,C2H6-CH4,95,120,1.14,0.02,K;bar;1e-9 m2/s;1e-9 m2/s,20 percent C2H6 and 80 percent CH4
+WC,N2-CH4,90,1.5,1.6454,,K;bar;1e-9 m2/s,Published estimate not a general correlation
+WC,C2H6-CH4,90,1.5,1.2439,,K;bar;1e-9 m2/s,Published estimate not a general correlation
+enrichment_isothermal,Ar,1.64,,,,dimensionless,Published test with noble gas and ethane surface fractions 1e-3
+enrichment_isothermal,Kr,11.5,,,,dimensionless,Published test with noble gas and ethane surface fractions 1e-3
+enrichment_isothermal,Xe,119,,,,dimensionless,Published test with noble gas and ethane surface fractions 1e-3
+enrichment_geothermal,Ar,1.95,,,,dimensionless,Published test with noble gas and ethane surface fractions 1e-3
+enrichment_geothermal,Kr,8.98,,,,dimensionless,Published test with noble gas and ethane surface fractions 1e-3
+enrichment_geothermal,Xe,33.0,,,,dimensionless,Published test with noble gas and ethane surface fractions 1e-3
+context,Titan_gravity,1.352,,,,m/s2,Paper constant
+context,standard_porosity,0.05,,,,dimensionless,Study assumption
+context,standard_surface_temperature,90,,,,K,Alkanofer study assumption
+context,standard_surface_pressure,1.5e5,,,,Pa,Alkanofer study assumption
+context,geothermal_gradient,0.6,,,,K/km,Approximate modeled gradient
+context,crust_surface_heat_flux,3.11e-3,,,,W/m2,Appendix C boundary condition
+context,crust_surface_temperature,94,,,,K,Appendix C boundary condition

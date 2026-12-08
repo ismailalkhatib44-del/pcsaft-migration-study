@@ -1,0 +1,123 @@
+{
+  "status": "pass",
+  "raw_response_sha256": "4FF522ABAE9E2D1C041891919EC917EFFA82089062668EE0BC7A9EDC76B7D43D",
+  "raw_response_bytes": 89484,
+  "file_count": 23,
+  "files": [
+    {
+      "path": "Project.toml",
+      "bytes": 273,
+      "sha256": "0B84B95848D3431A6E7927FAE95EAFAD0430C8AE4A9436F599E3FFE868B2A0CA"
+    },
+    {
+      "path": "submission.toml",
+      "bytes": 208,
+      "sha256": "44F0F7162760AAA676F91D39CD30F289983B64390283E90ABC0E3233ED84A546"
+    },
+    {
+      "path": "src/TitanPCSAFT.jl",
+      "bytes": 17373,
+      "sha256": "127D00D971D27DF669548764A1E1F678C8BD2E8DAF57C8FF26A326B693EA0D36"
+    },
+    {
+      "path": "src/Load.jl",
+      "bytes": 202,
+      "sha256": "366393CD97F2E68D3721902B42705FD7B118A86E1C9C5F51CBE8CE8EB20D7AA6"
+    },
+    {
+      "path": "src/DatabaseReader.jl",
+      "bytes": 2836,
+      "sha256": "DC7917AD522486C812B3C84175B8E99AE0E54E85AC5C60682A9642967ECB5482"
+    },
+    {
+      "path": "src/SourceAPI.jl",
+      "bytes": 8833,
+      "sha256": "D82AEA36964DAC5AE5E008CA65BCB3B6C83CEA1C70E2EC111C44C5CFE60820F1"
+    },
+    {
+      "path": "src/SourceAPI_fix.jl",
+      "bytes": 119,
+      "sha256": "C77A8564CE365E079244ECEC3D1B848BC72FD8013FAA7D748BCC56E064B92643"
+    },
+    {
+      "path": "src/Correlations.jl",
+      "bytes": 5261,
+      "sha256": "08993C757154D72AD0FD7E9EB845A3DE07D304443A0E55FDB9618088B3ABC977"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7171,
+      "sha256": "3A930592BC98F1A692057C902BFE74C51C9A332FA4958F92AAC24E3A1B8C0A2E"
+    },
+    {
+      "path": "test/runtests.jl",
+      "bytes": 3578,
+      "sha256": "D0B34613B74233062D691BA30578DD88A3FC26911F9154061BFE70563276119D"
+    },
+    {
+      "path": "examples/demo.jl",
+      "bytes": 601,
+      "sha256": "BFFC3A80482AC5B1CFFB446D2AC8D5398C67D1A70E6424B57AAB79246E38A82B"
+    },
+    {
+      "path": "examples/binary.jl",
+      "bytes": 731,
+      "sha256": "76C54B3EB50A563CF3B0A581C83A411807486D6A2BDB7398AB9FA9EE388A7BA9"
+    },
+    {
+      "path": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+      "bytes": 226,
+      "sha256": "4AFC1DE3728ED60AF200C67378A16F50B845756C9E18895E86756C38E37365DA"
+    },
+    {
+      "path": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+      "bytes": 510,
+      "sha256": "8E9124C210E6F9C7338BF44975A5CD8698E95F0B0010F7D2B893535AC65377B5"
+    },
+    {
+      "path": "capabilities.toml",
+      "bytes": 15050,
+      "sha256": "A8DA05DE4831ABB8598744354C0E47AE23604D54455165AEB68B251318CCFB52"
+    },
+    {
+      "path": "INVENTORY.md",
+      "bytes": 11132,
+      "sha256": "21033B90DB64E96009A333989B01EE706128C6A091B0C2F4B992E7A94D495EC4"
+    },
+    {
+      "path": "data/component_parameters.csv",
+      "bytes": 456,
+      "sha256": "548B0BFD74C18B822A062C1EB175A7A4BFDC5603A2BFE3DFBACD05825C705AF5"
+    },
+    {
+      "path": "data/binary_parameters.csv",
+      "bytes": 360,
+      "sha256": "200651EB4185F0BD70F2B6A5D897B0731550837DCAB4BDCAE92ABE9D4E1B5F84"
+    },
+    {
+      "path": "data/public_tests_egichem.csv",
+      "bytes": 1557,
+      "sha256": "0F2EA3624D5A2B7DF3FFB28E77E4FC185795B29B6C916A43EA97A866E110FFB5"
+    },
+    {
+      "path": "data/expected_results.csv",
+      "bytes": 3968,
+      "sha256": "23A3568BA7F2D895BF2D3732EB9241305F52594EB32E1FC93B0080DA4FA25110"
+    },
+    {
+      "path": "data/gross2001_binary.csv",
+      "bytes": 1581,
+      "sha256": "061B2B26D325032A4025FCA5939F99DF04A6C2AA4334F53FCE6EA6B8555C5046"
+    },
+    {
+      "path": "data/gross2001_parameters.csv",
+      "bytes": 4543,
+      "sha256": "EFEEC84EADF31DB3CA0E6CE704A31FAD7E4D58F0A52BE719DDB09E8F1CCA0C49"
+    },
+    {
+      "path": "data/paper_context.csv",
+      "bytes": 1797,
+      "sha256": "A478B4391BD2777E5EC9D2DA96B975E4E9B13482E7CAC46F580AC2E69E6928D5"
+    }
+  ]
+}

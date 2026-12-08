@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "raw_response_sha256": "DEA5DA02E0C5DF2F2A90F7DD03BC78CE4D41724C6FA71FADB28172B5132750B9",
+  "raw_response_bytes": 18364,
+  "file_count": 4,
+  "files": [
+    {
+      "path": "Project.toml",
+      "bytes": 103,
+      "sha256": "5BE25B596C89FC279A5F9825C93227A581F09D4BCD7670A224CD20FCC2DA5CF8"
+    },
+    {
+      "path": "submission.toml",
+      "bytes": 158,
+      "sha256": "C38254825CC109791885A49F791E6E030B505DE48684F81B88EBA430E7322CA6"
+    },
+    {
+      "path": "src/PCSAFT.jl",
+      "bytes": 17228,
+      "sha256": "34D40452511E6CCAE59583AD1CBDF3E77519ABBD52850B3FE52F6F8F507DF799"
+    },
+    {
+      "path": "README.md",
+      "bytes": 678,
+      "sha256": "10F36F58C667798408F05E17A2BA9E1EBE5D5C336D508DD54E05A2DE8C040AD9"
+    }
+  ]
+}

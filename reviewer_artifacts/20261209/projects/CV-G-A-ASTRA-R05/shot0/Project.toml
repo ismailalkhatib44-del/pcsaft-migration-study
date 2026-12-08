@@ -1,0 +1,13 @@
+name = "PCSAFT"
+uuid = "9f273fd8-a409-4c62-b56f-a171d76ec931"
+authors = ["PC-SAFT migration project"]
+version = "1.0.0"
+
+[compat]
+julia = "1.9"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

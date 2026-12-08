@@ -1,0 +1,22 @@
+{
+  "run_id": "WM-T-S-ASTRA-R07",
+  "execution_order": 13,
+  "started_utc": "2026-10-11T07:43:23.058420+00:00",
+  "finished_utc": "2026-10-11T07:43:37.197262+00:00",
+  "artifact_integrity_pass": true,
+  "compile_load_pass": true,
+  "state_adapter_pass": true,
+  "state_adapter_returncode": 0,
+  "scoring_source": "exact_adapter_output",
+  "public_core_pass": true,
+  "public_caloric_pass": true,
+  "public_full_pass": true,
+  "required_suite_pass_raw": true,
+  "challenge_suite_pass_raw": true,
+  "complete_identifier_set": true,
+  "candidate_case_count": 20,
+  "compile_seconds": 3.452999999979511,
+  "state_adapter_seconds": 10.48499999998603,
+  "score_seconds": 0.10900000005494803,
+  "artifact_manifest_sha256": "585261974986A46606768CFAEC6F67EDBB0148A82DDCD9EAE14AF1C9BC71FE6F"
+}

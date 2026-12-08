@@ -1,0 +1,68 @@
+# Archival scientific context; none of these values are an implicit EOS fallback.
+gross2001_parameters_source = "Gross and Sadowski 2001, Table 2, supplied pages 5-6"
+gross2001_parameter_scope = "Nonassociating fits; temperature columns describe the fitting data, not guarantees of validity."
+gross2001_csv_name_escape = "Semicolon replaces the comma in 2,2-dimethylbutane and 2,3-dimethylbutane."
+gross2001_csv_correction = "The AAD_Psat entry for 2-methylpentane should be 0.61 as printed in the supplied Table 2; parameter values are unaffected."
+gross2001_nitrogen = "Different from the Titan N2 fit. Never substituted into source calculations."
+gross2001_masses = "Paper masses are retained independently of slightly different protocol and Titan masses."
+
+[gross2001_appendixB]
+M_CH4_g_mol = 16.043
+q_sigma_A = [3.7039, -0.3226, 0.6907]
+q_m_over_M_mol_g = [0.06233, -0.02236, -0.01563]
+q_epsilon_K = [150.03, 80.68, 38.96]
+polyethylene_limit_sigma_A = 4.072
+polyethylene_limit_m_over_M_mol_g = 0.02434
+polyethylene_limit_epsilon_K = 269.67
+scope = "n-alkane correlation and explicitly identified high-mass extrapolation, not a universal molecular parameter estimator"
+
+[cordier2021_diffusion]
+source = "Supplied Table 2; molecular dynamics and Wilke-Chang comparisons"
+units = "D: 1e-9 m2/s; T: K; P: bar"
+rows = [
+ ["N2(20%)/CH4(80%)", "90", "1.5", "2.58", "0.10", "1.65"],
+ ["N2(20%)/CH4(80%)", "95", "120", "2.81", "0.04", "unreported"],
+ ["C2H6(20%)/CH4(80%)", "90", "1.5", "1.06", "0.05", "1.24"],
+ ["C2H6(20%)/CH4(80%)", "95", "120", "1.14", "0.02", "unreported"]
+]
+column_order = ["system", "T", "P", "D_MD", "MD_uncertainty", "D_WC"]
+scope = "Comparative observations, not a general diffusion correlation"
+
+[cordier2021_noble_gases]
+source = "Supplied Table 3"
+species = ["Ar", "Kr", "Xe"]
+isothermal_enrichment = [1.64, 11.5, 119.0]
+geothermal_enrichment = [1.95, 8.98, 33.0]
+scope = "Reported model outcomes, not PC-SAFT input parameters"
+
+[gross2001_binary_fits]
+source = "Supplied Table 4, PC-SAFT column only"
+scope = "Fitted binary values over the stated experimental temperature ranges; not installed as Titan interactions"
+rows = [
+ ["methane", "butane", "0.022", "21", "121"],
+ ["methane", "pentane", "0.024", "71", "171"],
+ ["methane", "hexane", "0.021", "0.01", "138"],
+ ["methane", "heptane", "0.016", "4", "238"],
+ ["methane", "decane", "0.056", "150", "310"],
+ ["methane", "isobutane", "0.028", "38", "104"],
+ ["methane", "cyclohexane", "0.045", "21", "171"],
+ ["methane", "benzene", "0.037", "148", "228"],
+ ["methane", "toluene", "0.052", "149", "270"],
+ ["methane", "m-xylene", "0.045", "188", "309"],
+ ["methane", "tetralin", "0.075", "189", "391"],
+ ["nitrogen", "ethylene", "0.075", "-7", "-13"],
+ ["nitrogen", "hexane", "0.119", "38", "171"],
+ ["ethylene", "heptane", "0.018", "60", "243"],
+ ["ethylene", "propylene", "-0.001", "10", "25"],
+ ["propane", "butane", "0.003", "60", "140"],
+ ["propylene", "isobutane", "-0.006", "42", "124"],
+ ["pentane", "heptane", "0.011", "131", "249"],
+ ["CO2", "methane", "0.065", "-43", "-3"],
+ ["CO2", "propane", "0.109", "-33", "57"],
+ ["CO2", "butane", "0.120", "-45", "145"],
+ ["CO2", "pentane", "0.143", "4", "104"],
+ ["CO2", "heptane", "0.129", "37", "204"],
+ ["CO2", "methylcyclohexane", "0.144", "65", "204"]
+]
+column_order = ["component1", "component2", "kij", "T_first_C", "T_last_C"]
+notes = "Nitrogen-ethylene temperature ordering is retained as printed. SAFT/PR comparison statistics and figure coordinates are not computational input data and are not transcribed."

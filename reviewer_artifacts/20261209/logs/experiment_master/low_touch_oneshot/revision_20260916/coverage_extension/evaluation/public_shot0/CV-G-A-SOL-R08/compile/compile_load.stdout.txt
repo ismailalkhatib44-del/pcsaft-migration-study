@@ -1,0 +1,4 @@
+﻿status=pass
+module=PCSAFTGross
+entry_file=src/PCSAFTGross.jl
+

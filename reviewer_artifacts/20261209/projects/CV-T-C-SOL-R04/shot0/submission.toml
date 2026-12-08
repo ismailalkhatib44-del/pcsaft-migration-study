@@ -1,0 +1,5 @@
+entry_file = "src/PCSAFTModern.jl"
+module_name = "PCSAFTModern"
+state_function = "evaluate_state"
+pressure_function = "evaluate_pressure"
+bubble_function = "bubble_point"

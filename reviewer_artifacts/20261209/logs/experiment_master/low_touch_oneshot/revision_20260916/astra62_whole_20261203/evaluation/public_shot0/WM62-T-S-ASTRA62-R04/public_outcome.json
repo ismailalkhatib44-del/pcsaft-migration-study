@@ -1,0 +1,22 @@
+{
+  "run_id": "WM62-T-S-ASTRA62-R04",
+  "execution_order": 4,
+  "started_utc": "2026-12-03T09:15:15.437324+00:00",
+  "finished_utc": "2026-12-03T09:15:29.860688+00:00",
+  "artifact_integrity_pass": true,
+  "compile_load_pass": true,
+  "state_adapter_pass": true,
+  "state_adapter_returncode": 0,
+  "scoring_source": "exact_adapter_output",
+  "public_core_pass": true,
+  "public_caloric_pass": true,
+  "public_full_pass": true,
+  "required_suite_pass_raw": true,
+  "challenge_suite_pass_raw": true,
+  "complete_identifier_set": true,
+  "candidate_case_count": 20,
+  "compile_seconds": 2.25,
+  "state_adapter_seconds": 8.563000000081956,
+  "score_seconds": 1.0939999999245629,
+  "artifact_manifest_sha256": "F86A67BED2C669FA93F6FCBD0C604720DCCD198F6CD00FC8F07524342F6C51B1"
+}

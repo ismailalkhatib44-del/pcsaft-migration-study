@@ -1,0 +1,153 @@
+# Reference-only material. None of these tables is an EOS lookup table.
+# Paper figure coordinates, trajectories, and external experimental files
+# were not numerically supplied and are not reconstructed.
+
+[gross_appendix_B]
+reference_M_CH4_g_mol = 16.043
+sigma_coeff_A = [3.7039, -0.3226, 0.6907]
+m_over_M_coeff_mol_g = [0.06233, -0.02236, -0.01563]
+epsilon_coeff_K = [150.03, 80.68, 38.96]
+polyethylene_asymptote = [4.072, 0.02434, 269.67]
+scope = "n-alkane parameter correlation; extrapolation to polyethylene"
+polyethylene_density_AAD_percent = 6.6
+polyethylene_density_P_range_bar = [1, 1000]
+polyethylene_density_T_range_C = [153, 200]
+polyethylene_pentane_kij_text = -0.019
+polyethylene_pentane_kij_figure = -0.0195
+CO2_decane_kij = 0.128
+CO2_cyclohexane_kij = 0.130
+CO2_ethane_kij = 0.095
+chlorobutane_hexane_kij = 0.017
+
+[[gross_table3]]
+substance = "isobutane"
+AAD_PC_SAFT_percent = 0.96
+AAD_SAFT_percent = 8.65
+T_range_C = [-50, -25]
+points = 2
+cp_reference = 1
+cp_ideal_reference = 2
+[[gross_table3]]
+substance = "2,3-dimethylbutane"
+AAD_PC_SAFT_percent = 2.99
+AAD_SAFT_percent = 4.59
+T_range_C = [-50, 20]
+points = 4
+cp_reference = 1
+cp_ideal_reference = 2
+[[gross_table3]]
+substance = "propylene"
+AAD_PC_SAFT_percent = 3.78
+AAD_SAFT_percent = 7.62
+T_range_C = [-50, 50]
+points = 4
+cp_reference = 1
+cp_ideal_reference = 2
+[[gross_table3]]
+substance = "1-octene"
+AAD_PC_SAFT_percent = 0.66
+AAD_SAFT_percent = 8.55
+T_range_C = [-50, 100]
+points = 5
+cp_reference = 2
+cp_ideal_reference = 2
+[[gross_table3]]
+substance = "cyclopentane"
+AAD_PC_SAFT_percent = 0.51
+AAD_SAFT_percent = 12.45
+T_range_C = [-50, 20]
+points = 4
+cp_reference = 1
+cp_ideal_reference = 2
+[[gross_table3]]
+substance = "benzene"
+AAD_PC_SAFT_percent = 1.75
+AAD_SAFT_percent = 1.87
+T_range_C = [50, 200]
+points = 4
+cp_reference = 3
+cp_ideal_reference = 2
+[[gross_table3]]
+substance = "n-butylbenzene"
+AAD_PC_SAFT_percent = 1.28
+AAD_SAFT_percent = 6.40
+T_range_C = [-50, 150]
+points = 5
+cp_reference = 1
+cp_ideal_reference = 2
+[[gross_table3]]
+substance = "overall weighted average"
+AAD_PC_SAFT_percent = 1.7
+AAD_SAFT_percent = 7.1
+
+[titan_table1]
+species = ["N2", "C2H6", "CH4"]
+m = [1.2414, 1.6114, 1.0000]
+sigma_A = [3.2992, 3.5245, 3.7039]
+epsilon_K = [89.2230, 190.9926, 150.0300]
+M_g_mol = [28.0134, 30.0690, 16.0425]
+kij_N2_C2H6 = 0.07
+kij_C2H6_CH4 = 0.00
+kij_N2_CH4 = 0.03
+scope = "Cordier 2021 Titan mixture; distinct from Gross Table 2"
+
+[[titan_table2]]
+species = ["N2", "CH4"]
+x = [0.2, 0.8]
+T_K = 90
+P_bar = 1.5
+D_MD_m2_s = 2.58e-9
+uncertainty_m2_s = 0.10e-9
+D_WC_m2_s = 1.65e-9
+[[titan_table2]]
+species = ["N2", "CH4"]
+x = [0.2, 0.8]
+T_K = 95
+P_bar = 120
+D_MD_m2_s = 2.81e-9
+uncertainty_m2_s = 0.04e-9
+[[titan_table2]]
+species = ["C2H6", "CH4"]
+x = [0.2, 0.8]
+T_K = 90
+P_bar = 1.5
+D_MD_m2_s = 1.06e-9
+uncertainty_m2_s = 0.05e-9
+D_WC_m2_s = 1.24e-9
+[[titan_table2]]
+species = ["C2H6", "CH4"]
+x = [0.2, 0.8]
+T_K = 95
+P_bar = 120
+D_MD_m2_s = 1.14e-9
+uncertainty_m2_s = 0.02e-9
+
+[titan_table3]
+species = ["Ar", "Kr", "Xe"]
+enrichment_isothermal = [1.64, 11.5, 119.0]
+enrichment_geothermal = [1.95, 8.98, 33.0]
+surface_noble_gas_mole_fraction = 0.001
+surface_ethane_mole_fraction = 0.001
+scope = "Paper reservoir simulations; not local EOS correlations"
+
+[titan_scenarios]
+surface_T_K = 90
+surface_P_bar = 1.5
+gravity_m_s2 = 1.352
+porosity = 0.05
+depth_km = 10
+species_order = ["N2", "C2H6", "CH4"]
+surface_x_a = [0.05, 0.20, 0.75]
+surface_x_b = [0.20, 0.20, 0.60]
+surface_x_c = [0.20, 0.30, 0.50]
+geothermal_gradient_K_km = 0.6
+WC_D_N2_CH4_m2_s = 1.6454e-9
+WC_D_C2H6_CH4_m2_s = 1.2439e-9
+crust_model_surface_T_K = 94
+crust_model_surface_heat_flux_W_m2 = 3.11e-3
+crust_viscosity_Pa_s = 1e20
+MD_total_molecules = 5000
+MD_equilibration_NVT_ns = 1
+MD_equilibration_NPT_ns = 19
+MD_accumulation_NPT_ns = 10
+MD_cutoff_nm = 1.4

@@ -1,0 +1,8 @@
+Candidate evaluator failed with exit code 1
+At <USER_HOME>\OneDrive\Documents\LLM Legacy code 
+modernization\experiment_master\low_touch_oneshot\evaluation_adapter\bounded_process.ps1:39 char:31
++ ... Code -ne 0){throw "Candidate evaluator failed with exit code $($proce ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Candidate evalu...ith exit code 1:String) [], RuntimeException
+    + FullyQualifiedErrorId : Candidate evaluator failed with exit code 1
+ 

@@ -1,0 +1,105 @@
+# Public evaluator failure report
+
+Required suite pass: `False`  
+Challenge suite pass: `False`
+
+Only failing public comparisons are listed. No private-test information is included.
+
+| Case | Property | Reference | Candidate | Absolute error | Allowed error | Classification |
+|---|---|---:|---:|---:|---:|---|
+| PUB-02 | molar_density_mol_m3 | 4062.73 | 4018.7085330623595 | 44.021466937640525 | 4.11273 | materially_incorrect |
+| PUB-02 | Z | 0.9929 | 1.0037937614437566 | 0.010893761443756644 | 0.0010429 | materially_incorrect |
+| PUB-02 | mass_density_kg_m3 | 113.81 | 112.5776896200891 | 1.2323103799108992 | 0.12381 | materially_incorrect |
+| PUB-02 | Hres_J_mol | -608.18 | -575.0135347002373 | 33.16646529976265 | 3.5408999999999997 | materially_incorrect |
+| PUB-02 | Sres_J_mol_K | -1.8113 | -1.7911686409105616 | 0.020131359089438305 | 0.0140565 | materially_incorrect |
+| PUB-04 | molar_density_mol_m3 | 4815.9 | 4644.447948850914 | 171.4520511490855 | 4.8659 | materially_incorrect |
+| PUB-04 | Z | 0.8376 | 0.8685541530255878 | 0.030954153025587794 | 0.0008876 | materially_incorrect |
+| PUB-04 | mass_density_kg_m3 | 77.26 | 74.50855621944079 | 2.751443780559214 | 0.08726 | materially_incorrect |
+| PUB-04 | Ares_J_mol | -478.8895 | -464.45989615648136 | 14.429603843518635 | 2.8944475 | materially_incorrect |
+| PUB-04 | Hres_J_mol | -1693.05 | -1573.2960322459733 | 119.75396775402669 | 8.96525 | materially_incorrect |
+| PUB-04 | Sres_J_mol_K | -2.7223 | -2.626153042831571 | 0.09614695716842903 | 0.0186115 | materially_incorrect |
+| PUB-05 | molar_density_mol_m3 | 301.06 | 300.5001767163971 | 0.5598232836028956 | 0.35106 | numerically_degraded |
+| PUB-05 | Z | 0.9441 | 0.9458597348454151 | 0.0017597348454150286 | 0.0009941 | numerically_degraded |
+| PUB-05 | mass_density_kg_m3 | 13.28 | 13.25073559241556 | 0.0292644075844386 | 0.023280000000000002 | numerically_degraded |
+| PUB-05 | Hres_J_mol | -615.21 | -608.2807095711013 | 6.929290428898753 | 3.5760500000000004 | materially_incorrect |
+| PUB-06 | molar_density_mol_m3 | 5864.61 | 4242.233698053666 | 1622.376301946334 | 5.91461 | materially_incorrect |
+| PUB-06 | Z | 0.4847 | 0.6700032051489839 | 0.1853032051489839 | 0.0005347 | materially_incorrect |
+| PUB-06 | mass_density_kg_m3 | 258.6 | 187.06384025589523 | 71.5361597441048 | 0.26860000000000006 | materially_incorrect |
+| PUB-06 | Ares_J_mol | -2836.5004 | -2260.4767743626585 | 576.0236256373414 | 14.682502 | materially_incorrect |
+| PUB-06 | Hres_J_mol | -8681.56 | -6301.139605700506 | 2380.4203942994936 | 43.9078 | materially_incorrect |
+| PUB-06 | Sres_J_mol_K | -9.5284 | -6.805262212296512 | 2.7231377877034877 | 0.052641999999999994 | materially_incorrect |
+| PUB-07 | molar_density_mol_m3 | 243.31 | 241.7098953153321 | 1.6001046846679117 | 0.29331 | numerically_degraded |
+| PUB-07 | Z | 0.9018 | 0.9077619321037218 | 0.0059619321037217565 | 0.0009518 | numerically_degraded |
+| PUB-07 | mass_density_kg_m3 | 20.97 | 20.829446912756865 | 0.1405530872431342 | 0.030969999999999998 | numerically_degraded |
+| PUB-07 | Ares_J_mol | -462.6493 | -459.6977283642778 | 2.951571635722189 | 2.8132465 | numerically_degraded |
+| PUB-07 | Hres_J_mol | -1444.48 | -1410.8124792878762 | 33.66752071212386 | 7.7224 | materially_incorrect |
+| PUB-08 | molar_density_mol_m3 | 4475.52 | 3036.4068401701998 | 1439.1131598298007 | 4.52552 | materially_incorrect |
+| PUB-08 | Z | 0.4903 | 0.7226141065170446 | 0.2323141065170446 | 0.0005403000000000001 | materially_incorrect |
+| PUB-08 | mass_density_kg_m3 | 385.68 | 261.663574014403 | 124.01642598559698 | 0.39568000000000003 | materially_incorrect |
+| PUB-08 | Ares_J_mol | -5208.2323 | -4153.357162611679 | 1054.8751373883206 | 26.541161499999998 | materially_incorrect |
+| PUB-08 | Hres_J_mol | -17111.9 | -11500.529922350706 | 5611.370077649295 | 86.05950000000001 | materially_incorrect |
+| PUB-08 | Sres_J_mol_K | -17.4778 | -11.097266056070692 | 6.380533943929306 | 0.092389 | materially_incorrect |
+| PUB-09 | Hres_J_mol | -216.35 | -214.22768522051203 | 2.122314779487965 | 1.58175 | numerically_degraded |
+| PUB-10 | molar_density_mol_m3 | 3561.67 | 3501.114240658277 | 60.55575934172293 | 3.61167 | materially_incorrect |
+| PUB-10 | Z | 0.9061 | 0.9217533110289609 | 0.015653311028960837 | 0.0009561000000000001 | materially_incorrect |
+| PUB-10 | mass_density_kg_m3 | 67.8 | 66.64449732163445 | 1.1555026783655507 | 0.0778 | materially_incorrect |
+| PUB-10 | Ares_J_mol | -269.2326 | -265.26390227269565 | 3.9686977273043453 | 1.846163 | materially_incorrect |
+| PUB-10 | Hres_J_mol | -1067.81 | -1015.3827198263795 | 52.42728017362049 | 5.839049999999999 | materially_incorrect |
+| PUB-10 | Sres_J_mol_K | -1.8976 | -1.8653316715942134 | 0.03226832840578653 | 0.014488000000000001 | materially_incorrect |
+| PUB-11 | molar_density_mol_m3 | 3431.49 | 3387.990791841508 | 43.49920815849191 | 3.4814899999999995 | materially_incorrect |
+| PUB-11 | Z | 0.9405 | 0.952530228653816 | 0.012030228653815978 | 0.0009905 | materially_incorrect |
+| PUB-11 | mass_density_kg_m3 | 75.59 | 74.63049176314514 | 0.9595082368548589 | 0.08559 | materially_incorrect |
+| PUB-11 | Ares_J_mol | -177.2957 | -175.4197134156873 | 1.8759865843126988 | 1.3864785 | materially_incorrect |
+| PUB-11 | Hres_J_mol | -837.18 | -798.8246321350731 | 38.35536786492685 | 4.6859 | materially_incorrect |
+| PUB-11 | Sres_J_mol_K | -1.7182 | -1.696224703495371 | 0.021975296504628927 | 0.013590999999999999 | materially_incorrect |
+| PUB-12 | molar_density_mol_m3 | 3333.73 | 3301.5678296195797 | 32.16217038042032 | 3.38373 | numerically_degraded |
+| PUB-12 | Z | 0.968 | 0.9774639838247061 | 0.009463983824706146 | 0.001018 | numerically_degraded |
+| PUB-12 | mass_density_kg_m3 | 83.41 | 82.60745565536688 | 0.8025443446331195 | 0.09340999999999999 | numerically_degraded |
+| PUB-12 | Hres_J_mol | -651.16 | -622.4367356312331 | 28.723264368766877 | 3.7558 | materially_incorrect |
+| PUB-12 | Sres_J_mol_K | -1.5698 | -1.5543991105078323 | 0.01540088949216778 | 0.012849 | numerically_degraded |
+| PUB-13 | molar_density_mol_m3 | 596.37 | 595.1379694227323 | 1.2320305772676647 | 0.6463700000000001 | numerically_degraded |
+| PUB-13 | Z | 0.9532 | 0.955176890316185 | 0.001976890316184976 | 0.0010032 | numerically_degraded |
+| PUB-13 | mass_density_kg_m3 | 17.93 | 17.895233359470605 | 0.034766640529394266 | 0.027930000000000003 | numerically_degraded |
+| PUB-13 | Hres_J_mol | -580.44 | -572.6401983182571 | 7.799801681742906 | 3.4022 | materially_incorrect |
+| PUB-14 | molar_density_mol_m3 | 3259.66 | 2935.2081980318035 | 324.4518019681964 | 3.3096599999999996 | materially_incorrect |
+| PUB-14 | Z | 0.6976 | 0.7746803587162473 | 0.0770803587162473 | 0.0007476000000000001 | materially_incorrect |
+| PUB-14 | mass_density_kg_m3 | 120.88 | 108.84434434207968 | 12.035655657920316 | 0.13088 | materially_incorrect |
+| PUB-14 | Ares_J_mol | -1287.0971 | -1178.988414449568 | 108.10868555043203 | 6.9354854999999995 | materially_incorrect |
+| PUB-14 | Hres_J_mol | -4100.81 | -3550.792317971267 | 550.0176820287334 | 21.004050000000003 | materially_incorrect |
+| PUB-14 | Sres_J_mol_K | -4.1349 | -3.7317020631694895 | 0.40319793683051053 | 0.025674500000000003 | materially_incorrect |
+| PUB-15 | molar_density_mol_m3 | 2751.76 | 2644.712530592153 | 107.04746940784707 | 2.8017600000000003 | materially_incorrect |
+| PUB-15 | Z | 0.8263 | 0.8597713790978585 | 0.03347137909785847 | 0.0008763000000000001 | materially_incorrect |
+| PUB-15 | mass_density_kg_m3 | 82.74 | 79.52399331800197 | 3.2160066819980244 | 0.09273999999999999 | materially_incorrect |
+| PUB-15 | Ares_J_mol | -706.2933 | -682.3765737415607 | 23.916726258439326 | 4.0314665000000005 | materially_incorrect |
+| PUB-15 | Hres_J_mol | -2441.6 | -2256.66849352591 | 184.93150647408993 | 12.708 | materially_incorrect |
+| PUB-15 | Sres_J_mol_K | -2.6569 | -2.554485385647601 | 0.10241461435239874 | 0.0182845 | materially_incorrect |
+| PUB-16 | molar_density_mol_m3 | 2483.84 | 2447.258733701635 | 36.581266298365335 | 2.53384 | materially_incorrect |
+| PUB-16 | Z | 0.9155 | 0.9291408826017492 | 0.013640882601749227 | 0.0009655 | materially_incorrect |
+| PUB-16 | mass_density_kg_m3 | 57.27 | 56.423446731009804 | 0.8465532689901991 | 0.06727 | materially_incorrect |
+| PUB-16 | Ares_J_mol | -339.832 | -335.44252682817284 | 4.389473171827149 | 2.19916 | materially_incorrect |
+| PUB-16 | Hres_J_mol | -1374.14 | -1310.7354377784477 | 63.404562221552396 | 7.3707 | materially_incorrect |
+| PUB-16 | Sres_J_mol_K | -1.7414 | -1.715684198083597 | 0.02571580191640299 | 0.013707 | materially_incorrect |
+| PUB-17 | molar_density_mol_m3 | 491.64 | 486.4949137130543 | 5.145086286945684 | 0.54164 | materially_incorrect |
+| PUB-17 | Z | 0.8926 | 0.9020239899582971 | 0.009423989958297185 | 0.0009426 | materially_incorrect |
+| PUB-17 | mass_density_kg_m3 | 32.02 | 31.688089452156643 | 0.3319105478433606 | 0.04202000000000001 | materially_incorrect |
+| PUB-17 | Ares_J_mol | -512.7661 | -507.6442914945977 | 5.121808505402328 | 3.0638305000000003 | numerically_degraded |
+| PUB-17 | Hres_J_mol | -1676.75 | -1621.71443950811 | 55.03556049189001 | 8.883750000000001 | materially_incorrect |
+| PUB-17 | Sres_J_mol_K | -1.2304 | -1.2178005307787148 | 0.012599469221285187 | 0.011151999999999999 | materially_incorrect |
+| PUB-18 | molar_density_mol_m3 | 3525.82 | 2454.7793136940236 | 1071.0406863059766 | 3.57582 | materially_incorrect |
+| PUB-18 | Z | 0.4978 | 0.7150623776482457 | 0.21726237764824563 | 0.0005478000000000001 | materially_incorrect |
+| PUB-18 | mass_density_kg_m3 | 266.75 | 185.71743362821252 | 81.03256637178748 | 0.27675 | materially_incorrect |
+| PUB-18 | Ares_J_mol | -3623.4371 | -2817.5595115796373 | 805.8775884203628 | 18.6171855 | materially_incorrect |
+| PUB-18 | Hres_J_mol | -11748.81 | -8124.10603111901 | 3624.703968880989 | 59.24405 | materially_incorrect |
+| PUB-18 | Sres_J_mol_K | -10.6481 | -7.311725978701122 | 3.3363740212988775 | 0.058240499999999994 | materially_incorrect |
+| PUB-19 | molar_density_mol_m3 | 2820.63 | 2295.9070368531566 | 524.7229631468435 | 2.87063 | materially_incorrect |
+| PUB-19 | Z | 0.6223 | 0.7645432957315902 | 0.14224329573159022 | 0.0006723 | materially_incorrect |
+| PUB-19 | mass_density_kg_m3 | 183.72 | 149.54505279894877 | 34.174947201051225 | 0.19372 | materially_incorrect |
+| PUB-19 | Ares_J_mol | -2363.0848 | -2022.4034822089552 | 340.6813177910449 | 12.315424 | materially_incorrect |
+| PUB-19 | Hres_J_mol | -7785.79 | -6111.695370254205 | 1674.094629745795 | 39.42895 | materially_incorrect |
+| PUB-19 | Sres_J_mol_K | -6.7525 | -5.5024734915146425 | 1.250026508485358 | 0.0387625 | materially_incorrect |
+| PUB-20 | molar_density_mol_m3 | 2363.49 | 2136.8546513653914 | 226.63534863460836 | 2.4134899999999995 | materially_incorrect |
+| PUB-20 | Z | 0.7427 | 0.8214505050750761 | 0.07875050507507608 | 0.0007927 | materially_incorrect |
+| PUB-20 | mass_density_kg_m3 | 129.08 | 116.70549205437909 | 12.37450794562092 | 0.13908000000000004 | materially_incorrect |
+| PUB-20 | Ares_J_mol | -1472.5881 | -1357.4576950848395 | 115.1304049151604 | 7.8629405 | materially_incorrect |
+| PUB-20 | Hres_J_mol | -5068.77 | -4364.979339073315 | 703.7906609266856 | 25.843850000000003 | materially_incorrect |
+| PUB-20 | Sres_J_mol_K | -4.4211 | -4.00213325394787 | 0.41896674605213047 | 0.0271055 | materially_incorrect |

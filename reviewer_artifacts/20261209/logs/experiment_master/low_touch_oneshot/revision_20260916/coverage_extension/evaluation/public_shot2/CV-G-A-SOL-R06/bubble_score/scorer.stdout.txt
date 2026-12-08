@@ -1,0 +1,1 @@
+{"reference_role": "independent post-hoc private Clapeyron.jl PC-SAFT oracle", "expected_case_count": 9, "candidate_case_count": 9, "missing_case_ids": [], "extra_case_ids": [], "converged_points": 7, "passing_points": 7, "plot_qualified_curves": 0, "fully_passing_curves": 2, "complete_suite_pass": false}

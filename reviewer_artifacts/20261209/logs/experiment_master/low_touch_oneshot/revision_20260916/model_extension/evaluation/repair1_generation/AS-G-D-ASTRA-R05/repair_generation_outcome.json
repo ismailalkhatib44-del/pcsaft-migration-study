@@ -1,0 +1,24 @@
+{
+  "run_id": "AS-G-D-ASTRA-R05",
+  "shot": 1,
+  "status": "frozen",
+  "duration_seconds": 599.0469999999914,
+  "event_summary": {
+    "thread_ids": [
+      "01a0b0ca-c531-7b82-b1a1-0b33c689cb79"
+    ],
+    "usage": {
+      "input_tokens": 104919,
+      "cached_input_tokens": 0,
+      "output_tokens": 19472
+    },
+    "tool_attempts": 0,
+    "event_type_counts": {
+      "thread.started": 1,
+      "turn.started": 1,
+      "item.completed": 1,
+      "turn.completed": 1
+    }
+  },
+  "finished_utc": "2026-09-17T19:24:33.356611+00:00"
+}

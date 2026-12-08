@@ -1,0 +1,63 @@
+{
+  "status": "pass",
+  "raw_response_sha256": "91BB01BB5EE239A3B11A31FC850A039E2EB2B957417E0CE1F90A92D0B163B1F4",
+  "raw_response_bytes": 53627,
+  "file_count": 11,
+  "files": [
+    {
+      "path": "Project.toml",
+      "bytes": 227,
+      "sha256": "E163B4AED14E75532ABB47DCF5C1CA881DB54CA98B6B39B717C943F868089E65"
+    },
+    {
+      "path": "submission.toml",
+      "bytes": 168,
+      "sha256": "64B2062290C8C5A558ED93DB7020B5E065DA7D7E4EE1FCFE589817BCE14B704C"
+    },
+    {
+      "path": "src/TitanPCSAFT.jl",
+      "bytes": 730,
+      "sha256": "1F42DFD5899E179E82386CFC092DA381D1CD93421E237CBEF6940B2D38E5BBE2"
+    },
+    {
+      "path": "src/dual.jl",
+      "bytes": 1365,
+      "sha256": "726596A4A00223577BC158D4A5EE93DE7C881882D9328DE647B971872211D2DB"
+    },
+    {
+      "path": "src/eos.jl",
+      "bytes": 10287,
+      "sha256": "C7768656976927E26742B8D8EB1D01C6E2552BB1B8655FD0B244B0A66C217089"
+    },
+    {
+      "path": "src/solvers.jl",
+      "bytes": 7961,
+      "sha256": "255973B1570A4E990F10FC9C0F2163856C1012086B445AF29C38407EF21D9616"
+    },
+    {
+      "path": "src/equilibrium.jl",
+      "bytes": 13019,
+      "sha256": "6C2F1ADA722DF83F628CFC812BE3E26F4C05D48B1B6917EAAC4ACC08BEA30164"
+    },
+    {
+      "path": "test/public_reference.csv",
+      "bytes": 1933,
+      "sha256": "6A11A341B7756B150B5AF65B1CFD561DD1D2CEDADC5F027080E8D21EF24DBC84"
+    },
+    {
+      "path": "test/runtests.jl",
+      "bytes": 8499,
+      "sha256": "7458A9F8ACBCF113214F1B96D0DF31C0B4D92E637EDD2D5437BE08BB2F460520"
+    },
+    {
+      "path": "examples/demo.jl",
+      "bytes": 798,
+      "sha256": "EECD44DA4C7EE8B8337AB5E07FE30FE2C4538831BDC4D6007F4A8D9F551310BE"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8160,
+      "sha256": "4489CD9D2C64FC469ADD4A36FADE3F8733C28FE432FA108B4C4FDBF0D49DD571"
+    }
+  ]
+}

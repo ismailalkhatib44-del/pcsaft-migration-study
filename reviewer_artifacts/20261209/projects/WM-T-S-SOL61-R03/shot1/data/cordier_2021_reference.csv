@@ -1,0 +1,25 @@
+kind,species1,species2,T_K,P_bar,value,error,units,scope
+parameter_m,N2,,,,1.2414,,1,Table 1
+parameter_sigma,N2,,,,3.2992,,angstrom,Table 1
+parameter_epsilon,N2,,,,89.2230,,K,Table 1
+parameter_m,C2H6,,,,1.6114,,1,Table 1; not active source database
+parameter_sigma,C2H6,,,,3.5245,,angstrom,Table 1; not active source database
+parameter_epsilon,C2H6,,,,190.9926,,K,Table 1; not active source database
+parameter_m,CH4,,,,1.0000,,1,Table 1
+parameter_sigma,CH4,,,,3.7039,,angstrom,Table 1
+parameter_epsilon,CH4,,,,150.0300,,K,Table 1
+kij,C2H6,N2,,,0.07,,1,Main text
+kij,C2H6,CH4,,,0.00,,1,Main text
+kij,N2,CH4,,,0.03,,1,Main text
+MD_D,N2,CH4,90,1.5,2.58e-9,0.10e-9,m2/s,20 percent solute; Table 2
+MD_D,N2,CH4,95,120,2.81e-9,0.04e-9,m2/s,20 percent solute; Table 2
+MD_D,C2H6,CH4,90,1.5,1.06e-9,0.05e-9,m2/s,20 percent solute; Table 2
+MD_D,C2H6,CH4,95,120,1.14e-9,0.02e-9,m2/s,20 percent solute; Table 2
+WC_D,N2,CH4,90,1.5,1.65e-9,,m2/s,Table 2 rounded
+WC_D,C2H6,CH4,90,1.5,1.24e-9,,m2/s,Table 2 rounded
+enrichment_isothermal,Ar,,,,1.64,,1,Table 3 exploratory
+enrichment_isothermal,Kr,,,,11.5,,1,Table 3 exploratory
+enrichment_isothermal,Xe,,,,119,,1,Table 3 exploratory
+enrichment_geothermal,Ar,,,,1.95,,1,Table 3 exploratory
+enrichment_geothermal,Kr,,,,8.98,,1,Table 3 exploratory
+enrichment_geothermal,Xe,,,,33.0,,1,Table 3 exploratory

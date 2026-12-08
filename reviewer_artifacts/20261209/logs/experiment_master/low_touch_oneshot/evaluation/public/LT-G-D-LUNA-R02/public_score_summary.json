@@ -1,0 +1,35 @@
+{
+  "evaluation_status": "not_executed_compile_failure",
+  "candidate_case_count": 0,
+  "expected_case_count": 20,
+  "complete_identifier_set": false,
+  "missing_case_ids": [
+    "PUB-01", "PUB-02", "PUB-03", "PUB-04", "PUB-05",
+    "PUB-06", "PUB-07", "PUB-08", "PUB-09", "PUB-10",
+    "PUB-11", "PUB-12", "PUB-13", "PUB-14", "PUB-15",
+    "PUB-16", "PUB-17", "PUB-18", "PUB-19", "PUB-20"
+  ],
+  "extra_case_ids": [],
+  "required_suite_pass": false,
+  "challenge_suite_pass": false,
+  "groups": {
+    "required": {
+      "cases_all_properties_passed": 0,
+      "cases_total": 20,
+      "comparisons_passed": 0,
+      "comparisons_total": 40
+    },
+    "derived_unit_check": {
+      "cases_all_properties_passed": 0,
+      "cases_total": 20,
+      "comparisons_passed": 0,
+      "comparisons_total": 20
+    },
+    "challenge": {
+      "cases_all_properties_passed": 0,
+      "cases_total": 20,
+      "comparisons_passed": 0,
+      "comparisons_total": 60
+    }
+  }
+}

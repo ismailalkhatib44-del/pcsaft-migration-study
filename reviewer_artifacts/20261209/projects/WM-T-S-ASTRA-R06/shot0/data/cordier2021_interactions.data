@@ -1,0 +1,4 @@
+# Explicit opt-in extension, Cordier2021 page4. k=a+b*1e-4*T.
+N2 CH4 0.03 0.0 Cordier2021 page4; supplied Titan pair
+N2 C2H6 0.07 0.0 Cordier2021 page4
+CH4 C2H6 0.00 0.0 Cordier2021 page4

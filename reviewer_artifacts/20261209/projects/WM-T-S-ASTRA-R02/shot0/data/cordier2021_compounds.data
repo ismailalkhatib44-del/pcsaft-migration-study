@@ -1,0 +1,6 @@
+# Explicit opt-in extension from supplied Cordier et al. 2021 Table 1 and page 4.
+# N2 and CH4 retain the source database values.
+# name molmass_kg_mol m sigma_A epsilon_K association_flag association_energy association_volume reference
+N2 0.02801340 1.2414 3.2992 89.2230 0 0 0 Source database; Cordier 2021
+CH4 0.01604250 1.0000 3.7039 150.0300 0 0 0 Source database; Cordier 2021
+C2H6 0.0300690 1.6114 3.5245 190.9926 0 0 0 Cordier 2021 Table 1; mass from page 4

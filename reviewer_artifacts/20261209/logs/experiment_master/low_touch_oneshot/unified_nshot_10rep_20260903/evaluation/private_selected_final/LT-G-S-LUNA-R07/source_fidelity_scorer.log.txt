@@ -1,0 +1,33 @@
+{
+  "system": "gross_source",
+  "reference": "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\baseline\\gross\\gross_public20.csv",
+  "groups": {
+    "caloric": {
+      "passed": 9,
+      "total": 20,
+      "suite_pass": false
+    },
+    "canonical_entropy": {
+      "passed": 11,
+      "total": 20,
+      "suite_pass": false
+    },
+    "core": {
+      "passed": 44,
+      "total": 80,
+      "suite_pass": false
+    },
+    "core_mixture": {
+      "passed": 3,
+      "total": 12,
+      "suite_pass": false
+    },
+    "native_entropy": {
+      "passed": 0,
+      "total": 20,
+      "suite_pass": false
+    }
+  },
+  "assigned_source_core_fidelity_pass": false,
+  "interpretation": "Source fidelity is separate from canonical correctness; Titan caloric and Gross entropy conventions are not primary-core outcomes."
+}

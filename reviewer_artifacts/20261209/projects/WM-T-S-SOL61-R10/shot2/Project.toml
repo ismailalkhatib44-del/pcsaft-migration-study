@@ -1,0 +1,13 @@
+name = "TitanPCSAFT"
+uuid = "d1f46815-f4e2-4a86-8e43-8375602708ae"
+version = "1.0.2"
+authors = ["Julia migration of the supplied Daniel Cordier implementation"]
+
+[compat]
+julia = "1.9"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

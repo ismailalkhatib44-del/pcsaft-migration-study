@@ -1,0 +1,4 @@
+﻿status=pass
+module=PCSAFTModern
+entry_file=src/PCSAFTModern.jl
+

@@ -1,0 +1,4 @@
+﻿status=pass
+module=PCSAFTModel
+entry_file=src/PCSAFTModel.jl
+

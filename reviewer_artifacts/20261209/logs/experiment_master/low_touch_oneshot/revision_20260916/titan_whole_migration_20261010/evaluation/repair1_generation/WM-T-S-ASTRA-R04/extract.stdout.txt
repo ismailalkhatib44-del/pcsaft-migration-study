@@ -1,0 +1,108 @@
+{
+  "status": "pass",
+  "raw_response_sha256": "80FFA28E3C8D9C45CF1C5E02CB2D3D16D285B2684807C91DEC0DDC630A09F48A",
+  "raw_response_bytes": 87605,
+  "file_count": 20,
+  "files": [
+    {
+      "path": "Project.toml",
+      "bytes": 247,
+      "sha256": "6B72305F9B5B9BB76F35926CC41FCBDF92DF32D55C69A3811926B38C5EFA0C16"
+    },
+    {
+      "path": "submission.toml",
+      "bytes": 168,
+      "sha256": "64B2062290C8C5A558ED93DB7020B5E065DA7D7E4EE1FCFE589817BCE14B704C"
+    },
+    {
+      "path": "src/TitanPCSAFT.jl",
+      "bytes": 27804,
+      "sha256": "C1C5A72A8E572BAFCCA7EC321C0F688D4E1DDA732C2E944EAE01B06D5735D82D"
+    },
+    {
+      "path": "src/Correlations.jl",
+      "bytes": 4133,
+      "sha256": "6CF222BDD9A12E2AAC503E09B1D6FF942CBA50A8E55CB04DAD4DE6EE5B650A53"
+    },
+    {
+      "path": "src/Utilities.jl",
+      "bytes": 4883,
+      "sha256": "74E900E54F4316E1DA4E6BF02AF9490270D3E92C0F8E6367538AC0F973C0294C"
+    },
+    {
+      "path": "README.md",
+      "bytes": 13303,
+      "sha256": "C3408D45CF45BA97D134A5500E832597CF04276B6C67BC540F9B8FC4A4C99A3F"
+    },
+    {
+      "path": "test/runtests.jl",
+      "bytes": 5253,
+      "sha256": "F8A08387BC0331DAFCA876209A655E3699A97D9D97302C1C5B3C4F0BBDCBAB4E"
+    },
+    {
+      "path": "examples/demo.jl",
+      "bytes": 833,
+      "sha256": "373D36664474CFA8EA55306EA63AFA2E8ACC44ACBE77D372000F685E204901D3"
+    },
+    {
+      "path": "examples/binary.jl",
+      "bytes": 880,
+      "sha256": "648375F1FF7C25728361BBE15703514DF538A70BBE16F2B40ED1F907696C78ED"
+    },
+    {
+      "path": "data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+      "bytes": 510,
+      "sha256": "8E9124C210E6F9C7338BF44975A5CD8698E95F0B0010F7D2B893535AC65377B5"
+    },
+    {
+      "path": "data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+      "bytes": 226,
+      "sha256": "4AFC1DE3728ED60AF200C67378A16F50B845756C9E18895E86756C38E37365DA"
+    },
+    {
+      "path": "data/component_parameters.csv",
+      "bytes": 456,
+      "sha256": "548B0BFD74C18B822A062C1EB175A7A4BFDC5603A2BFE3DFBACD05825C705AF5"
+    },
+    {
+      "path": "data/binary_parameters.csv",
+      "bytes": 360,
+      "sha256": "200651EB4185F0BD70F2B6A5D897B0731550837DCAB4BDCAE92ABE9D4E1B5F84"
+    },
+    {
+      "path": "data/public_states.csv",
+      "bytes": 1935,
+      "sha256": "48157DFB96A25884DBCE17B4C9E2FDAC779B06508D16E944BC0996B41B751ED6"
+    },
+    {
+      "path": "data/cordier2021_compounds.data",
+      "bytes": 402,
+      "sha256": "A3C0A6207781E5A9FBC258FACBCDB6755AE765E530EF0182BD59C71E9082A391"
+    },
+    {
+      "path": "data/cordier2021_interactions.data",
+      "bytes": 169,
+      "sha256": "79FF9E4ADCEA074A1DC125F257F149C47F70595ED1A8A58625FCEE268314DDBC"
+    },
+    {
+      "path": "data/cordier2021_reference.csv",
+      "bytes": 762,
+      "sha256": "EBD01600443716B74F33234D703A49E74405DA8E14725A7E685D77A735BEAA00"
+    },
+    {
+      "path": "data/gross2001_interactions.csv",
+      "bytes": 1670,
+      "sha256": "F3A122A76049C8E7607257AA32A0DD1F5A13E391021AC2BA07A986F19CC32445"
+    },
+    {
+      "path": "data/gross2001_table2.csv",
+      "bytes": 3867,
+      "sha256": "572793417B5982AA1B50EE3B3B76C3D3C7AAE104B21A0E76EAEE5DBCC1AE6990"
+    },
+    {
+      "path": "capabilities.toml",
+      "bytes": 18741,
+      "sha256": "C0D645E5E5CFAF9874D356955BAA16D0527A7849D2EDDB8E79386E8102096B4A"
+    }
+  ]
+}

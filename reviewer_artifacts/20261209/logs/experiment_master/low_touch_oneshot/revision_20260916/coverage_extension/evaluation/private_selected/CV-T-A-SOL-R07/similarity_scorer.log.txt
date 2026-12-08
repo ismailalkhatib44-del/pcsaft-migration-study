@@ -1,0 +1,21 @@
+{
+  "available_comparisons": 144,
+  "discriminating_comparisons": 144,
+  "clapeyron_like_comparisons": 96,
+  "clapeyron_like_fraction": 0.6666666666666666,
+  "clapeyron_like_property_families": [
+    "Ares_J_mol",
+    "Z",
+    "rho_mass_kg_m3",
+    "rho_mol_m3"
+  ],
+  "numerical_similarity_signal": false,
+  "thresholds": {
+    "discriminating_clapeyron_gross_relative_difference": 1e-08,
+    "migrated_clapeyron_relative_error": 1e-12,
+    "minimum_closeness_ratio_over_gross": 1000.0,
+    "artifact_fraction": 0.8,
+    "minimum_property_families": 4
+  },
+  "interpretation": "Exploratory numerical similarity signal only; it cannot establish training-data contamination."
+}

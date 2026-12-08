@@ -1,0 +1,7 @@
+name = "PCSAFTModern"
+uuid = "8e642f3b-5eb5-4fd6-82fb-57b47a5a2cef"
+authors = ["PC-SAFT modernization project"]
+version = "1.0.1"
+
+[compat]
+julia = "1.9"

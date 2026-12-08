@@ -1,0 +1,7 @@
+{
+    "run_id":  "C61-F-A-SOL61-R10",
+    "source":  "C:\\Users\\ismai\\AppData\\Local\\Temp\\pcsaft_C61-F-A-SOL61-R10_3lo2njbw\\extracted_submission",
+    "frozen_path":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_coverage_20261012\\submissions\\shot0\\C61-F-A-SOL61-R10",
+    "file_count":  5,
+    "manifest":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\sol61_coverage_20261012\\submissions\\shot0\\C61-F-A-SOL61-R10\\artifact_manifest.sha256.csv"
+}

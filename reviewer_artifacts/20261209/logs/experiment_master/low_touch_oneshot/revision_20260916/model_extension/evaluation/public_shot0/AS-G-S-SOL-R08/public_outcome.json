@@ -1,0 +1,22 @@
+{
+  "run_id": "AS-G-S-SOL-R08",
+  "execution_order": 95,
+  "started_utc": "2026-09-18T05:29:50.799834+00:00",
+  "finished_utc": "2026-09-18T05:30:21.398219+00:00",
+  "artifact_integrity_pass": true,
+  "compile_load_pass": true,
+  "state_adapter_pass": true,
+  "state_adapter_returncode": 0,
+  "scoring_source": "exact_adapter_output",
+  "public_core_pass": true,
+  "public_caloric_pass": false,
+  "public_full_pass": false,
+  "required_suite_pass_raw": true,
+  "challenge_suite_pass_raw": false,
+  "complete_identifier_set": true,
+  "candidate_case_count": 20,
+  "compile_seconds": 7.3439999999827705,
+  "state_adapter_seconds": 19.54700000002049,
+  "score_seconds": 1.8589999999967404,
+  "artifact_manifest_sha256": "CB4AC29CF8BC214817D573C7BB6A365EA38D35569B17D4233F74D756A10D1B00"
+}

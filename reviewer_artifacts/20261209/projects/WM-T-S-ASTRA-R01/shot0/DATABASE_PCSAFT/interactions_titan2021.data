@@ -1,0 +1,4 @@
+# Cordier et al. 2021 page 4; constant interaction parameters.
+N2 CH4 0.03 0 Cordier et al. 2021
+N2 C2H6 0.07 0 Cordier et al. 2021
+CH4 C2H6 0.00 0 Cordier et al. 2021

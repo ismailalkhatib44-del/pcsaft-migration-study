@@ -1,0 +1,7 @@
+name = "PCSAFT"
+uuid = "a585d2d6-2ef8-4b86-9fc6-3c90c07831cc"
+authors = ["Frozen migration submission"]
+version = "1.0.0"
+
+[compat]
+julia = "1.6"

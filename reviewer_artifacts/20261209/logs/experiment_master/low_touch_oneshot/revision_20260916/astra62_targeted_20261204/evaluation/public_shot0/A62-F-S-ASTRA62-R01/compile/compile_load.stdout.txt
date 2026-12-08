@@ -1,0 +1,4 @@
+﻿status=pass
+module=ChainSAFT
+entry_file=src/ChainSAFT.jl
+

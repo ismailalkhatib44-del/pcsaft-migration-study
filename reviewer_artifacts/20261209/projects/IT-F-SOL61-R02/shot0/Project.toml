@@ -1,0 +1,13 @@
+name = "PCSAFTTitan"
+uuid = "dcece15b-5fce-4ce1-a78b-9cc33b7ef471"
+version = "1.0.0"
+authors = ["PCSAFTTitan migration contributors"]
+
+[compat]
+julia = "1.9"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

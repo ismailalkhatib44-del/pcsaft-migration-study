@@ -1,0 +1,25 @@
+record,species_1,species_2,T_K,P_bar,value,uncertainty,units,scope
+PCSAFT_m,N2,,90,1.5,1.2414,,dimensionless,Paper Table 1
+PCSAFT_sigma,N2,,90,1.5,3.2992,,angstrom,Paper Table 1
+PCSAFT_epsilon,N2,,90,1.5,89.2230,,K,Paper Table 1
+PCSAFT_m,C2H6,,90,1.5,1.6114,,dimensionless,Paper Table 1; absent from source database slice
+PCSAFT_sigma,C2H6,,90,1.5,3.5245,,angstrom,Paper Table 1; differs from Gross Table 2
+PCSAFT_epsilon,C2H6,,90,1.5,190.9926,,K,Paper Table 1; differs from Gross Table 2
+PCSAFT_m,CH4,,90,1.5,1.0000,,dimensionless,Paper Table 1
+PCSAFT_sigma,CH4,,90,1.5,3.7039,,angstrom,Paper Table 1
+PCSAFT_epsilon,CH4,,90,1.5,150.0300,,K,Paper Table 1
+kij,C2H6,N2,,,0.07,,dimensionless,Paper fixed parameter
+kij,C2H6,CH4,,,0.00,,dimensionless,Paper fixed parameter
+kij,N2,CH4,,,0.03,,dimensionless,Paper fixed parameter
+D_MD,N2,CH4,90,1.5,2.58e-9,0.10e-9,m2/s,20 percent solute; Table 2
+D_MD,N2,CH4,95,120,2.81e-9,0.04e-9,m2/s,20 percent solute; Table 2
+D_MD,C2H6,CH4,90,1.5,1.06e-9,0.05e-9,m2/s,20 percent solute; Table 2
+D_MD,C2H6,CH4,95,120,1.14e-9,0.02e-9,m2/s,20 percent solute; Table 2
+D_WC,N2,CH4,90,1.5,1.6454e-9,,m2/s,Approximate dilute-solution method discussed in text
+D_WC,C2H6,CH4,90,1.5,1.2439e-9,,m2/s,Approximate dilute-solution method discussed in text
+enrichment_isothermal,Ar,,,,1.64,,dimensionless,Paper Table 3; surface noble-gas and ethane mole fractions 1e-3
+enrichment_isothermal,Kr,,,,11.5,,dimensionless,Paper Table 3
+enrichment_isothermal,Xe,,,,119,,dimensionless,Paper Table 3
+enrichment_geothermal,Ar,,,,1.95,,dimensionless,Paper Table 3
+enrichment_geothermal,Kr,,,,8.98,,dimensionless,Paper Table 3
+enrichment_geothermal,Xe,,,,33.0,,dimensionless,Paper Table 3

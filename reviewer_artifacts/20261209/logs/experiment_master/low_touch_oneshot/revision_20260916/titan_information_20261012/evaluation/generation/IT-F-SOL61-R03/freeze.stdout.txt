@@ -1,0 +1,7 @@
+{
+    "run_id":  "IT-F-SOL61-R03",
+    "source":  "C:\\Users\\ismai\\AppData\\Local\\Temp\\pcsaft_IT-F-SOL61-R03_taqkqyi8\\extracted_submission",
+    "frozen_path":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\titan_information_20261012\\submissions\\shot0\\IT-F-SOL61-R03",
+    "file_count":  6,
+    "manifest":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\titan_information_20261012\\submissions\\shot0\\IT-F-SOL61-R03\\artifact_manifest.sha256.csv"
+}

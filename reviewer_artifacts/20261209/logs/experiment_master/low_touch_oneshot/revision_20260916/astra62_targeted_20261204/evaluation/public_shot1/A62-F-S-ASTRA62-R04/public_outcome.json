@@ -1,0 +1,22 @@
+{
+  "run_id": "A62-F-S-ASTRA62-R04",
+  "execution_order": 11,
+  "started_utc": "2026-12-04T10:51:39.888916+00:00",
+  "finished_utc": "2026-12-04T10:52:05.130034+00:00",
+  "artifact_integrity_pass": true,
+  "compile_load_pass": true,
+  "state_adapter_pass": false,
+  "state_adapter_returncode": 1,
+  "scoring_source": "empty_normalized_table_after_missing_or_malformed_adapter_output",
+  "public_core_pass": false,
+  "public_caloric_pass": false,
+  "public_full_pass": false,
+  "required_suite_pass_raw": false,
+  "challenge_suite_pass_raw": false,
+  "complete_identifier_set": false,
+  "candidate_case_count": 0,
+  "compile_seconds": 4.406000000075437,
+  "state_adapter_seconds": 16.593999999924563,
+  "score_seconds": 1.8440000000409782,
+  "artifact_manifest_sha256": "D3DEA4718DF828E8E4734A2122A1A946A613C559A6248626D04064E0383C3B5D"
+}

@@ -2103,5 +2103,15 @@
     "study/astra62_targeted/evaluation/public_shot0/A62-T-S-ASTRA62-R10/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2",
     "study/astra62_targeted/evaluation/public_shot1/A62-F-S-ASTRA62-R04/public_score_summary.json": "99ea5e6bcd6bf641ae3a81106a50c720801d78f60be05ee282e2913835e05cd7",
     "study/astra62_targeted/evaluation/public_shot2/A62-F-S-ASTRA62-R04/public_score_summary.json": "0377d6e07738bc9da7401a6dbe11813d8faabb5015bd89e89c254633951c03b2"
+  },
+  "supplementary_review_export": {
+    "path": "reviewer_artifacts/20261209",
+    "scope": "Screened initial/repair projects and evaluator logs, supplied separately from this figure/results snapshot. The exclusions above describe the files omitted from this release directory, not the later reviewer export.",
+    "replicates": 480,
+    "versions": 858,
+    "complete_review_copies": 811,
+    "partial_review_copies": 47,
+    "withheld_third_party_files": 114,
+    "privacy_redacted_logs": 2893
   }
 }

@@ -1,0 +1,3 @@
+Reading prompt from stdin...
+2026-10-09T04:33:56.733898Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell
+2026-10-09T04:34:16.367995Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (1/5 in 202ms)... turn_id=01a11ef0-7371-7a53-9bf4-e17f786615e5 retries=1 max_retries=5 sampling_error=stream disconnected before completion: websocket closed by server before response.completed

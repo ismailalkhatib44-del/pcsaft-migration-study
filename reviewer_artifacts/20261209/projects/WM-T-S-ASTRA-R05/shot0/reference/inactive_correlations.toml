@@ -1,0 +1,20 @@
+scope = "Commented-out source branches. Archived for provenance; not evaluated or substituted."
+units = "Cp in J/(mol K); T and theta in K; group coefficients multiply powers T^0 through T^3 before Joback offsets."
+
+[methane_oscillator]
+formula = "Cp=R*(n0+sum(n_i*(theta_i/T)^2*exp(theta_i/T)/(exp(theta_i/T)-1)^2))"
+n0 = 4.0016
+n = [0.008449,4.6942,3.4865,1.6572,1.4115]
+theta_K = [648.0,1957.0,3895.0,5705.0,15080.0]
+source_reference = "Commented Setzmann and Wagner 1991 Eq.3.8 branch"
+
+[joback_offsets]
+coefficients = [-37.93,0.210,-0.000391,0.000000206]
+
+[alternative_methane_joback]
+counts = [1]
+coefficients = [[19.500,-0.00808,0.000153,-0.000000097]]
+
+[alternative_ethane_joback]
+counts = [2]
+coefficients = [[19.500,-0.00808,0.000153,-0.000000097]]

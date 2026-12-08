@@ -1,0 +1,38 @@
+{
+  "candidate_case_count": 24,
+  "canonical_caloric_pass": false,
+  "expected_case_count": 24,
+  "extra_case_ids": [],
+  "groups": {
+    "canonical_caloric": {
+      "cases_all_properties_passed": 0,
+      "cases_total": 24,
+      "comparisons_passed": 48,
+      "comparisons_total": 72,
+      "suite_pass": false
+    },
+    "core_fugacity": {
+      "cases_all_properties_passed": 8,
+      "cases_total": 24,
+      "comparisons_passed": 8,
+      "comparisons_total": 40,
+      "suite_pass": false
+    },
+    "core_pressure": {
+      "cases_all_properties_passed": 24,
+      "cases_total": 24,
+      "comparisons_passed": 24,
+      "comparisons_total": 24,
+      "suite_pass": true
+    },
+    "core_state": {
+      "cases_all_properties_passed": 24,
+      "cases_total": 24,
+      "comparisons_passed": 48,
+      "comparisons_total": 48,
+      "suite_pass": true
+    }
+  },
+  "missing_case_ids": [],
+  "primary_private_core_pass": false
+}

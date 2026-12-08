@@ -1,0 +1,4 @@
+﻿status=pass
+module=PacketPCSAFT
+entry_file=src/PacketPCSAFT.jl
+

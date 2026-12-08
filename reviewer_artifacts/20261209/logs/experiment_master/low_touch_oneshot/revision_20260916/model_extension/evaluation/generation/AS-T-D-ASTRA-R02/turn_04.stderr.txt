@@ -1,0 +1,9 @@
+2026-09-17T07:00:45.574575Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell
+2026-09-17T07:16:12.516880Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (1/5 in 208ms)... turn_id=01a0ae2a-f4d4-78b0-a4a0-a6bbc215a785 retries=1 max_retries=5 sampling_error=stream disconnected before completion: idle timeout waiting for websocket
+
+thread 'tokio-rt-worker' (46816) panicked at <USER_HOME>\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tokio-1.52.3\src\runtime\io\driver.rs:196:23:
+unexpected error when polling the I/O driver: Os { code: 1450, kind: Uncategorized, message: "Insufficient system resources exist to complete the requested service." }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'tokio-rt-worker' (39212) panicked at <USER_HOME>\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\mio-1.2.0\src\sys\windows\selector.rs:454:9:
+assertion failed: !self.is_polling.swap(true, Ordering::AcqRel)

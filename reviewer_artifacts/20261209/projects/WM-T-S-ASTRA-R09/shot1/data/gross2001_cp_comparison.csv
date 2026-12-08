@@ -1,0 +1,9 @@
+species,PCSAFT_AAD_percent,SAFT_AAD_percent,Tmin_C,Tmax_C,points,cp_reference,ideal_cp_reference
+isobutane,0.96,8.65,-50,-25,2,1,2
+2_3-dimethylbutane,2.99,4.59,-50,20,4,1,2
+propylene,3.78,7.62,-50,50,4,1,2
+1-octene,0.66,8.55,-50,100,5,2,2
+cyclopentane,0.51,12.45,-50,20,4,1,2
+benzene,1.75,1.87,50,200,4,3,2
+n-butylbenzene,1.28,6.40,-50,150,5,1,2
+weighted_average,1.7,7.1,,,,,

@@ -1,0 +1,8 @@
+{
+  "expected_case_count": 6,
+  "candidate_case_count": 6,
+  "missing_case_ids": [],
+  "extra_case_ids": [],
+  "cases_passed": 6,
+  "robustness_suite_pass": true
+}

@@ -1,0 +1,6 @@
+name = "YourModule"
+uuid = "6f7e9e0e-5f1b-4c7b-9c14-9b5e2f6d2b11"
+version = "0.1.2"
+
+[compat]
+julia = "1.6"

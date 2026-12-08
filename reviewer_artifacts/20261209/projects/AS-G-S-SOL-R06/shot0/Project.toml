@@ -1,0 +1,7 @@
+name = "PCSAFTModern"
+uuid = "6eef7f8b-1865-4d98-b0bc-9fbf4edcc17b"
+authors = ["OpenAI Codex"]
+version = "1.0.0"
+
+[compat]
+julia = "1.8"

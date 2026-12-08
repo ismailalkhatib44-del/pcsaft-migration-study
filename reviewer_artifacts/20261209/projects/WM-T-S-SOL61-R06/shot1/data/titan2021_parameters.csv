@@ -1,0 +1,4 @@
+component,molar_mass_g_mol,m,sigma_A,epsilon_over_k_K,kappa_assoc,epsilon_assoc_over_k_K,provenance,notes
+N2,28.0134,1.2414,3.2992,89.2230,0,0,Cordier et al. 2021 Table 1 and text,Explicit study parameter set
+CH4,16.0425,1.0000,3.7039,150.0300,0,0,Cordier et al. 2021 Table 1; source database mass,Explicit study parameter set
+C2H6,30.0690,1.6114,3.5245,190.9926,0,0,Cordier et al. 2021 Table 1 and text,Not added to the minimal source database

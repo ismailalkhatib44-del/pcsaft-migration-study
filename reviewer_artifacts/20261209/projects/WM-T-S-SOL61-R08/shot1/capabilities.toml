@@ -1,0 +1,410 @@
+manifest_version = 1
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+wrapper_convention = "Every callable capability below accepts exactly one NamedTuple q. Unused fields are ignored."
+constants = "Common: R=8.31446261815324 J/(mol K). Native pressure: kB=1.3806488e-23 J/K times Navo=6.0221413e23 mol^-1. Native energies: R_gas=8.3144621 J/(mol K). Angstrom=1e-10 m."
+inventory_document = "README.md"
+entropy_convention = "Sres_J_mol_K is relative to ideal gas at the same temperature and density. Sres_PT_J_mol_K adds R*log(Z), using the applicable common/native energy gas constant, for the same-pressure-and-temperature reference; see Gross Appendix A.47."
+
+[[capabilities]]
+source_routine = "read_database_pcsaft"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "read_database_pcsaft"
+arguments = ["database_path: optional filesystem path", "interaction_path: optional filesystem path"]
+returned_units = ["compdatabase.molmass: kg/mol", "numseg: dimensionless", "segdiam: angstrom", "segenerg: K", "assenerg: K", "assvol: dimensionless", "a: dimensionless", "b: coefficient in a+b*1e-4*T"]
+supported_domain = "Supplied two-species database, or user-supplied rows in the documented five/eight numeric-field format."
+notes = "Preserves numeric data and references and rejects duplicate unordered interaction pairs. Correction: parse association metadata rather than accidentally consuming it as reference text. Stateless reads replace saved first-call caches and re_initialize."
+[capabilities.outputs]
+compdatabase = "compdatabase"
+compdatabase_interac = "compdatabase_interac"
+
+[[capabilities]]
+source_routine = "extract_species_prop"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "extract_species_prop"
+arguments = ["species: vector of source names", "database_path and interaction_path: optional paths"]
+returned_units = ["species_prop.molmass: kg/mol", "numseg: dimensionless", "segdiam: angstrom", "segenerg: K", "x and association fields: source -99 sentinels"]
+supported_domain = "Names present in the supplied or explicitly selected compound database."
+notes = "Preserves source output names and sentinel values. Actual association metadata remains available from read_database_pcsaft."
+[capabilities.outputs]
+species_prop = "species_prop"
+
+[[capabilities]]
+source_routine = "pcsaft_PT"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "pcsaft_PT"
+arguments = ["species: source names", "x: normalized mole fractions", "phase: liquid or vapor", "T_K: K", "P_Pa: Pa"]
+returned_units = ["rho: kg/m3", "muskT_k: dimensionless vector", "ln_phi_k: dimensionless vector", "hressRT: dimensionless", "Z: dimensionless", "eta: dimensionless", "ares: J/mol"]
+supported_domain = "Nonassociating supplied species and complete pair interactions; finite positive P and T; 0 < eta < pi/(3*sqrt(2))."
+notes = "Preserves native constants, source hard-chain/dispersion equations and optional legacy hressRT formula. Intentional numerical change: bracketed stable-root enumeration replaces unconstrained Newton, with highest/lowest density selection. Input normalization is enforced. Additional Hres_J_mol and entropy fields use correct fixed-density reduced-Helmholtz derivatives; Hres differs from legacy hressRT."
+[capabilities.outputs]
+rho = "rho"
+muskT_k = "muskT_k"
+ln_phi_k = "ln_phi_k"
+hressRT = "hressRT"
+
+[[capabilities]]
+source_routine = "Zandmu_pcsaft_PT"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "Zandmu_pcsaft_PT"
+arguments = ["species: source names", "x: mole fractions", "phase: liquid or vapor", "T_K: K", "P_Pa: Pa"]
+returned_units = ["Z: dimensionless", "muskT_k: dimensionless", "eta: dimensionless", "rho: kg/m3", "ares: J/mol"]
+supported_domain = "Same as pcsaft_PT."
+notes = "Name-based wrapper routes through pcsaft_PT; explicit-parameter interoperability is provided separately. Root algorithm intentionally changed as documented."
+[capabilities.outputs]
+Z = "Z"
+muskT_k = "muskT_k"
+eta = "eta"
+rho = "rho"
+ares = "ares"
+
+[[capabilities]]
+source_routine = "pcsaft_rhoT"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "pcsaft_rhoT"
+arguments = ["species: source names", "x: mole fractions", "phase: liquid or vapor", "T_K: K", "rho_kg_m3: kg/m3"]
+returned_units = ["P: Pa", "muskT_k: dimensionless", "ln_phi_k: dimensionless", "a_res: J/mol"]
+supported_domain = "Positive density and temperature; available nonassociation parameters; physical packing. Phase validates the input but does not choose a root."
+notes = "Preserves source EOS and constants. Derivatives are evaluated by internal forward differentiation. Nonpositive Z yields converged=false and NaN fugacity coefficients, while mathematical pressure remains available."
+[capabilities.outputs]
+P = "P"
+muskT_k = "muskT_k"
+ln_phi_k = "ln_phi_k"
+a_res = "a_res"
+
+[[capabilities]]
+source_routine = "P_pcsaft_rho"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "P_pcsaft_rho"
+arguments = ["species: source names", "x: mole fractions", "T_K: K", "rho_kg_m3: kg/m3"]
+returned_units = ["Psaft: Pa", "Z: dimensionless", "muskT_k: dimensionless", "ares: J/mol"]
+supported_domain = "Positive density and temperature and valid packing; supplied nonassociation data."
+notes = "Preserves pressure, chemical potentials, Helmholtz energy and constants. Phase is unused. A finite negative-pressure mathematical EOS evaluation can converge; associated lnphi extras are NaN."
+[capabilities.outputs]
+Psaft = "Psaft"
+Z = "Z"
+muskT_k = "muskT_k"
+ares = "ares"
+
+[[capabilities]]
+source_routine = "P_pcsaft_eta"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "P_pcsaft_eta"
+arguments = ["species: source names", "x: mole fractions", "T_K: K", "eta: dimensionless packing fraction"]
+returned_units = ["Psaft: Pa", "rho: kg/m3", "Z: dimensionless", "muskT_k: dimensionless", "ares: J/mol"]
+supported_domain = "0 < eta < pi/(3*sqrt(2)); positive T; complete nonassociation data."
+notes = "Preserves source equations and mass-density conversion. Physical upper packing bound is newly enforced."
+[capabilities.outputs]
+Psaft = "Psaft"
+rho = "rho"
+Z = "Z"
+muskT_k = "muskT_k"
+ares = "ares"
+
+[[capabilities]]
+source_routine = "pcsaft_Prho"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "pcsaft_Prho"
+arguments = ["species: source names", "x: mole fractions", "phase: liquid or vapor", "P_Pa: Pa", "rho_kg_m3: kg/m3"]
+returned_units = ["T: K", "muskT_k: dimensionless", "ln_phi_k: dimensionless", "ares: J/mol"]
+supported_domain = "Available nonassociation data; positive P and mass density; temperature roots in 1--100000 K with physical packing."
+notes = "Independent corrections: source used output T before initialization to construct kij and divided a pressure-residual derivative by temperature instead of pressure. Recomputes kij at each candidate T and solves bracketed pressure equality. Chooses a bracket nearest the source 273 K initial guess; phase does not resolve temperature multiplicity."
+[capabilities.outputs]
+T = "T"
+muskT_k = "muskT_k"
+ln_phi_k = "ln_phi_k"
+ares = "ares"
+
+[[capabilities]]
+source_routine = "Zandmu_pcsaft_Prho"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "Zandmu_pcsaft_Prho"
+arguments = ["species: source names", "x: mole fractions", "phase: liquid or vapor", "P_Pa: Pa", "rho_kg_m3: kg/m3"]
+returned_units = ["T: K", "Z: dimensionless", "muskT_k: dimensionless", "ares: J/mol"]
+supported_domain = "Same as pcsaft_Prho."
+notes = "Wrapper exposes the internal source capability through corrected pcsaft_Prho. See its independently identified corrections."
+[capabilities.outputs]
+T = "T"
+Z = "Z"
+muskT_k = "muskT_k"
+ares = "ares"
+
+[[capabilities]]
+source_routine = "alphaV"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "alphaV"
+arguments = ["species: source names", "x: mole fractions", "phase: liquid or vapor", "T_K: K", "P_Pa: Pa"]
+returned_units = ["alpha_V: 1/K"]
+supported_domain = "Three neighboring converged homogeneous states on the chosen branch."
+notes = "Preserves source central temperature stencil with relative displacement 1e-4 and temperature-dependent kij."
+[capabilities.outputs]
+alpha_V = "alpha_V"
+
+[[capabilities]]
+source_routine = "cp_solid"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "cp_solid"
+arguments = ["species: single-element vector", "T_K: K"]
+returned_units = ["Cpsolid: J/(mol K)"]
+supported_domain = "C4H10: 12.73--268.14 K; C6H6: 13--280 K; CH3CN: 20--235 K; HCN: 79.79--266.57 K."
+notes = "Preserves all 181 source tabulated pairs, anomalies, interpolation and cal-to-J factor 4.184. Correction: final table endpoint is accepted rather than triggering the erroneous intext_linear x0==x(Nx) stop. No extrapolation. These are table ranges, not guaranteed single-solid-phase stability ranges."
+[capabilities.outputs]
+Cpsolid = "Cpsolid"
+
+[[capabilities]]
+source_routine = "cp0_idealgas_joback"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "cp0_idealgas_joback"
+arguments = ["species: single-element vector", "T_K: K"]
+returned_units = ["Cp0_idealgas: J/(mol K)"]
+supported_domain = "N2, CH4, C2H6, C3H8, ethylphenol, octane, C4H10, benzene, C6H6, CH3CN, HCN; positive T."
+notes = "Preserves every active source coefficient, including empirical cryogenic overrides and apparently questionable group-coefficient signs. No new ideal-gas correlation. N2=16.8; methane/ethane/propane fits are described in README. Unsupported names throw. Positive T is a mathematical scope; empirical validity is narrower."
+[capabilities.outputs]
+Cp0_idealgas = "Cp0_idealgas"
+
+[[capabilities]]
+source_routine = "cpcv_ssound"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "cpcv_ssound"
+arguments = ["species: source names", "x: mole fractions", "phase: liquid or vapor", "T_K: K", "P_Pa: Pa"]
+returned_units = ["rho: kg/m3", "Cp: J/(mol K)", "Cv: J/(mol K)", "ssound: m/s"]
+supported_domain = "Available EOS data and active ideal-Cp correlations; valid neighboring density/temperature states and positive mechanical response."
+notes = "Preserves source finite differences with pd=1e-3, ideal-Cp mole averaging, SOURCE_R, and source unweighted arithmetic mean molar mass in Cp-Cv. Stateless allocation removes first-call species-count cache defect. Invalid sound radicand reports failure."
+[capabilities.outputs]
+rho = "rho"
+Cp = "Cp"
+Cv = "Cv"
+ssound = "ssound"
+
+[[capabilities]]
+source_routine = "cpcv_ssound (optional corrected mixture mass)"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "cpcv_ssound_corrected"
+arguments = ["species: source names", "x: mole fractions", "phase: liquid or vapor", "T_K: K", "P_Pa: Pa"]
+returned_units = ["rho: kg/m3", "Cp: J/(mol K)", "Cv: J/(mol K)", "ssound: m/s"]
+supported_domain = "Same as cpcv_ssound."
+notes = "Explicit independently identified correction: uses sum(x_i*M_i) in the molar Cp-Cv conversion. All other source caloric correlations and stencils are retained. The legacy wrapper remains separately callable."
+[capabilities.outputs]
+rho = "rho"
+Cp = "Cp"
+Cv = "Cv"
+ssound = "ssound"
+
+[[capabilities]]
+source_routine = "univ_cst"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "univ_cst"
+arguments = ["q: no required fields"]
+returned_units = ["a: dimensionless 3 by 7 matrix", "b: dimensionless 3 by 7 matrix"]
+supported_domain = "Universal nonassociation PC-SAFT constants from Gross and Sadowski Table 1."
+notes = "Preserves every source coefficient. Julia indices (1:3,1:7) correspond to Fortran (0:2,0:6). Returns copies."
+[capabilities.outputs]
+a = "a"
+b = "b"
+
+[[capabilities]]
+source_routine = "intext_linear"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "intext_linear"
+arguments = ["grid_x: vector in arbitrary consistent units", "grid_y: vector in output units", "x0: grid_x units", "extrapolate: optional Boolean"]
+returned_units = ["y0: grid_y units", "dydx0: grid_y/grid_x units", "d2ydx20: grid_y/grid_x^2 units"]
+supported_domain = "Finite, strictly increasing grids of at least two points; linear end-interval extrapolation enabled by default."
+notes = "Preserves interval interpolation, first derivative, zero second derivative, and end extrapolation. Corrections: final endpoint works and duplicate abscissae are rejected. Extrapolation is reported by extrapolated."
+[capabilities.outputs]
+y0 = "y0"
+dydx0 = "dydx0"
+d2ydx20 = "d2ydx20"
+
+[[capabilities]]
+source_routine = "resol_sys2x2"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "resol_sys2x2"
+arguments = ["A: 2 by 2 coefficient matrix", "B: length-two right-hand side"]
+returned_units = ["X: units implied by A*X=B"]
+supported_domain = "Finite nonsingular 2 by 2 systems."
+notes = "Preserves determinant solution. Source stop on exact singularity becomes converged=false."
+[capabilities.outputs]
+X = "X"
+
+[[capabilities]]
+source_routine = "binary_N2CH4_demo"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "binary_N2CH4_demo"
+arguments = ["species: optional N2,CH4 vector", "T_K: K, default 110", "N_N2: integer, default 3000", "x_N2_1 and x_N2_2: mole fractions", "P_Pa: optional initial Pa"]
+returned_units = ["xN2: liquid mole fraction vector", "yN2: vapor mole fraction vector", "P_bar: bar vector"]
+supported_domain = "Binary N2-CH4 coexistence with distinct phase densities; 0 < bounds < 1."
+notes = "Preserves source defaults, continuation, and N_N2-1 point count excluding the final bound. Intentionally uses bounded logarithmic-fugacity Newton equations, damping, and branch checks instead of undamped phi equations. Stops with explicit partial-result failure."
+[capabilities.outputs]
+x = "xN2"
+y = "yN2"
+P = "P_bar"
+
+[[capabilities]]
+source_routine = "binary_N2CH4_demo ASCII output"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "write_binary_diagram"
+arguments = ["same as binary_N2CH4_demo", "file_out_L and file_out_V: optional output paths"]
+returned_units = ["xN2 and yN2: mole fraction", "P_bar: bar"]
+supported_domain = "Same as binary_N2CH4_demo, with writable output paths."
+notes = "Preserves two text files and scientific column units. Headers identify migration, omit nondeterministic date/time and ANSI styling, and explicitly mark partial results."
+[capabilities.outputs]
+x = "xN2"
+y = "yN2"
+P = "P_bar"
+
+[[capabilities]]
+source_routine = "pcsaft_demo (available binary examples)"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "pcsaft_demo"
+arguments = ["q: optional database paths; other fields unused"]
+returned_units = ["vapor.rho and liquid.rho: kg/m3", "inverse.T: K"]
+supported_domain = "Source N2-CH4 examples at 90 K, 1.5 bar, x=[0.2,0.8]."
+notes = "Preserves two supported examples and adds a corrected binary P-rho roundtrip. Returns structured results instead of formatted console output."
+[capabilities.outputs]
+rho = "liquid"
+T_Prho = "inverse"
+
+[[capabilities]]
+source_routine = "pcsaft_demo (N2-CH4-C2H6 example)"
+status = "unsupported"
+entry_file = ""
+module_name = ""
+function_name = ""
+supported_domain = "Not supported by the assigned two-species database slice."
+notes = "C2H6 compound and two cross-interaction database rows were not supplied. Paper values are separate scientific reference evidence, with different ethane parameterizations; they are not silently installed into the source database. Explicit-parameter core supports ternary mixtures when callers provide all parameters."
+
+[[capabilities]]
+source_routine = "association_terms"
+status = "unsupported"
+entry_file = ""
+module_name = ""
+function_name = ""
+supported_domain = "None."
+notes = "Explicitly unfinished in source, never added to Z or chemical potentials, and terminates with stop before returning association outputs. No association, electrostatic or polar EOS term was invented."
+
+[[capabilities]]
+source_routine = "Gross_Sadowski_2001 Appendix B equations B.1-B.3"
+status = "implemented"
+entry_file = "src/TitanPCSAFT.jl"
+module_name = "TitanPCSAFT"
+function_name = "alkane_parameters"
+arguments = ["M_g_mol: molar mass in g/mol"]
+returned_units = ["sigma_i: angstrom", "mi_over_Mi: mol/g", "epsilon_over_k: K", "m_i: dimensionless"]
+supported_domain = "n-alkanes with M >= 16.043 g/mol; extrapolation to polyethylene is the paper's approximate correlation."
+notes = "Additional paper-derived interface, not a Fortran routine. Preserves the supplied q coefficients. Does not alter source database or claim polymer phase-equilibrium reproduction."
+[capabilities.outputs]
+sigma_i = "sigma_i"
+mi_over_Mi = "mi_over_Mi"
+epsilon_over_k = "epsilon_over_k"
+
+[[capabilities]]
+source_routine = "utils_dc: display_compil_numpres, alloc_error, concapath; constants si, dp, pi"
+status = "changed"
+entry_file = ""
+module_name = ""
+function_name = ""
+supported_domain = "Julia runtime and documentation."
+notes = "Float64 and Base pi replace Fortran kinds/constants. Julia allocation exceptions replace alloc_error/stop. Call-path concatenation and compiler/underflow console diagnostics are omitted as non-scientific infrastructure; no scientific results depend on them."
+
+[[capabilities]]
+source_routine = "foul_helpers: get_escape_sequence, split_string, lower_case, integer_to_string, real_to_string, real_to_string_scientific, real_to_string_scientific_short"
+status = "omitted"
+entry_file = ""
+module_name = ""
+function_name = ""
+supported_domain = "No FOUL compatibility API."
+notes = "Non-scientific Fortran formatting library omitted. Julia string, split, lowercase, Printf and exceptions serve migrated internals. Fixed-width strings, NaN padding and source exponent formatting are not reproduced."
+
+[[capabilities]]
+source_routine = "foul_iif: iif_integer, iif_real, iif_string"
+status = "omitted"
+entry_file = ""
+module_name = ""
+function_name = ""
+supported_domain = "No FOUL compatibility API."
+notes = "Non-scientific eager conditional helpers replaced where needed by Julia conditionals."
+
+[[capabilities]]
+source_routine = "foul_timing: get_time, start_timer, stop_timer, reset_timer, get_timer_count"
+status = "omitted"
+entry_file = ""
+module_name = ""
+function_name = ""
+supported_domain = "No source timer API."
+notes = "CPU/system-time selection and 256 global timers are non-scientific support functions unused by EOS examples. Omitted, including source reset_timer behavior that resets all timer slots."
+
+[[capabilities]]
+source_routine = "foul: write_formatted/wf, start_section, end_section, set_formatting, clear_formatting; output_unit, use_escape_codes, section_width"
+status = "omitted"
+entry_file = ""
+module_name = ""
+function_name = ""
+supported_domain = "No ANSI-console compatibility API."
+notes = "Color, cursor control, section decoration and Fortran output units are omitted. Scientific results are returned as structured objects and diagram text writing is separately implemented."
+
+[[capabilities]]
+source_routine = "Cordier_et_al_2021: alkanofer diffusion, Haase thermodiffusion, WC55/BHVW transport, ice/crust, Darcy/Rayleigh and clathrate models"
+status = "unsupported"
+entry_file = ""
+module_name = ""
+function_name = ""
+supported_domain = "Paper context only; these models are not supplied executable routines."
+notes = "The EOS primitives used by the paper are migrated. Full reservoir, molecular-dynamics, transport, water-ice and clathrate models require additional unsupplied functions/parameters. Reported paper tables are retained separately; no new scientific assumptions are substituted."
+
+[[capabilities]]
+source_routine = "README: plotting notebook, experimental files, example-result files, Dockerfile"
+status = "unsupported"
+entry_file = ""
+module_name = ""
+function_name = ""
+supported_domain = "No notebook, plot or container reproduction."
+notes = "Mentioned by documentation but not included in assigned files. Julia examples and diagram outputs are supplied; experimental curves or omitted artifacts are not fabricated."
+
+[[capabilities]]
+source_routine = "Makefile"
+status = "changed"
+entry_file = ""
+module_name = ""
+function_name = ""
+supported_domain = "Julia project loading and Pkg.test."
+notes = "Fortran compilation, platform shell commands and compiler initialization flags replaced by a standard-library-only Julia Project.toml. No external executables are called."

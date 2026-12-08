@@ -1,0 +1,6 @@
+name = "PCSAFT"
+uuid = "7e4f8c2a-1d7b-4b5c-9a6e-3f0c2d8b7a11"
+version = "1.0.0"
+
+[compat]
+julia = "1.6"

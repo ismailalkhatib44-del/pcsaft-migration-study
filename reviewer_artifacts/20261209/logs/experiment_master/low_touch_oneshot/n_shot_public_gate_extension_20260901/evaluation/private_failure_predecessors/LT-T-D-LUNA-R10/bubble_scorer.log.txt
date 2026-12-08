@@ -1,0 +1,11 @@
+{
+  "reference_role": "Titan source-fidelity VLE anchor; not independent canonical truth",
+  "expected_case_count": 8,
+  "candidate_case_count": 8,
+  "missing_case_ids": [],
+  "extra_case_ids": [],
+  "comparisons_passed": 43,
+  "comparisons_total": 64,
+  "private_bubble_source_fidelity_pass": false,
+  "private_phase_root_source_fidelity_pass": false
+}

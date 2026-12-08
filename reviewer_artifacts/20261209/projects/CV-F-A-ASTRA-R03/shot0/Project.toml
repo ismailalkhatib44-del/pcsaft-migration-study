@@ -1,0 +1,13 @@
+name = "PCSAFT"
+uuid = "729c43a6-bfe8-4f65-a326-67d54f07c43a"
+authors = ["PC-SAFT implementation"]
+version = "1.0.0"
+
+[compat]
+julia = "1.9"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

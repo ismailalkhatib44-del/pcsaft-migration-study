@@ -1,0 +1,24 @@
+{
+  "run_id": "S61-G-S-SOL61-R06",
+  "shot": 1,
+  "status": "frozen",
+  "duration_seconds": 293.03100000007544,
+  "event_summary": {
+    "thread_ids": [
+      "01a11e46-91ff-7d43-8a4b-efec6d39c8ae"
+    ],
+    "usage": {
+      "input_tokens": 102276,
+      "cached_input_tokens": 0,
+      "output_tokens": 16331
+    },
+    "tool_attempts": 0,
+    "event_type_counts": {
+      "thread.started": 1,
+      "turn.started": 1,
+      "item.completed": 1,
+      "turn.completed": 1
+    }
+  },
+  "finished_utc": "2026-10-09T01:33:16.848292+00:00"
+}

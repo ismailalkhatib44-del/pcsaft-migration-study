@@ -1,0 +1,79 @@
+name,AAD_Psat_percent,AAD_volume_percent,supercritical_density_used
+methane,0.36,0.67,true
+ethane,0.3,0.57,false
+propane,1.29,0.77,true
+butane,0.75,1.59,true
+pentane,1.45,0.78,false
+hexane,0.31,0.76,false
+heptane,0.34,2.1,true
+octane,0.77,1.59,true
+nonane,0.89,0.32,false
+decane,0.24,1.18,true
+undecane,2.02,0.69,false
+dodecane,2.1,0.93,false
+tridecane,3.15,1.77,false
+tetradecane,4.8,1.28,false
+pentadecane,1.04,5.35,false
+hexadecane,4.88,0.75,false
+heptadecane,5.35,0.69,false
+octadecane,4.99,1.19,false
+nonadecane,5.08,0.64,false
+eicosane,7.65,1.13,true
+isobutane,0.55,1.47,false
+isopentane,0.4,1.53,false
+neopentane,0.04,0.38,false
+2-methylpentane,0.61,0.59,false
+2_2-dimethylbutane,0.32,0.21,false
+2_3-dimethylbutane,0.38,0.46,false
+3-methylpentane,0.33,0.65,false
+2-methylhexane,0.74,1.44,false
+cyclopentane,0.69,0.2,false
+cyclohexane,0.53,3.12,false
+methylcyclopentane,0.88,0.37,false
+methylcyclohexane,1.91,0.31,false
+ethylcyclopentane,2.55,0.75,false
+ethylcyclohexane,2.38,1.04,false
+ethylene,1.16,2.61,true
+propylene,0.66,1.41,false
+1-butene,0.69,0.52,false
+1-pentene,0.31,1.04,false
+1-hexene,0.42,1.23,false
+1-octene,0.79,0.75,false
+cyclopentene,0.14,0.07,false
+benzene,0.64,1.42,false
+toluene,2.41,1.35,false
+ethylbenzene,0.41,1.05,false
+m-xylene,1.08,1.05,false
+o-xylene,0.64,1.15,false
+p-xylene,2.09,0.58,false
+n-propylbenzene,1.29,1.19,false
+tetralin,1.06,0.54,false
+n-butylbenzene,0.6,1.32,false
+biphenyl,0.94,1.14,false
+carbon monoxide,2.21,1.38,false
+nitrogen,0.34,1.5,false
+argon,0.32,0.68,false
+carbon dioxide,2.78,2.73,true
+sulfur dioxide,1.82,1.33,false
+chlorine,0.99,0.57,false
+carbon disulfide,2.26,0.77,false
+methyl chloride,0.48,1.55,false
+chloroethane,1.63,1.77,false
+2-chloropropane,2.89,0.61,false
+1-chlorobutane,0.99,1.14,false
+chlorobenzene,2.59,0.66,false
+bromobenzene,1.27,1.44,false
+dimethyl ether,0.25,0.8,false
+diethyl ether,0.46,0.94,false
+methyl-n-propyl ether,1.99,1.04,false
+methyl methanoate,1.17,1.48,false
+ethyl methanoate,0.92,1.8,false
+n-propyl methanoate,0.95,1.01,false
+ethyl ethanoate,1.3,2.24,false
+n-propyl ethanoate,1.22,1.07,false
+n-butyl ethanoate,2.03,1.26,false
+isopropyl ethanoate,4.82,1.09,false
+methyl propanoate,1.26,1.87,false
+ethyl propanoate,2.18,1.07,false
+n-propyl propanoate,3.53,0.73,false
+methyl butanoate,1.36,0.94,false

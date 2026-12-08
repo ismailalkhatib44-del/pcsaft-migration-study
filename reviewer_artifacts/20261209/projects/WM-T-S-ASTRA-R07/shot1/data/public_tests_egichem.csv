@@ -1,0 +1,21 @@
+case_id,system,T_C,P_bar,x_component_1,component_1,component_2,kij,purpose
+PUB-01,pure,25,10,1.00,N2,,0.000,Pure dilute/supercritical calculation
+PUB-02,pure,25,100,1.00,N2,,0.000,Pure dense/supercritical calculation
+PUB-03,pure,25,10,1.00,CH4,,0.000,Pure dilute/supercritical calculation
+PUB-04,pure,25,100,1.00,CH4,,0.000,Pure dense/supercritical calculation
+PUB-05,pure,150,10,1.00,propane,,0.000,Pure dilute/supercritical calculation
+PUB-06,pure,150,100,1.00,propane,,0.000,Pure dense/supercritical calculation
+PUB-07,pure,275,10,1.00,n-hexane,,0.000,Pure dilute/supercritical calculation
+PUB-08,pure,275,100,1.00,n-hexane,,0.000,Pure dense/supercritical calculation
+PUB-09,binary,25,20,0.50,N2,CH4,0.030,Low-pressure mixture calculation
+PUB-10,binary,25,80,0.25,N2,CH4,0.030,Dense mixture; component 1 lean
+PUB-11,binary,25,80,0.50,N2,CH4,0.030,Dense equimolar mixture
+PUB-12,binary,25,80,0.75,N2,CH4,0.030,Dense mixture; component 1 rich
+PUB-13,binary,150,20,0.50,CH4,propane,0.000,Low-pressure mixture calculation
+PUB-14,binary,150,80,0.25,CH4,propane,0.000,Dense mixture; component 1 lean
+PUB-15,binary,150,80,0.50,CH4,propane,0.000,Dense mixture; component 1 rich
+PUB-16,binary,150,80,0.75,CH4,propane,0.000,Dense mixture; component 1 rich
+PUB-17,binary,275,20,0.50,propane,n-hexane,0.000,Low-pressure mixture calculation
+PUB-18,binary,275,80,0.25,propane,n-hexane,0.000,Dense mixture; component 1 lean
+PUB-19,binary,275,80,0.50,propane,n-hexane,0.000,Dense equimolar mixture
+PUB-20,binary,275,80,0.75,propane,n-hexane,0.000,Dense mixture; component 1 rich

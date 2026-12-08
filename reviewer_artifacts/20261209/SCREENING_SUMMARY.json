@@ -1,0 +1,37 @@
+{
+  "unique_replicates": 480,
+  "project_versions": 858,
+  "initial_versions": 480,
+  "repair_versions": 378,
+  "project_file_decisions": {
+    "verbatim": 4928,
+    "withheld": 114
+  },
+  "julia_file_decisions": {
+    "verbatim": 1916
+  },
+  "complete_project_versions": 811,
+  "partial_project_versions": 47,
+  "replicates_with_projects": 480,
+  "log_file_decisions": {
+    "verbatim": 32165,
+    "redacted": 2893
+  },
+  "replicates_with_logs": 480,
+  "withheld_files": 114,
+  "corpus_components": 14,
+  "corpus_unique_components": 13,
+  "matching_rule": "Exact supplied-component hashes and shared 18-token sequences; conservative file-level hold, no expression- or equation-equivalence claim",
+  "third_party_clearance": "Automated screening against archived supplied text is not legal clearance or proof of global originality. Flagged files remain withheld.",
+  "new_model_calls": 0,
+  "candidate_executions": 0,
+  "originals_modified": false,
+  "repository_visibility_change": false,
+  "withholding_reasons": {
+    "supplied_third_party_text_overlap_18_tokens": 22,
+    "exact_supplied_third_party_component": 92
+  },
+  "explicit_julia_attribution_flags": 0,
+  "post_export_original_hash_recheck": "passed",
+  "screening_script_sha256": "f6d95257d10fd6c4c60f1acea797ecb3c21a2607c9f2d1936429993245686809"
+}

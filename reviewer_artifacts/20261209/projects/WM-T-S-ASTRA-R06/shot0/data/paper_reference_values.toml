@@ -1,0 +1,65 @@
+scope = "Archival numerical reference material; never read by EOS calculations"
+
+[gross_table3]
+columns = ["compound", "PCSAFT_AAD_percent", "SAFT_AAD_percent", "Tmin_degC", "Tmax_degC", "points"]
+rows = [
+ ["isobutane","0.96","8.65","-50","-25","2"],
+ ["2,3-dimethylbutane","2.99","4.59","-50","20","4"],
+ ["propylene","3.78","7.62","-50","50","4"],
+ ["1-octene","0.66","1.55","-50","100","5"],
+ ["cyclopentane","0.51","12.45","-50","20","4"],
+ ["benzene","1.75","1.87","50","200","4"],
+ ["n-butylbenzene","1.28","6.40","-50","150","5"]
+]
+transcription_note = "The assigned PDF text gives SAFT 8.55 for 1-octene; use that supplied value, recorded below, rather than inferring from any outside reference."
+one_octene_SAFT_AAD_percent_as_supplied = 8.55
+overall_PCSAFT_AAD_percent = 1.7
+overall_SAFT_AAD_percent = 7.1
+
+[gross_additional_pairs]
+CO2_decane = 0.128
+CO2_cyclohexane = 0.13
+CO2_ethane = 0.095
+one_chlorobutane_hexane = 0.017
+polyethylene_pentane_text = -0.019
+polyethylene_pentane_figure = -0.0195
+note = "Text/figure difference retained; no implicit choice."
+
+[gross_polyethylene_limit]
+sigma_A = 4.072
+m_over_M_mol_g = 0.02434
+epsilon_K = 269.67
+density_AAD_percent = 6.6
+pressure_range_bar = [1,1000]
+temperature_range_degC = [153,200]
+
+[cordier_diffusion]
+columns = ["solute", "solvent", "solute_mole_fraction", "T_K", "P_bar", "MD_D_1e9_m2_s", "uncertainty_1e9_m2_s", "WC_D_1e9_m2_s"]
+rows = [
+ ["N2","CH4","0.20","90","1.5","2.58","0.10","1.65"],
+ ["N2","CH4","0.20","95","120","2.81","0.04","not supplied"],
+ ["C2H6","CH4","0.20","90","1.5","1.06","0.05","1.24"],
+ ["C2H6","CH4","0.20","95","120","1.14","0.02","not supplied"]
+]
+WC_text_N2_CH4_m2_s = 1.6454e-9
+WC_text_C2H6_CH4_m2_s = 1.2439e-9
+
+[cordier_noble_enrichment]
+species = ["Ar","Kr","Xe"]
+isothermal = [1.64,11.5,119.0]
+geothermal = [1.95,8.98,33.0]
+definition = "(x_bottom-x_surface)/x_surface"
+surface_noble_and_ethane_mole_fraction = 0.001
+
+[cordier_context]
+Titan_gravity_m_s2 = 1.352
+surface_pressure_Pa = 150000
+profile_temperature_K = 90
+profile_depth_m = 10000
+porosity = 0.05
+geothermal_gradient_K_km = 0.6
+surface_compositions_N2_C2H6_CH4 = [[0.05,0.20,0.75],[0.20,0.20,0.60],[0.20,0.30,0.50]]
+crust_boundary_temperature_K = 94
+crust_boundary_heat_flux_W_m2 = 0.00311
+crust_viscosity_Pa_s = 1e20
+note = "Context values are not defaults for an unimplemented transport or crust solver."

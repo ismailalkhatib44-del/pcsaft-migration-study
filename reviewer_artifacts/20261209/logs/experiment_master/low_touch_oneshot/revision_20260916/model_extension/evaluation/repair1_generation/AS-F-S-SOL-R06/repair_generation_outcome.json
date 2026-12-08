@@ -1,0 +1,24 @@
+{
+  "run_id": "AS-F-S-SOL-R06",
+  "shot": 1,
+  "status": "frozen",
+  "duration_seconds": 172.65599999998813,
+  "event_summary": {
+    "thread_ids": [
+      "01a0b123-260a-7a92-aa1e-827dc257512e"
+    ],
+    "usage": {
+      "input_tokens": 79443,
+      "cached_input_tokens": 10752,
+      "output_tokens": 8382
+    },
+    "tool_attempts": 0,
+    "event_type_counts": {
+      "thread.started": 1,
+      "turn.started": 1,
+      "item.completed": 1,
+      "turn.completed": 1
+    }
+  },
+  "finished_utc": "2026-09-17T20:53:59.133697+00:00"
+}

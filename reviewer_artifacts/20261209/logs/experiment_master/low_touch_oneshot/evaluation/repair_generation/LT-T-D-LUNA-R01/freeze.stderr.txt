@@ -1,0 +1,9 @@
+ForEach-Object : The term 'Get-FileHash' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At <USER_HOME>\OneDrive\Documents\LLM Legacy code 
+modernization\experiment_master\low_touch_oneshot\protocol\Freeze-Submission.ps1:18 char:90
++ ... $destination -Recurse -File | Sort-Object FullName | ForEach-Object {
++                                                          ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-FileHash:String) [ForEach-Object], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException,Microsoft.PowerShell.Commands.ForEachObjectCommand
+ 

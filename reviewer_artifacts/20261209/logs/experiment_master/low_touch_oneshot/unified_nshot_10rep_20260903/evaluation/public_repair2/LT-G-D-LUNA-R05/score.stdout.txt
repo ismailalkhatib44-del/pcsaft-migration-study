@@ -1,0 +1,29 @@
+{
+  "candidate_case_count": 20,
+  "challenge_suite_pass": false,
+  "complete_identifier_set": true,
+  "expected_case_count": 20,
+  "extra_case_ids": [],
+  "groups": {
+    "challenge": {
+      "cases_all_properties_passed": 0,
+      "cases_total": 20,
+      "comparisons_passed": 38,
+      "comparisons_total": 60
+    },
+    "derived_unit_check": {
+      "cases_all_properties_passed": 18,
+      "cases_total": 20,
+      "comparisons_passed": 18,
+      "comparisons_total": 20
+    },
+    "required": {
+      "cases_all_properties_passed": 18,
+      "cases_total": 20,
+      "comparisons_passed": 36,
+      "comparisons_total": 40
+    }
+  },
+  "missing_case_ids": [],
+  "required_suite_pass": false
+}

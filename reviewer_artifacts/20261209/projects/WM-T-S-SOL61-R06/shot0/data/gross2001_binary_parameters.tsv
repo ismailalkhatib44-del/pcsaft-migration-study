@@ -1,0 +1,30 @@
+system	kij_PC_SAFT	AAD_K1_percent	AAD_K2_percent	T_range_C	scope
+methane-butane	0.022	1.64	2.60	21-121	Table 4 fitted interaction
+methane-pentane	0.024	1.56	1.65	71-171	Table 4 fitted interaction
+methane-hexane	0.021	3.62	1.44	0.01-138	Table 4 fitted interaction
+methane-heptane	0.016	7.28	3.06	4-238	Table 4 fitted interaction
+methane-decane	0.056	1.58	2.11	150-310	Table 4 fitted interaction
+methane-isobutane	0.028	0.56	1.25	38-104	Table 4 fitted interaction
+methane-cyclohexane	0.045	4.18	2.26	21-171	Table 4 fitted interaction
+methane-benzene	0.037	5.19	2.85	148-228	Table 4 fitted interaction
+methane-toluene	0.052	3.34	3.47	149-270	Table 4 fitted interaction
+methane-m-xylene	0.045	1.95	1.21	188-309	Table 4 fitted interaction
+methane-tetralin	0.075	3.95	2.58	189-391	Table 4 fitted interaction
+nitrogen-ethylene	0.075	2.79	4.38	-7 to -13	Table 4 range transcribed as supplied
+nitrogen-hexane	0.119	7.73	3.97	38-171	Table 4 fitted interaction
+ethylene-heptane	0.018	4.33	1.45	60-243	Table 4 fitted interaction
+ethylene-propylene	-0.001	3.52	1.38	10-25	Table 4 fitted interaction
+propane-butane	0.003	1.95	1.61	60-140	Table 4 fitted interaction
+propylene-isobutane	-0.006	3.41	3.25	42-124	Table 4 fitted interaction
+pentane-heptane	0.011	2.95	2.35	131-249	Table 4 fitted interaction
+CO2-methane	0.065	3.04	2.61	-43 to -3	Table 4 fitted interaction
+CO2-propane	0.109	3.92	5.45	-33 to 57	Table 4 fitted interaction
+CO2-butane	0.120	5.91	5.56	-45 to 145	Table 4 fitted interaction
+CO2-pentane	0.143	6.99	5.04	4-104	Table 4 fitted interaction
+CO2-heptane	0.129	8.68	2.65	37-204	Table 4 fitted interaction
+CO2-methylcyclohexane	0.144	6.39	2.72	65-204	Table 4 fitted interaction
+CO2-decane	0.128			two temperatures	Figure 12; not a default interaction
+CO2-cyclohexane	0.130			two temperatures	Figure 13; not a default interaction
+CO2-ethane	0.095			250 and 270 K	Text accompanying Figure 14
+1-chlorobutane-hexane	0.017			25	Figures 15 and 16
+polyethylene-pentane	-0.019			186.85	Text page 1255; Figure 18 caption instead states -0.0195

@@ -1,0 +1,24 @@
+{
+  "run_id": "WM-T-S-ASTRA-R08",
+  "shot": 1,
+  "status": "frozen",
+  "duration_seconds": 593.734999999986,
+  "event_summary": {
+    "thread_ids": [
+      "01a12a1c-336e-7520-ac28-06faa0f45bf8"
+    ],
+    "usage": {
+      "input_tokens": 217172,
+      "cached_input_tokens": 216960,
+      "output_tokens": 30062
+    },
+    "tool_attempts": 0,
+    "event_type_counts": {
+      "thread.started": 1,
+      "turn.started": 1,
+      "item.completed": 1,
+      "turn.completed": 1
+    }
+  },
+  "finished_utc": "2026-10-11T08:47:27.371363+00:00"
+}

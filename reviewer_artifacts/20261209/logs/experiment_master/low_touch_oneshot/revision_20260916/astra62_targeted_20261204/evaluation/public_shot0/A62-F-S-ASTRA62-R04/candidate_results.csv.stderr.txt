@@ -1,0 +1,51 @@
+ERROR: LoadError: Error opening package file <USER_HOME>\OneDrive\Documents\LLM Legacy code modernization\.julia_depot\compiled\v1.12\Dates\p8See_2KyEb.dll: The paging file is too small for this operation to complete. 
+
+Stacktrace:
+  [1] _include_from_serialized(pkg::Base.PkgId, path::String, ocachepath::String, depmods::Vector{Any}; register::Bool)
+    @ Base .\loading.jl:1300
+  [2] _include_from_serialized
+    @ .\loading.jl:1276 [inlined]
+  [3] _require_search_from_serialized(pkg::Base.PkgId, sourcepath::String, build_id::UInt128, stalecheck::Bool; reasons::Dict{String, Int64}, DEPOT_PATH::Vector{String})
+    @ Base .\loading.jl:2104
+  [4] _require_search_from_serialized
+    @ .\loading.jl:2011 [inlined]
+  [5] __require_prelocked(pkg::Base.PkgId, env::String)
+    @ Base .\loading.jl:2629
+  [6] _require_prelocked(uuidkey::Base.PkgId, env::String)
+    @ Base .\loading.jl:2495
+  [7] macro expansion
+    @ .\loading.jl:2423 [inlined]
+  [8] macro expansion
+    @ .\lock.jl:376 [inlined]
+  [9] __require(into::Module, mod::Symbol)
+    @ Base .\loading.jl:2388
+ [10] require(into::Module, mod::Symbol)
+    @ Base .\loading.jl:2364
+ [11] include(mod::Module, _path::String)
+    @ Base .\Base.jl:306
+ [12] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:317
+ [13] _start()
+    @ Base .\client.jl:550LLVM ERROR: out of memory
+Allocation failed
+
+[11072] signal 22: SIGABRT
+in expression starting at none:0
+crt_sig_handler at C:/workdir/src\signals-win.c:99
+raise at C:\Windows\System32\msvcrt.dll (unknown line)
+abort at C:\Windows\System32\msvcrt.dll (unknown line)
+_ZN4llvm22report_bad_alloc_errorEPKcb at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN4llvm15SmallVectorBaseIyE8grow_podEPvyy at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN4llvm19raw_svector_ostream10write_implEPKcy at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN4llvm11raw_ostream5writeEPKcy at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN12_GLOBAL__N_19ELFWriter16WriteSecHdrEntryEjjyyyyjjN4llvm10MaybeAlignEy at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN12_GLOBAL__N_19ELFWriter11writeObjectERN4llvm11MCAssemblerERKNS1_11MCAsmLayoutE at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN12_GLOBAL__N_121ELFSingleObjectWriter11writeObjectERN4llvm11MCAssemblerERKNS1_11MCAsmLayoutE at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN4llvm11MCAssembler6FinishEv at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN4llvm16MCObjectStreamer10finishImplEv at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN4llvm13MCELFStreamer10finishImplEv at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN4llvm10AsmPrinter14doFinalizationERNS_6ModuleE at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN4llvm13FPPassManager14doFinalizationERNS_6ModuleE at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN4llvm6legacy15PassManagerImpl3runERNS_6ModuleE at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+_ZN4llvm3orc14SimpleCompilerclERNS_6ModuleE at <USER_HOME>\llm_pcsaft_toolchains\julia-1.12.6\bin\libLLVM-18jl.dll (unknown line)
+

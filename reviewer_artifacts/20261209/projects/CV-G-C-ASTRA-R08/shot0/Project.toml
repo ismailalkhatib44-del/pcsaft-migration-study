@@ -1,0 +1,16 @@
+name = "GrossPCSAFT"
+uuid = "2842962b-7aa9-4a8b-9020-1a302dfc31c3"
+authors = ["PC-SAFT migration"]
+version = "1.0.0"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+
+[compat]
+julia = "1.9"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

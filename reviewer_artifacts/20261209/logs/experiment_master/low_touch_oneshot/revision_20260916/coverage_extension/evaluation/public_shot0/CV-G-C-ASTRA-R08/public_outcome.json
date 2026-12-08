@@ -1,0 +1,22 @@
+{
+  "run_id": "CV-G-C-ASTRA-R08",
+  "execution_order": 92,
+  "started_utc": "2026-09-19T11:46:09.362631+00:00",
+  "finished_utc": "2026-09-19T11:46:24.654448+00:00",
+  "artifact_integrity_pass": true,
+  "compile_load_pass": true,
+  "state_adapter_pass": true,
+  "state_adapter_returncode": 0,
+  "scoring_source": "exact_adapter_output",
+  "public_core_pass": true,
+  "public_caloric_pass": true,
+  "public_full_pass": true,
+  "required_suite_pass_raw": true,
+  "challenge_suite_pass_raw": true,
+  "complete_identifier_set": true,
+  "candidate_case_count": 20,
+  "compile_seconds": 7.952999999979511,
+  "state_adapter_seconds": 7.047000000020489,
+  "score_seconds": 0.14100000000325963,
+  "artifact_manifest_sha256": "44A2520606F0F6B08CA00EF6721E1873E4DD91A1796B59A4101B5E5F18A7656B"
+}

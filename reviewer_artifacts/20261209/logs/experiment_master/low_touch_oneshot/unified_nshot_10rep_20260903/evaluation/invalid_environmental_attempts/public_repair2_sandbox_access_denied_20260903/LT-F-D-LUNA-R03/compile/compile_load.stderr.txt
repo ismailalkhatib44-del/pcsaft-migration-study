@@ -1,0 +1,36 @@
+ERROR: LoadError: SystemError: longpath: Access is denied. 
+Stacktrace:
+  [1] windowserror(p::Symbol, code::UInt32; extrainfo::Nothing)
+    @ Base .\error.jl:201
+  [2] windowserror
+    @ .\error.jl:200 [inlined]
+  [3] longpath(path::String)
+    @ Base.Filesystem .\path.jl:479
+  [4] isfile_casesensitive(path::String)
+    @ Base .\loading.jl:15
+  [5] find_all_in_cache_path(pkg::Base.PkgId, DEPOT_PATH::Vector{String})
+    @ Base .\loading.jl:1225
+  [6] _require_search_from_serialized(pkg::Base.PkgId, sourcepath::String, build_id::UInt128, stalecheck::Bool; reasons::Dict{String, Int64}, DEPOT_PATH::Vector{String})
+    @ Base .\loading.jl:2013
+  [7] _require_search_from_serialized
+    @ .\loading.jl:2011 [inlined]
+  [8] __require_prelocked(pkg::Base.PkgId, env::String)
+    @ Base .\loading.jl:2629
+  [9] _require_prelocked(uuidkey::Base.PkgId, env::String)
+    @ Base .\loading.jl:2495
+ [10] macro expansion
+    @ .\loading.jl:2423 [inlined]
+ [11] macro expansion
+    @ .\lock.jl:376 [inlined]
+ [12] __require(into::Module, mod::Symbol)
+    @ Base .\loading.jl:2388
+ [13] require(into::Module, mod::Symbol)
+    @ Base .\loading.jl:2364
+ [14] include(mod::Module, _path::String)
+    @ Base .\Base.jl:306
+ [15] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:317
+ [16] _start()
+    @ Base .\client.jl:550
+in expression starting at <USER_HOME>\OneDrive\Documents\LLM Legacy code modernization\experiment_master\low_touch_oneshot\evaluation_adapter\compile_load_submission.jl:1
+

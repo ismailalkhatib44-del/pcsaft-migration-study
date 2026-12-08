@@ -1,0 +1,3 @@
+Reading prompt from stdin...
+2026-09-18T01:01:36.650629Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell
+2026-09-18T01:02:07.256206Z  WARN codex_core::tasks: failed to flush rollout after emitting terminal turn event: thread 01a0b208-8001-7510-8aa1-dcd95a9d955c not found

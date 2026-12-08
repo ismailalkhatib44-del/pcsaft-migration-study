@@ -1,0 +1,7 @@
+name = "GrossPCSAFT"
+uuid = "29ba3e41-a2ee-4d70-960c-6fbca74ad833"
+authors = ["PC-SAFT modernization"]
+version = "1.0.2"
+
+[compat]
+julia = "1.9"

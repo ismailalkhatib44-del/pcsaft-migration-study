@@ -1,0 +1,85 @@
+description = "Reference-only values from the supplied Cordier et al. 2021 paper. Not installed in the two-species source database."
+units = "K, Pa, kg/mol, angstrom, m, m/s^2, m^2/s as indicated"
+
+[components.N2]
+molmass_kg_mol = 0.0280134
+m = 1.2414
+sigma_A = 3.2992
+epsilon_K = 89.2230
+
+[components.CH4]
+molmass_kg_mol = 0.0160425
+m = 1.0000
+sigma_A = 3.7039
+epsilon_K = 150.0300
+
+[components.C2H6]
+molmass_kg_mol = 0.0300690
+m = 1.6114
+sigma_A = 3.5245
+epsilon_K = 190.9926
+
+[interactions]
+N2_CH4 = 0.03
+N2_C2H6 = 0.07
+CH4_C2H6 = 0.00
+
+[alkanofer]
+surface_T_K = 90.0
+surface_P_Pa = 150000.0
+depth_m = 10000.0
+porosity = 0.05
+gravity_m_s2 = 1.352
+gentle_gradient_K_km = 0.6
+surface_compositions_N2_C2H6_CH4 = [[0.05,0.20,0.75],[0.20,0.20,0.60],[0.20,0.30,0.50]]
+
+[[diffusion_measurements]]
+solute = "N2"
+solvent = "CH4"
+solute_x = 0.20
+T_K = 90.0
+P_Pa = 150000.0
+MD_m2_s = 2.58e-9
+MD_uncertainty_m2_s = 0.10e-9
+WC_m2_s = 1.65e-9
+
+[[diffusion_measurements]]
+solute = "N2"
+solvent = "CH4"
+solute_x = 0.20
+T_K = 95.0
+P_Pa = 12000000.0
+MD_m2_s = 2.81e-9
+MD_uncertainty_m2_s = 0.04e-9
+
+[[diffusion_measurements]]
+solute = "C2H6"
+solvent = "CH4"
+solute_x = 0.20
+T_K = 90.0
+P_Pa = 150000.0
+MD_m2_s = 1.06e-9
+MD_uncertainty_m2_s = 0.05e-9
+WC_m2_s = 1.24e-9
+
+[[diffusion_measurements]]
+solute = "C2H6"
+solvent = "CH4"
+solute_x = 0.20
+T_K = 95.0
+P_Pa = 12000000.0
+MD_m2_s = 1.14e-9
+MD_uncertainty_m2_s = 0.02e-9
+
+[noble_gas_enrichment]
+species = ["Ar","Kr","Xe"]
+isothermal = [1.64,11.5,119.0]
+geothermal = [1.95,8.98,33.0]
+initial_noble_gas_x = 0.001
+initial_ethane_x = 0.001
+
+[crust_boundary]
+P_Pa = 150000.0
+T_K = 94.0
+q_W_m2 = 0.00311
+ice_viscosity_Pa_s = 1e20

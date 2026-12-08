@@ -1,0 +1,31 @@
+{
+  "status": "repair_frozen",
+  "run_id": "LT-F-D-LUNA-R04",
+  "repair_number": 2,
+  "started_utc": "2026-09-03T06:25:56.933649+00:00",
+  "finished_utc": "2026-09-03T06:29:15.637369+00:00",
+  "duration_seconds": 195.6277121999883,
+  "raw_response": {
+    "sha256": "5B4009169626110583EC30BC0516677F4CF0249A78A55813172AFA4A3606763A",
+    "bytes": 16699,
+    "frozen_before_extraction_utc": "2026-09-03T06:29:12.615706+00:00"
+  },
+  "event_summary": {
+    "thread_ids": [
+      "01a065f2-0e47-73a3-8d9f-5ad467efbe02"
+    ],
+    "usage": {
+      "input_tokens": 79206,
+      "cached_input_tokens": 8960,
+      "output_tokens": 10196
+    },
+    "tool_attempts": 0,
+    "event_type_counts": {
+      "thread.started": 1,
+      "turn.started": 1,
+      "item.completed": 1,
+      "turn.completed": 1
+    }
+  },
+  "frozen_repair": "experiment_master/low_touch_oneshot/unified_nshot_10rep_20260903/submissions/repair2_frozen/LT-F-D-LUNA-R04"
+}

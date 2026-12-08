@@ -1,0 +1,12 @@
+name = "ChainSAFT"
+uuid = "d698213e-8a4c-4ea5-b2cb-a21d6b12ce48"
+version = "1.0.0"
+
+[compat]
+julia = "1.6"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

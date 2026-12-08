@@ -1,0 +1,7 @@
+{
+    "run_id":  "WM62-T-S-ASTRA62-R07",
+    "source":  "C:\\Users\\ismai\\AppData\\Local\\Temp\\pcsaft_WM62-T-S-ASTRA62-R07_g40v9tgz\\extracted_submission",
+    "frozen_path":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\astra62_whole_20261203\\submissions\\shot0\\WM62-T-S-ASTRA62-R07",
+    "file_count":  17,
+    "manifest":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\astra62_whole_20261203\\submissions\\shot0\\WM62-T-S-ASTRA62-R07\\artifact_manifest.sha256.csv"
+}

@@ -1,0 +1,7 @@
+{
+    "run_id":  "AS-F-D-ASTRA-R10",
+    "source":  "C:\\Users\\ismai\\AppData\\Local\\Temp\\pcsaft_AS-F-D-ASTRA-R10_9_0xve3e\\extracted_after_stage4_resume",
+    "frozen_path":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\model_extension\\submissions\\shot0\\AS-F-D-ASTRA-R10",
+    "file_count":  6,
+    "manifest":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\model_extension\\submissions\\shot0\\AS-F-D-ASTRA-R10\\artifact_manifest.sha256.csv"
+}

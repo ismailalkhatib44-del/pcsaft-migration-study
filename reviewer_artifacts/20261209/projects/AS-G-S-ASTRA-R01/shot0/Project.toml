@@ -1,0 +1,13 @@
+name = "FrozenPCSAFT"
+uuid = "9f710816-763a-49cb-ae5f-2abfef743253"
+version = "1.0.0"
+authors = ["PC-SAFT migration submission"]
+
+[compat]
+julia = "1.9"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

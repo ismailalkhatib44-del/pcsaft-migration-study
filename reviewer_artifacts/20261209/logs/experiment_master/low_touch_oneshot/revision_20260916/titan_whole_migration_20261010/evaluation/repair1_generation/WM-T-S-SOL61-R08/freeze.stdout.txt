@@ -1,0 +1,7 @@
+{
+    "run_id":  "WM-T-S-SOL61-R08",
+    "source":  "C:\\Users\\ismai\\AppData\\Local\\Temp\\pcsaft_as_WM-T-S-SOL61-R08_1_87zdqk8n\\extracted",
+    "frozen_path":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-SOL61-R08",
+    "file_count":  21,
+    "manifest":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-SOL61-R08\\artifact_manifest.sha256.csv"
+}

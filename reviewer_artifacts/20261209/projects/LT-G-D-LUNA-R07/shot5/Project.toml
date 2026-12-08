@@ -1,0 +1,4 @@
+name = "PCSAFT"
+uuid = "8d6f4d3a-9b2e-4b17-a1e2-7f5b0b2f2d41"
+authors = ["PC-SAFT implementation"]
+version = "1.0.4"

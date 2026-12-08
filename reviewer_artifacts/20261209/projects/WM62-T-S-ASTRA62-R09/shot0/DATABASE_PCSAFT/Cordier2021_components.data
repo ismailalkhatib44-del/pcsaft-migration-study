@@ -1,0 +1,3 @@
+# Separate supplement from Cordier et al. (2021), page 4, Table 1 and text.
+# name molmass_kg_mol m sigma_A epsilon_K assoflag assenerg assvol reference
+C2H6 0.0300690 1.6114 3.5245 190.9926 0 0.0 0.0 Cordier et al. (2021), Table 1 and page 4

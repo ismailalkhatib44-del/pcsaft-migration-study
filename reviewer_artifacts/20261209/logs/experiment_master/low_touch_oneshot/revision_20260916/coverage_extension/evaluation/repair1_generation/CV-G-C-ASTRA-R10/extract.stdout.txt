@@ -1,0 +1,53 @@
+{
+  "status": "pass",
+  "raw_response_sha256": "11FCFE8CFC98E023B700D78F3C32F142361E567ECFAFD90482361461A7B97D50",
+  "raw_response_bytes": 44594,
+  "file_count": 9,
+  "files": [
+    {
+      "path": "Project.toml",
+      "bytes": 231,
+      "sha256": "766C05F3B7320D3BB0D43D3DEDDB2C79D29349052BB91382EDAF0486A9345CF0"
+    },
+    {
+      "path": "submission.toml",
+      "bytes": 168,
+      "sha256": "4B8137A2D5C0897239F12D651577FD9D92B6E4CAF0FB4B42F9F31753FE89D508"
+    },
+    {
+      "path": "src/GrossPCSAFT.jl",
+      "bytes": 25682,
+      "sha256": "A2884D5CF05A58A677C1940D2535A24E79180EAE55A7A69E5DA2D2973A865681"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7160,
+      "sha256": "775EE8FB088239B6C6AC582D53614FEBD5462C6FE5A160B051633304C7BE7755"
+    },
+    {
+      "path": "examples/basic.jl",
+      "bytes": 685,
+      "sha256": "6DFF3C96F0AFBD90F7B45C7A07222EBFCA057914FF179E55A32D80D557409E2B"
+    },
+    {
+      "path": "examples/audit_public.jl",
+      "bytes": 952,
+      "sha256": "4BCB10580A25988FA26C47D9E694A77303FCD35925AAF4E7D178CCA0965A2168"
+    },
+    {
+      "path": "test/public_cases.jl",
+      "bytes": 1340,
+      "sha256": "17F1F4218BA470F6E5DBBACB78B8FE46A205D1D0C42D38FD3B6618D09F3F2659"
+    },
+    {
+      "path": "test/public_reference.csv",
+      "bytes": 1648,
+      "sha256": "BD59C2C7D17395C9E6CB659E652EAAA33CA1E3FFE8E3AB2CAFBC1E06DD8E0E44"
+    },
+    {
+      "path": "test/runtests.jl",
+      "bytes": 6304,
+      "sha256": "CEC01839B80FB107F6EA8713C9366E22C2359507932842F59E366445159629AC"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+name = "TitanPCSAFT"
+uuid = "f0a39e88-d581-4a42-bc2a-889a65e98b95"
+version = "1.0.0"
+
+[compat]
+julia = "1.6"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

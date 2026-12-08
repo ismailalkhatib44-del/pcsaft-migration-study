@@ -1,0 +1,7 @@
+name = "PCSAFT"
+uuid = "5ee9018a-237f-4b77-a341-57f18b87d466"
+authors = ["Frozen PC-SAFT migration"]
+version = "1.0.1"
+
+[compat]
+julia = "1.9"

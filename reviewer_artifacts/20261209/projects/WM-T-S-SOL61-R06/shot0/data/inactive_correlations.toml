@@ -1,0 +1,30 @@
+# Commented-out source alternatives, preserved as data only.
+# They are not used by cp0_idealgas_joback or by any EOS interface.
+
+[ch4_setzmann_wagner]
+n0 = 4.0016
+n = [0.008449, 4.6942, 3.4865, 1.6572, 1.4115]
+Theta_K = [648.0, 1957.0, 3895.0, 5705.0, 15080.0]
+formula = "Cp0/R = n0 + sum(n_i*(Theta_i/T)^2*exp(Theta_i/T)/(exp(Theta_i/T)-1)^2)"
+status = "commented out in supplied source"
+
+[ch4_joback_alternative]
+groups = ["CH3"]
+counts = [1]
+status = "commented out in supplied source"
+
+[c2h6_joback_alternative]
+groups = ["CH3"]
+counts = [2]
+status = "commented out in supplied source"
+
+[n2_ideal_diatomic_alternative]
+Cp0_over_R = 3.5
+status = "overwritten by active value 16.8 J/(mol K) in supplied source"
+
+[gross_appendix_b]
+methane_unit_mass_g_mol = 16.043
+sigma_coefficients_A = [3.7039, -0.3226, 0.6907]
+m_over_M_coefficients_mol_g = [0.06233, -0.02236, -0.01563]
+epsilon_k_coefficients_K = [150.03, 80.68, 38.96]
+scope = "n-alkanes and explicitly labelled polyethylene extrapolation"

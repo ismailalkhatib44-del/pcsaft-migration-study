@@ -1,0 +1,22 @@
+{
+  "run_id": "CV-G-A-SOL-R01",
+  "execution_order": 3,
+  "started_utc": "2026-09-18T16:45:10.930515+00:00",
+  "finished_utc": "2026-09-18T16:46:01.896907+00:00",
+  "artifact_integrity_pass": true,
+  "compile_load_pass": true,
+  "state_adapter_pass": true,
+  "state_adapter_returncode": 0,
+  "scoring_source": "exact_adapter_output",
+  "public_core_pass": false,
+  "public_caloric_pass": false,
+  "public_full_pass": false,
+  "required_suite_pass_raw": false,
+  "challenge_suite_pass_raw": false,
+  "complete_identifier_set": true,
+  "candidate_case_count": 20,
+  "compile_seconds": 14.15600000001723,
+  "state_adapter_seconds": 30.889999999955762,
+  "score_seconds": 3.1089999999967404,
+  "artifact_manifest_sha256": "FBCCED954B94F6F756E5A2126944520D8456ECEBA0952B1E0BCBB2A13DA86F79"
+}

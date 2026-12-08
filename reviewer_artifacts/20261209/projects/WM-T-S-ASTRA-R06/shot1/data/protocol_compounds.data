@@ -1,0 +1,5 @@
+# Public-test parameter convention; explicitly distinct from the source database.
+N2 0.0280134 1.2414 3.2992 89.223 0 0 0 Frozen protocol Titan/study fixture
+CH4 0.0160425 1.0000 3.7039 150.030 0 0 0 Frozen protocol Titan/Gross-compatible fixture
+propane 0.0440956 2.0020 3.6184 208.110 0 0 0 Frozen protocol Gross2001 parameterization
+n-hexane 0.0861754 3.0576 3.7983 236.770 0 0 0 Frozen protocol Gross2001 parameterization

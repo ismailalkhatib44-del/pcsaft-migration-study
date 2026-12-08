@@ -1,0 +1,7 @@
+{
+    "run_id":  "WM-T-S-ASTRA-R04",
+    "source":  "C:\\Users\\ismai\\AppData\\Local\\Temp\\pcsaft_as_WM-T-S-ASTRA-R04_1_3i479_6q\\extracted",
+    "frozen_path":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-ASTRA-R04",
+    "file_count":  20,
+    "manifest":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\titan_whole_migration_20261010\\submissions\\shot1\\WM-T-S-ASTRA-R04\\artifact_manifest.sha256.csv"
+}

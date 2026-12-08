@@ -1,0 +1,4 @@
+# Explicit opt-in; Cordier et al. 2021 page 4. kij=a+b*1e-4*T.
+N2 CH4 0.0300 0.0000 Source database; Cordier 2021
+N2 C2H6 0.0700 0.0000 Cordier 2021 page 4
+CH4 C2H6 0.0000 0.0000 Cordier 2021 page 4

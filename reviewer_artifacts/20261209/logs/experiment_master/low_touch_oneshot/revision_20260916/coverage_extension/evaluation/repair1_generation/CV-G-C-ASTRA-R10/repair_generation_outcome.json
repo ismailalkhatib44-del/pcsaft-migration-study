@@ -1,0 +1,24 @@
+{
+  "run_id": "CV-G-C-ASTRA-R10",
+  "shot": 1,
+  "status": "frozen",
+  "duration_seconds": 478.7179999999935,
+  "event_summary": {
+    "thread_ids": [
+      "01a0ba7c-b774-7d83-955f-98699c0919d7"
+    ],
+    "usage": {
+      "input_tokens": 101531,
+      "cached_input_tokens": 7296,
+      "output_tokens": 15554
+    },
+    "tool_attempts": 0,
+    "event_type_counts": {
+      "thread.started": 1,
+      "turn.started": 1,
+      "item.completed": 1,
+      "turn.completed": 1
+    }
+  },
+  "finished_utc": "2026-09-19T16:33:29.797927+00:00"
+}

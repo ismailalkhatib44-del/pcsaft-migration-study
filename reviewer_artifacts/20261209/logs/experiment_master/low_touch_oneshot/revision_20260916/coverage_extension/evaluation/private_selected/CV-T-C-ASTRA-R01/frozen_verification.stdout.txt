@@ -1,0 +1,5 @@
+{
+    "status":  "pass",
+    "file_count":  7,
+    "frozen_path":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\coverage_extension\\submissions\\shot0\\CV-T-C-ASTRA-R01"
+}

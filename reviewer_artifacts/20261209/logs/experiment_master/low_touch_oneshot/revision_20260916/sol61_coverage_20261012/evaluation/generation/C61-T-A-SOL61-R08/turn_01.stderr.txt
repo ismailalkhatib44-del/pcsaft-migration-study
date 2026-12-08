@@ -1,0 +1,22 @@
+2026-10-12T14:39:15.836235Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-10-12T14:39:15.851577Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-10-12T14:39:15.951960Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell
+2026-10-12T14:39:40.937062Z  WARN codex_core_plugins::manager: failed to refresh cached remote plugin catalog error=failed to send remote plugin catalog request to https://chatgpt.com/backend-api/ps/plugins/list?scope=GLOBAL&limit=200: error decoding response body scope=Global
+2026-10-12T14:39:48.637226Z  WARN codex_mcp::rmcp_client: MCP server startup failed server_name="codex_apps" error=timed out awaiting tools/list after 30s
+2026-10-12T14:39:55.146126Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-10-12T14:43:50.861004Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-10-12T14:47:27.017611Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (1/5 in 217ms)... turn_id=01a1308d-b705-70b3-b413-96b5e00d941b retries=1 max_retries=5 sampling_error=stream disconnected before completion: idle timeout waiting for websocket
+2026-10-12T14:47:27.523149Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-10-12T14:47:27.528275Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (2/5 in 425ms)... turn_id=01a1308d-b705-70b3-b413-96b5e00d941b retries=2 max_retries=5 sampling_error=stream disconnected before completion: No such host is known. (os error 11001)
+2026-10-12T14:47:39.317736Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-10-12T14:47:39.319346Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (3/5 in 805ms)... turn_id=01a1308d-b705-70b3-b413-96b5e00d941b retries=3 max_retries=5 sampling_error=stream disconnected before completion: No such host is known. (os error 11001)
+2026-10-12T14:47:51.500149Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-10-12T14:47:51.502131Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (4/5 in 1.467s)... turn_id=01a1308d-b705-70b3-b413-96b5e00d941b retries=4 max_retries=5 sampling_error=stream disconnected before completion: No such host is known. (os error 11001)
+2026-10-12T14:48:02.868202Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-10-12T14:48:02.870437Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (5/5 in 3.218s)... turn_id=01a1308d-b705-70b3-b413-96b5e00d941b retries=5 max_retries=5 sampling_error=stream disconnected before completion: No such host is known. (os error 11001)
+2026-10-12T14:48:25.878282Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-10-12T14:48:28.542676Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-10-12T14:53:00.893190Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-10-12T14:53:22.841917Z  WARN codex_core::client: falling back to HTTP
+2026-10-12T14:53:36.212094Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-10-12T14:54:51.113567Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (1/5 in 219ms)... turn_id=01a1308d-b705-70b3-b413-96b5e00d941b retries=1 max_retries=5 sampling_error=stream disconnected before completion: Transport error: network error: error decoding response body

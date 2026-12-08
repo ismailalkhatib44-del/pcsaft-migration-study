@@ -1,0 +1,12 @@
+name = "GrossPCSAFT"
+uuid = "7ac13c42-8d2a-4acd-b1d7-730ae5f09852"
+version = "1.0.0"
+
+[compat]
+julia = "1.8"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

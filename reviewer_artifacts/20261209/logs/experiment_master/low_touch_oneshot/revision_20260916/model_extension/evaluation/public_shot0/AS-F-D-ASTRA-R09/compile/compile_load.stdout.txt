@@ -1,0 +1,4 @@
+﻿status=pass
+module=FrozenPCSAFT
+entry_file=src/FrozenPCSAFT.jl
+

@@ -1,0 +1,7 @@
+name = "PCSAFT"
+uuid = "7bc44e8a-7df3-4f31-89ea-b920aeaecc7d"
+authors = ["OpenAI"]
+version = "1.0.0"
+
+[compat]
+julia = "1.6"

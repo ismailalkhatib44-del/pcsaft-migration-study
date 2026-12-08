@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "raw_response_sha256": "A73B98C8B876CCD1BA478CA3228B6F359A3BA155A0BE326CE7B49961C143FC3F",
+  "raw_response_bytes": 37877,
+  "file_count": 5,
+  "files": [
+    {
+      "path": "Project.toml",
+      "bytes": 188,
+      "sha256": "8FCDF267E7AC544C8ACA1DFB98EF9C63823287C608C132AD7A2C60E1266FBF6F"
+    },
+    {
+      "path": "submission.toml",
+      "bytes": 162,
+      "sha256": "EF9DD0E2E7C848E6036914C6155F1512559C069CA012174E6CEF724B5BB6FE3E"
+    },
+    {
+      "path": "src/ChainEOS.jl",
+      "bytes": 24165,
+      "sha256": "56F78E6DA1C65C6C94D8DCDC4B7E743ADFA3CF5BA36819819A5091F0206B614F"
+    },
+    {
+      "path": "test/runtests.jl",
+      "bytes": 8035,
+      "sha256": "4E4FE2BFE7EA43593C7CF02F3682C819C61D513C699C5A2D00039DE725581E88"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5088,
+      "sha256": "9BAD5A3BD7DBA8BCA98E7394E362C3AFBFB2AB74B3F4FF3CC524C38CB8FE032F"
+    }
+  ]
+}

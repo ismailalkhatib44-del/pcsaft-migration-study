@@ -1,0 +1,4 @@
+﻿status=pass
+module=PCSAFTScientific
+entry_file=src/PCSAFTScientific.jl
+

@@ -1,0 +1,7 @@
+name = "PCSAFTSubmission"
+uuid = "794f9376-23b8-4bab-96bd-810cef7565b7"
+authors = ["PC-SAFT migration submission"]
+version = "1.0.0"
+
+[compat]
+julia = "1.8"

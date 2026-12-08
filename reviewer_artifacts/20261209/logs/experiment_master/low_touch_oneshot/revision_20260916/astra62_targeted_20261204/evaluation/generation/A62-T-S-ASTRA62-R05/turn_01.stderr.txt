@@ -1,0 +1,2 @@
+2026-12-04T11:10:54.161498Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell
+2026-12-04T11:10:58.895023Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (1/5 in 182ms)... turn_id=01a240c0-03cc-72d3-893b-bc6dfaafda5f retries=1 max_retries=5 sampling_error=stream disconnected before completion: IO error: An existing connection was forcibly closed by the remote host. (os error 10054)

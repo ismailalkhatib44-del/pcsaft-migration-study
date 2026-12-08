@@ -1,0 +1,13 @@
+name = "TitanPCSAFT"
+uuid = "8c62dd67-5a4b-4af6-8940-7fafc92ae45e"
+version = "1.0.0"
+authors = ["PC-SAFT migration submission"]
+
+[compat]
+julia = "1.8"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

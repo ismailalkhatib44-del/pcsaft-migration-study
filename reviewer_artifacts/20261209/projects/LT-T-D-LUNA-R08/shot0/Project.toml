@@ -1,0 +1,7 @@
+name = "TitanPCSAFT"
+uuid = "8f7f3e73-7b2b-4d2b-9c7d-3b0d1aaf0e21"
+version = "0.1.0"
+
+[deps]
+LinearAlgebra = "37e2e46d-fc2d-5a14-9c7d-0e6b0d8f3f9a"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"

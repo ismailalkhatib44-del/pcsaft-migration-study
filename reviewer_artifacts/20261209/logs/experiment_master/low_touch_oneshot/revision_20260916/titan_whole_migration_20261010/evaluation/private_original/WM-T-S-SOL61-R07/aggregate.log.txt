@@ -1,0 +1,7 @@
+{
+  "build_load_pass": false,
+  "private_core_pass": false,
+  "robustness_pass": false,
+  "primary_benchmark_usable_pass": false,
+  "definition": "build/load AND complete private core state/fugacity/fixed-pressure suite AND invalid-input robustness"
+}

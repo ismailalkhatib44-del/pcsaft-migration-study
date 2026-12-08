@@ -1,0 +1,24 @@
+{
+  "run_id": "WM-T-S-SOL61-R08",
+  "shot": 1,
+  "status": "frozen",
+  "duration_seconds": 661.5469999999041,
+  "event_summary": {
+    "thread_ids": [
+      "01a12a42-7db3-7502-8252-daaac85d886c"
+    ],
+    "usage": {
+      "input_tokens": 217808,
+      "cached_input_tokens": 217600,
+      "output_tokens": 34988
+    },
+    "tool_attempts": 0,
+    "event_type_counts": {
+      "thread.started": 1,
+      "turn.started": 1,
+      "item.completed": 1,
+      "turn.completed": 1
+    }
+  },
+  "finished_utc": "2026-10-11T09:30:24.579030+00:00"
+}

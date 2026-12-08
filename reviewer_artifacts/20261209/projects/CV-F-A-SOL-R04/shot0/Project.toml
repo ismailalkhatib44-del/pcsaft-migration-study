@@ -1,0 +1,13 @@
+name = "PCSAFTScientific"
+uuid = "b78354a3-e7fc-4be5-a882-595bbf0e5c42"
+authors = ["Frozen migration submission"]
+version = "1.0.0"
+
+[compat]
+julia = "1.8"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

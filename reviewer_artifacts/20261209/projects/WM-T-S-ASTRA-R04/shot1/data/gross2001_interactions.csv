@@ -1,0 +1,30 @@
+component_1,component_2,kij,T_min_C,T_max_C,scope
+methane,butane,0.022,21,121,Table 4 fitted PC-SAFT
+methane,pentane,0.024,71,171,Table 4 fitted PC-SAFT
+methane,hexane,0.021,0.01,138,Table 4 fitted PC-SAFT
+methane,heptane,0.016,4,238,Table 4 fitted PC-SAFT
+methane,decane,0.056,150,310,Table 4 fitted PC-SAFT
+methane,isobutane,0.028,38,104,Table 4 fitted PC-SAFT
+methane,cyclohexane,0.045,21,171,Table 4 fitted PC-SAFT
+methane,benzene,0.037,148,228,Table 4 fitted PC-SAFT
+methane,toluene,0.052,149,270,Table 4 fitted PC-SAFT
+methane,m-xylene,0.045,188,309,Table 4 fitted PC-SAFT
+methane,tetralin,0.075,189,391,Table 4 fitted PC-SAFT
+nitrogen,ethylene,0.075,-13,-7,Table 4 fitted PC-SAFT; printed endpoints reversed
+nitrogen,hexane,0.119,38,171,Table 4 fitted PC-SAFT
+ethylene,heptane,0.018,60,243,Table 4 fitted PC-SAFT
+ethylene,propylene,-0.001,10,25,Table 4 fitted PC-SAFT
+propane,butane,0.003,60,140,Table 4 fitted PC-SAFT
+propylene,isobutane,-0.006,42,124,Table 4 fitted PC-SAFT
+pentane,heptane,0.011,131,249,Table 4 fitted PC-SAFT
+carbon dioxide,methane,0.065,-43,-3,Table 4 fitted PC-SAFT
+carbon dioxide,propane,0.109,-33,57,Table 4 fitted PC-SAFT
+carbon dioxide,butane,0.120,-45,145,Table 4 fitted PC-SAFT
+carbon dioxide,pentane,0.143,4,104,Table 4 fitted PC-SAFT
+carbon dioxide,heptane,0.129,37,204,Table 4 fitted PC-SAFT
+carbon dioxide,methylcyclohexane,0.144,65,204,Table 4 fitted PC-SAFT
+carbon dioxide,decane,0.128,,,Figure 12
+carbon dioxide,cyclohexane,0.130,,,Figure 13
+carbon dioxide,ethane,0.095,-23.15,-3.15,Text page 1254
+1-chlorobutane,hexane,0.017,25,25,Figures 15 and 16
+polyethylene,pentane,-0.019,,,Text page 1255; Figure 18 instead states -0.0195

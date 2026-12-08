@@ -1,0 +1,7 @@
+name = "PCSAFT"
+uuid = "6f68465a-23d1-4bc8-b7cf-741f31f4529b"
+authors = ["PC-SAFT Julia migration"]
+version = "1.0.0"
+
+[compat]
+julia = "1.9"

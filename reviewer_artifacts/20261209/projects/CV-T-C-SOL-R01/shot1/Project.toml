@@ -1,0 +1,10 @@
+name = "TitanPCSAFT"
+uuid = "647d6f02-254e-4cc4-b17e-f45f289f604b"
+authors = ["PC-SAFT modernization"]
+version = "1.0.1"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+
+[compat]
+julia = "1.9"

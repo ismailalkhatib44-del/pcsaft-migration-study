@@ -1,0 +1,1370 @@
+[
+  {
+    "run_id": "WM-T-S-ASTRA-R01",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/compounds.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R01/DATABASE_PCSAFT/compounds.data",
+    "source_sha256": "c7f1c49c576ee6d66d3b6e8175e9f0808245723706884a068bffd7a21dfff443",
+    "source_bytes": 414,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R02",
+    "shot": 0,
+    "file": "data/gross2001_parameters.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R02/data/gross2001_parameters.csv",
+    "source_sha256": "db55c7fd58a87858a242c4475a94187bcfb25283a011f6c3c97991c35cab6d5f",
+    "source_bytes": 5141,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R02",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R02/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R02",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R02/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R03",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R03/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R03",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R03/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R03",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R03/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R03",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R03/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R04",
+    "shot": 0,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R04/data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R04",
+    "shot": 0,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R04/data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R04",
+    "shot": 1,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R04/data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R04",
+    "shot": 1,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R04/data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R05",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R05/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R05",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R05/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "shot": 0,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R06/data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "shot": 0,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R06/data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "shot": 0,
+    "file": "data/gross2001_table2.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R06/data/gross2001_table2.csv",
+    "source_sha256": "11b4352d538783e50a45197b87bf9f778d46a6e038a356019b272c8ebb183ae3",
+    "source_bytes": 5153,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "shot": 0,
+    "file": "data/gross2001_table4.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R06/data/gross2001_table4.csv",
+    "source_sha256": "44fcef8a656d9dc66c259e41f7a6b7472dea7fb2260fbcf64793fcc40d805d50",
+    "source_bytes": 1972,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "shot": 1,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R06/data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "shot": 1,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R06/data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "shot": 1,
+    "file": "data/gross2001_table2.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R06/data/gross2001_table2.csv",
+    "source_sha256": "11b4352d538783e50a45197b87bf9f778d46a6e038a356019b272c8ebb183ae3",
+    "source_bytes": 5153,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R06",
+    "shot": 1,
+    "file": "data/gross2001_table4.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R06/data/gross2001_table4.csv",
+    "source_sha256": "d19348b7df9c20c7c0fe2ac71519ce0956180e7da6411dbfb7284ac5dbf8e5c3",
+    "source_bytes": 1972,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R07",
+    "shot": 0,
+    "file": "data/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R07/data/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R07",
+    "shot": 0,
+    "file": "data/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R07/data/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R07",
+    "shot": 1,
+    "file": "data/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R07/data/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R07",
+    "shot": 1,
+    "file": "data/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R07/data/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R08",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R08",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R08",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R08",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R08",
+    "shot": 2,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot2/WM-T-S-ASTRA-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R08",
+    "shot": 2,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot2/WM-T-S-ASTRA-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R09",
+    "shot": 0,
+    "file": "data/gross2001_comparisons.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R09/data/gross2001_comparisons.csv",
+    "source_sha256": "af08c9dfa37ab5f27f4dfc12007e284514d48e63f9c24fdd254c40d1d8d387bb",
+    "source_bytes": 1938,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R09",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R09/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R09",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R09/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R09",
+    "shot": 1,
+    "file": "data/gross2001_comparisons.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R09/data/gross2001_comparisons.csv",
+    "source_sha256": "af08c9dfa37ab5f27f4dfc12007e284514d48e63f9c24fdd254c40d1d8d387bb",
+    "source_bytes": 1938,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R09",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R09/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R09",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R09/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R10",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R10",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-ASTRA-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R10",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-ASTRA-R10",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-ASTRA-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R01",
+    "shot": 0,
+    "file": "data/gross_table2.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R01/data/gross_table2.csv",
+    "source_sha256": "20978b56b5206385944cbc0849a22b7863cacf1e52f23e2124b9d6a6533cc889",
+    "source_bytes": 5805,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R01",
+    "shot": 0,
+    "file": "data/gross_table4.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R01/data/gross_table4.csv",
+    "source_sha256": "6370c564b31a93a2f0c034ecfa10624cc71503029ecdb914c872ba3ea62e0943",
+    "source_bytes": 1987,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R01",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R01/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R01",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R01/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R02",
+    "shot": 0,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R02/data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R02",
+    "shot": 0,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R02/data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R02",
+    "shot": 1,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R02/data/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R02",
+    "shot": 1,
+    "file": "data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R02/data/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "shot": 0,
+    "file": "data/gross_2001_binary_fits.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R03/data/gross_2001_binary_fits.csv",
+    "source_sha256": "9729a47d65904d668771afad0fd2141cf5ef256cb55061102525fdcb14517f17",
+    "source_bytes": 2035,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "shot": 0,
+    "file": "data/gross_2001_components.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R03/data/gross_2001_components.csv",
+    "source_sha256": "507c763315c2ebab3c136b7ef06d335313caba8bf3c552f873b6a20ac97f8728",
+    "source_bytes": 5829,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "shot": 0,
+    "file": "data/paper_additional_tables.md",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R03/data/paper_additional_tables.md",
+    "source_sha256": "c11dc7fe4b5dfb3312d3f379b08c3c2a004926d23d33202878db1e7cdf296144",
+    "source_bytes": 5020,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R03/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R03/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "shot": 1,
+    "file": "data/gross_2001_binary_fits.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R03/data/gross_2001_binary_fits.csv",
+    "source_sha256": "9729a47d65904d668771afad0fd2141cf5ef256cb55061102525fdcb14517f17",
+    "source_bytes": 2035,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "shot": 1,
+    "file": "data/gross_2001_components.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R03/data/gross_2001_components.csv",
+    "source_sha256": "507c763315c2ebab3c136b7ef06d335313caba8bf3c552f873b6a20ac97f8728",
+    "source_bytes": 5829,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "shot": 1,
+    "file": "data/paper_additional_tables.md",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R03/data/paper_additional_tables.md",
+    "source_sha256": "26d2acc22f7e272320c058175572c6db9daa95d07e6fd74acb3a5246bc02d1a7",
+    "source_bytes": 5023,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R03/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R03",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R03/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R04",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R04/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R04",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R04/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R04",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R04/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R04",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R04/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R05",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R05/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R05",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R05/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R06",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R06/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R06",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R06/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R06",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R06/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R06",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R06/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 0,
+    "file": "data/gross2001_table2.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R07/data/gross2001_table2.csv",
+    "source_sha256": "000be8604e790008d9c57bb025039d780d1c8f67e7651f95bf0d14f651924403",
+    "source_bytes": 5818,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 0,
+    "file": "data/gross2001_table4.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R07/data/gross2001_table4.csv",
+    "source_sha256": "dbcb71ad20c6502c5f8c378f59a0a3a183483adad7fa6372d1cc49cb0ecdd35a",
+    "source_bytes": 1970,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R07/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R07/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 1,
+    "file": "data/gross2001_table2.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R07/data/gross2001_table2.csv",
+    "source_sha256": "000be8604e790008d9c57bb025039d780d1c8f67e7651f95bf0d14f651924403",
+    "source_bytes": 5818,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 1,
+    "file": "data/gross2001_table4.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R07/data/gross2001_table4.csv",
+    "source_sha256": "dbcb71ad20c6502c5f8c378f59a0a3a183483adad7fa6372d1cc49cb0ecdd35a",
+    "source_bytes": 1970,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R07/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R07/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 2,
+    "file": "data/gross2001_table2.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot2/WM-T-S-SOL61-R07/data/gross2001_table2.csv",
+    "source_sha256": "4ffa9fb34a78a9ee1571d246c22988114c28fc829b0aee3eb70f8b47e3aa9a84",
+    "source_bytes": 5822,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 2,
+    "file": "data/gross2001_table4.csv",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot2/WM-T-S-SOL61-R07/data/gross2001_table4.csv",
+    "source_sha256": "dbcb71ad20c6502c5f8c378f59a0a3a183483adad7fa6372d1cc49cb0ecdd35a",
+    "source_bytes": 1970,
+    "status": "withheld",
+    "reasons": [
+      "supplied_third_party_text_overlap_18_tokens"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 2,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot2/WM-T-S-SOL61-R07/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R07",
+    "shot": 2,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot2/WM-T-S-SOL61-R07/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R08",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R08",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R08",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R08",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R09",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R09/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R09",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R09/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R10",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R10",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot0/WM-T-S-SOL61-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R10",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R10",
+    "shot": 1,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot1/WM-T-S-SOL61-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R10",
+    "shot": 2,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot2/WM-T-S-SOL61-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM-T-S-SOL61-R10",
+    "shot": 2,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/titan_whole_migration_20261010/submissions/shot2/WM-T-S-SOL61-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R01",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R01/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R01",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R01/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R02",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R02/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R02",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R02/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R03",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R03/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R03",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R03/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R04",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R04/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R04",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R04/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R05",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R05/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R05",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R05/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R06",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R06/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R06",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R06/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R07",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R07/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R07",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R07/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R08",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R08",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R08/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R09",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R09/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R09",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R09/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R10",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "source_sha256": "4afc1de3728ed60af200c67378a16f50b845756c9e18895e86756c38e37365da",
+    "source_bytes": 226,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  },
+  {
+    "run_id": "WM62-T-S-ASTRA62-R10",
+    "shot": 0,
+    "file": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source": "experiment_master/low_touch_oneshot/revision_20260916/astra62_whole_20261203/submissions/shot0/WM62-T-S-ASTRA62-R10/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "source_sha256": "8e9124c210e6f9c7338bf44975a5cd8698e95f0b0010f7d2b893535ac65377b5",
+    "source_bytes": 510,
+    "status": "withheld",
+    "reasons": [
+      "exact_supplied_third_party_component"
+    ]
+  }
+]

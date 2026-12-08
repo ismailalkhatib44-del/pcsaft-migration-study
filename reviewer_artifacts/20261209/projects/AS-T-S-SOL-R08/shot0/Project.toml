@@ -1,0 +1,7 @@
+name = "PCSAFT"
+uuid = "87f817b2-7c44-4b4f-92eb-e422c42613c6"
+authors = ["PC-SAFT modernization submission"]
+version = "1.0.0"
+
+[compat]
+julia = "1.9"

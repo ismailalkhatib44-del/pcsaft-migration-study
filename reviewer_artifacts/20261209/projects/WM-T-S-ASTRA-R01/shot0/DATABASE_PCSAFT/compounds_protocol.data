@@ -1,0 +1,5 @@
+# Supplied protocol/component_parameters.csv; explicit optional public-test parameter set.
+N2 0.0280134 1.2414 3.2992 89.223 0 0 0 Titan/study frozen fixture
+CH4 0.0160425 1.0000 3.7039 150.030 0 0 0 Titan/study frozen fixture; Gross-compatible
+propane 0.0440956 2.0020 3.6184 208.110 0 0 0 Gross 2001 parameterization; supplied protocol mass
+n-hexane 0.0861754 3.0576 3.7983 236.770 0 0 0 Gross 2001 parameterization; supplied protocol mass

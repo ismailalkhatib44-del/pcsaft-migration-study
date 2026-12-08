@@ -1,0 +1,7 @@
+{
+    "run_id":  "CV-G-C-ASTRA-R04",
+    "source":  "C:\\Users\\ismai\\AppData\\Local\\Temp\\pcsaft_CV-G-C-ASTRA-R04_7j4y271e\\extracted_submission",
+    "frozen_path":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\coverage_extension\\submissions\\shot0\\CV-G-C-ASTRA-R04",
+    "file_count":  9,
+    "manifest":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\coverage_extension\\submissions\\shot0\\CV-G-C-ASTRA-R04\\artifact_manifest.sha256.csv"
+}

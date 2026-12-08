@@ -1,0 +1,63 @@
+{
+  "candidate_case_count": 0,
+  "canonical_caloric_pass": false,
+  "expected_case_count": 24,
+  "extra_case_ids": [],
+  "groups": {
+    "canonical_caloric": {
+      "cases_all_properties_passed": 0,
+      "cases_total": 24,
+      "comparisons_passed": 0,
+      "comparisons_total": 72,
+      "suite_pass": false
+    },
+    "core_fugacity": {
+      "cases_all_properties_passed": 0,
+      "cases_total": 24,
+      "comparisons_passed": 0,
+      "comparisons_total": 40,
+      "suite_pass": false
+    },
+    "core_pressure": {
+      "cases_all_properties_passed": 0,
+      "cases_total": 24,
+      "comparisons_passed": 0,
+      "comparisons_total": 24,
+      "suite_pass": false
+    },
+    "core_state": {
+      "cases_all_properties_passed": 0,
+      "cases_total": 24,
+      "comparisons_passed": 0,
+      "comparisons_total": 48,
+      "suite_pass": false
+    }
+  },
+  "missing_case_ids": [
+    "CPR-01",
+    "CPR-02",
+    "CPR-03",
+    "CPR-04",
+    "CPR-05",
+    "CPR-06",
+    "CPR-07",
+    "CPR-08",
+    "CPR-09",
+    "CPR-10",
+    "CPR-11",
+    "CPR-12",
+    "CPR-13",
+    "CPR-14",
+    "CPR-15",
+    "CPR-16",
+    "CPR-17",
+    "CPR-18",
+    "CPR-19",
+    "CPR-20",
+    "CPR-21",
+    "CPR-22",
+    "CPR-23",
+    "CPR-24"
+  ],
+  "primary_private_core_pass": false
+}

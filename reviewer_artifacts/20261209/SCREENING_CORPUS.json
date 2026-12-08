@@ -1,0 +1,58 @@
+[
+  {
+    "component": "experiment_master/bundles/frozen/H/C3/source/PC_SAFT_PROP.f",
+    "text_sha256": "8675effe5cdb2b616eef4dee1f7dc5deacc7592b62836771f833c62bbae31e20"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/H/C3/papers/Gross_Sadowski_2001_PC-SAFT.pdf",
+    "text_sha256": "1a226917d71e1fd68eadeb643763c0ddf5ce6538cbdb5a8b20a3543464de8f80"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/H/C3/papers/Gross_Sadowski_2001_PC-SAFT.pdf",
+    "text_sha256": "1a226917d71e1fd68eadeb643763c0ddf5ce6538cbdb5a8b20a3543464de8f80"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/L/C3/source/binary_N2CH4_demo.f08",
+    "text_sha256": "a5d1430aee81e03584e956bc85bea3facda4a9efd167ecd4e1c1822d74fc55ab"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/L/C3/source/foul.f90",
+    "text_sha256": "3ee5e23f70e8f6a8a0f2fe6aa1dc902f4af91ee6cf0f746b32891d6d27b54593"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/L/C3/source/Makefile",
+    "text_sha256": "a46c05711eb14bd163dee427dd94220440c43f3500173132b3392ea5079b835e"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/L/C3/source/mod_pcsaft.f08",
+    "text_sha256": "3aad1811bf4ae20a47cfced4fe13680f44bcea63cfeefe14be035cb94bb8ae9f"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/L/C3/source/pcsaft_demo.f08",
+    "text_sha256": "a680db23764929d02e2c18050e8fa48a86162348557e13b6621d6719279d8572"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/L/C3/source/utils_dc.f08",
+    "text_sha256": "66a2a80261b49b7727700d6c030b26f8451089fb9d961107b28ffb3b936ec04e"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/L/C3/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+    "text_sha256": "980dadcd11330ad3de66105a24adecddbd5623fb00f250f85515c4cf445ca641"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/L/C3/DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+    "text_sha256": "fb659781b1c811698d9fbfc7ff64c2eaa9938b800491626059b42fb371da2277"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/L/C3/docs/README.md",
+    "text_sha256": "1b4baaeb2b199e5c43d2cd39ab896deb3866ae049af165846379c3caf8c20278"
+  },
+  {
+    "component": "experiment_master/bundles/frozen/L/C3/papers/Gross_Sadowski_2001_PC-SAFT.pdf",
+    "text_sha256": "1a226917d71e1fd68eadeb643763c0ddf5ce6538cbdb5a8b20a3543464de8f80"
+  },
+  {
+    "component": "experiment_master/low_touch_oneshot/materials/titan/papers/Cordier_et_al_2021_Titan_alkanofers_PC-SAFT.pdf",
+    "text_sha256": "75e4dcb16a98239841dd5e13b79a5ff542387a8d710937db68f7333fe90b980b"
+  }
+]

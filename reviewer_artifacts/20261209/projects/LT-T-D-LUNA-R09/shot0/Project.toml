@@ -1,0 +1,7 @@
+name = "YourModule"
+uuid = "7f4e6f6c-5f6d-4f9e-9f6c-2d2f3e4b7a10"
+version = "0.1.0"
+authors = ["PC-SAFT migration"]
+
+[compat]
+julia = "1.6"

@@ -1,0 +1,5 @@
+# Explicit optional dataset: Cordier et al. 2021 Table 1 and page 4 masses.
+# Not automatically merged with the supplied two-species source database.
+N2 0.0280134 1.2414 3.2992 89.2230 0 0.0 0.0 Cordier et al. 2021 Table 1
+CH4 0.0160425 1.0000 3.7039 150.0300 0 0.0 0.0 Supplied database; Table 1 segment parameters
+C2H6 0.0300690 1.6114 3.5245 190.9926 0 0.0 0.0 Cordier et al. 2021 Table 1 and page 4

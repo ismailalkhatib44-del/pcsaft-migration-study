@@ -1,0 +1,7 @@
+{
+    "run_id":  "CV-F-A-SOL-R10",
+    "source":  "C:\\Users\\ismai\\AppData\\Local\\Temp\\pcsaft_as_CV-F-A-SOL-R10_1_5skaqh9i\\extracted",
+    "frozen_path":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\coverage_extension\\submissions\\shot1\\CV-F-A-SOL-R10",
+    "file_count":  4,
+    "manifest":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\revision_20260916\\coverage_extension\\submissions\\shot1\\CV-F-A-SOL-R10\\artifact_manifest.sha256.csv"
+}

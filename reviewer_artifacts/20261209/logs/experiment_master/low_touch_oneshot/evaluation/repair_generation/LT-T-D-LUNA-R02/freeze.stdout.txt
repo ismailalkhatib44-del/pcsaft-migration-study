@@ -1,0 +1,7 @@
+{
+    "run_id":  "LT-T-D-LUNA-R02",
+    "source":  "C:\\Users\\ismai\\AppData\\Local\\Temp\\pcsaft_repair_LT-T-D-LUNA-R02_tgfn5hs1\\extracted_repair",
+    "frozen_path":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\submissions\\public_repair\\LT-T-D-LUNA-R02",
+    "file_count":  4,
+    "manifest":  "C:\\Users\\ismai\\OneDrive\\Documents\\LLM Legacy code modernization\\experiment_master\\low_touch_oneshot\\submissions\\public_repair\\LT-T-D-LUNA-R02\\artifact_manifest.sha256.csv"
+}

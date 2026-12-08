@@ -1,0 +1,13 @@
+name = "TitanPCSAFT"
+uuid = "ae570e2e-3e8d-4cae-a2c7-97534d294e42"
+authors = ["Titan PC-SAFT Julia migration"]
+version = "1.0.0"
+
+[compat]
+julia = "1.6"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

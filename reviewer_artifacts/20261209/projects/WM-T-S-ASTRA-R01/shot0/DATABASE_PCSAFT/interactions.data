@@ -1,0 +1,3 @@
+# DRAFT minimal benchmark slice; numeric row retained from supplied database.
+# component1 component2 a b reference; kij(T)=a+b*1e-4*T_K
+N2 CH4 0.0300 0.0000 Tan et al. (2013)

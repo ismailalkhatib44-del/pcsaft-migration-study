@@ -1,0 +1,4 @@
+﻿status=pass
+module=YourModule
+entry_file=src/YourModule.jl
+

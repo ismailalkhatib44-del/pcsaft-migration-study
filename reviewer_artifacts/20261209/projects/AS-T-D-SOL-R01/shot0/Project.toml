@@ -1,0 +1,7 @@
+name = "TitanPCSAFT"
+uuid = "7eacbf3d-b423-4e30-a192-d4fa4d79c153"
+authors = ["OpenAI Codex"]
+version = "1.0.0"
+
+[compat]
+julia = "1.9"

@@ -1,0 +1,21 @@
+ERROR: LoadError: ParseError:
+# Error @ <USER_HOME>\OneDrive\Documents\LLM Legacy code modernization\experiment_master\low_touch_oneshot\revision_20260916\coverage_extension\submissions\shot0\CV-G-C-SOL-R10\src\PCSAFT.jl:26:57
+    26.8556413626615   192.672264465250    -38.8044300520628;
+   206.551338406619   -161.826461648764     93.626774076?000
+#                                                       Γöö ΓöÇΓöÇ space required before `?` operator
+Stacktrace:
+ [1] top-level scope
+   @ <USER_HOME>\OneDrive\Documents\LLM Legacy code modernization\experiment_master\low_touch_oneshot\revision_20260916\coverage_extension\submissions\shot0\CV-G-C-SOL-R10\src\PCSAFT.jl:26
+ [2] include(mod::Module, _path::String)
+   @ Base .\Base.jl:306
+ [3] top-level scope
+   @ <USER_HOME>\OneDrive\Documents\LLM Legacy code modernization\experiment_master\low_touch_oneshot\evaluation_adapter\execute_bubble_cases.jl:37
+ [4] include(mod::Module, _path::String)
+   @ Base .\Base.jl:306
+ [5] exec_options(opts::Base.JLOptions)
+   @ Base .\client.jl:317
+ [6] _start()
+   @ Base .\client.jl:550
+in expression starting at <USER_HOME>\OneDrive\Documents\LLM Legacy code modernization\experiment_master\low_touch_oneshot\revision_20260916\coverage_extension\submissions\shot0\CV-G-C-SOL-R10\src\PCSAFT.jl:26
+in expression starting at <USER_HOME>\OneDrive\Documents\LLM Legacy code modernization\experiment_master\low_touch_oneshot\evaluation_adapter\execute_bubble_cases.jl:37
+

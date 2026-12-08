@@ -1,0 +1,128 @@
+{
+  "status": "pass",
+  "raw_response_sha256": "5262083BD83B993E92641C603AD8A48A9A86D14F63CE534E446D2EAA6E9758F3",
+  "raw_response_bytes": 101062,
+  "file_count": 24,
+  "files": [
+    {
+      "path": "Project.toml",
+      "bytes": 191,
+      "sha256": "8F8C30EA199FF0D0B85107739333580C20A94BC1AB42112E2536ABE504399097"
+    },
+    {
+      "path": "submission.toml",
+      "bytes": 168,
+      "sha256": "64B2062290C8C5A558ED93DB7020B5E065DA7D7E4EE1FCFE589817BCE14B704C"
+    },
+    {
+      "path": "src/TitanPCSAFT.jl",
+      "bytes": 19306,
+      "sha256": "A9A5DCB9116206F2B485A45F3D7786CA4F6B4D0AB119CB26FF2C1B83DE86BFE2"
+    },
+    {
+      "path": "src/Database.jl",
+      "bytes": 5215,
+      "sha256": "4215851F6FC68A091DE09F94179E725F56B43C0AF51859AFC790B674F9C33F5F"
+    },
+    {
+      "path": "src/Correlations.jl",
+      "bytes": 5960,
+      "sha256": "DE00EBF0765AFD4C61BE2B7FDD49AA2B04F4988566FAF780EE93ADE741530CD2"
+    },
+    {
+      "path": "src/SourceInterfaces.jl",
+      "bytes": 9315,
+      "sha256": "31AAB63C64ADEB93056E1DC578F8FE00E2FD890D78633BB48E0B30EC5A7F4DCA"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4642,
+      "sha256": "BB53D043C28C49A45AB361347FA1442C7B2EC3553F6100A7778AAD08DCF35BA8"
+    },
+    {
+      "path": "capabilities.toml",
+      "bytes": 17728,
+      "sha256": "5CDA96D55C797E19113A561E20C156474283920EB515DF59EFE3DD9673F372C6"
+    },
+    {
+      "path": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT-PARAM_INTERAC.data",
+      "bytes": 226,
+      "sha256": "4AFC1DE3728ED60AF200C67378A16F50B845756C9E18895E86756C38E37365DA"
+    },
+    {
+      "path": "DATABASE_PCSAFT/COMPOUNDS_DATA_PC-SAFT_withASSO.data",
+      "bytes": 510,
+      "sha256": "8E9124C210E6F9C7338BF44975A5CD8698E95F0B0010F7D2B893535AC65377B5"
+    },
+    {
+      "path": "data/binary_parameters.csv",
+      "bytes": 360,
+      "sha256": "200651EB4185F0BD70F2B6A5D897B0731550837DCAB4BDCAE92ABE9D4E1B5F84"
+    },
+    {
+      "path": "data/component_parameters.csv",
+      "bytes": 456,
+      "sha256": "548B0BFD74C18B822A062C1EB175A7A4BFDC5603A2BFE3DFBACD05825C705AF5"
+    },
+    {
+      "path": "data/cordier_reference.toml",
+      "bytes": 1218,
+      "sha256": "D5B64CBF9E42CA88AA756605387183837E4A9E30D11C173770EE75EA821ED9DA"
+    },
+    {
+      "path": "data/gross_table2.csv",
+      "bytes": 3873,
+      "sha256": "E486817227BC96E61A4F937CB452003E2D5EA915B1A1B77E50EAC918799D95AD"
+    },
+    {
+      "path": "data/gross_table4.csv",
+      "bytes": 830,
+      "sha256": "F5B3FA91FD377A0C2CFD5141996E7ACFDE1060B1684AD6A9596EB414DB4D7993"
+    },
+    {
+      "path": "data/inactive_correlations.toml",
+      "bytes": 774,
+      "sha256": "AC3630A0195BBE8C3F9D732E24A989E76BE492C365B7131198A1030C169F3EA8"
+    },
+    {
+      "path": "data/public_reference.csv",
+      "bytes": 1977,
+      "sha256": "47B483FE443409B5FF6FB28F1A6847E3B0B834C3A676177598973CDDC8AC08F3"
+    },
+    {
+      "path": "docs/INVENTORY.md",
+      "bytes": 7796,
+      "sha256": "D0CC1C5B22CA0CFE7107A41A1C988588D4B94D273E30FA07A47403E88634D3E5"
+    },
+    {
+      "path": "docs/SCIENTIFIC_NOTES.md",
+      "bytes": 9761,
+      "sha256": "146306CF67A199A617BE514A0DE690B0BB109C4E34D65FA2CD3D55B17998F173"
+    },
+    {
+      "path": "examples/binary_diagram.jl",
+      "bytes": 776,
+      "sha256": "3960612548368EA7028B677DB0E6983F978704D3FA876DEFF5333F471A85909E"
+    },
+    {
+      "path": "examples/demo.jl",
+      "bytes": 595,
+      "sha256": "86AEA206EA46560AA3BFFFDC18B3E5B814191B4DC6494EDCA6698E2613A54681"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 1751,
+      "sha256": "D5DE27D021822A43B8DEEB81712899DAE3CC3EBE2A1BC948B0EFBBFC6F9589B8"
+    },
+    {
+      "path": "test/public_validation.jl",
+      "bytes": 1425,
+      "sha256": "D3C8655FF5036DEF0A77D0B1C1351B5160F3D80E5207A60F4C69156BB6FA09F0"
+    },
+    {
+      "path": "test/runtests.jl",
+      "bytes": 5031,
+      "sha256": "44A8901EBB5421CECBE5AC719C3D29CBA628BC70DB07281648CC785494E297FF"
+    }
+  ]
+}

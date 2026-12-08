@@ -1,0 +1,3 @@
+2026-09-17T18:34:20.010818Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell
+2026-09-17T18:34:20.444919Z  WARN codex_core_plugins::manager: failed to warm featured plugin ids cache error=failed to send remote featured plugin request to https://chatgpt.com/backend-api/plugins/featured?platform=codex: error sending request for url (https://chatgpt.com/backend-api/plugins/featured?platform=codex)
+2026-09-17T18:41:20.489599Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (1/5 in 205ms)... turn_id=01a0b0a5-f050-7d20-9b82-9e6f69de0f0b retries=1 max_retries=5 sampling_error=stream disconnected before completion: idle timeout waiting for websocket

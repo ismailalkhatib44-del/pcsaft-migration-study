@@ -1,0 +1,8 @@
+Candidate evaluator timed out after 300 seconds
+At <USER_HOME>\OneDrive\Documents\LLM Legacy code 
+modernization\experiment_master\low_touch_oneshot\evaluation_adapter\bounded_process.ps1:35 char:5
++     throw "Candidate evaluator timed out after $TimeoutSeconds second ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Candidate evalu...ter 300 seconds:String) [], RuntimeException
+    + FullyQualifiedErrorId : Candidate evaluator timed out after 300 seconds
+ 

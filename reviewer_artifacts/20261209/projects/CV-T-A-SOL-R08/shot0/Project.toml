@@ -1,0 +1,7 @@
+name = "ModernPCSAFT"
+uuid = "6e9c812e-5f13-4da1-9058-f40fb14dc233"
+authors = ["OpenAI Codex"]
+version = "1.0.0"
+
+[compat]
+julia = "1.6"

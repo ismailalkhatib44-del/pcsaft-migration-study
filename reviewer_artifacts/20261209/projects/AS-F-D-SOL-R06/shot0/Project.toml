@@ -1,0 +1,7 @@
+name = "PCSAFT"
+uuid = "b68f4f63-7587-4ec2-a75c-124d29d24bf1"
+authors = ["Codex"]
+version = "1.0.0"
+
+[compat]
+julia = "1.9"

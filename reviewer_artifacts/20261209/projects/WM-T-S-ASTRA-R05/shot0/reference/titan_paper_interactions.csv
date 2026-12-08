@@ -1,0 +1,4 @@
+component_1,component_2,kij,scope
+N2,CH4,0.03,Cordier 2021 page 4; also source database
+C2H6,N2,0.07,Cordier 2021 page 4 only; not installed in source database
+C2H6,CH4,0.00,Cordier 2021 page 4 only; not installed in source database

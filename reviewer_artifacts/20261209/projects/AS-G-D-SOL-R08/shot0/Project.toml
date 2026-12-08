@@ -1,0 +1,7 @@
+name = "PCSAFT"
+uuid = "981f468f-3407-4ea6-b772-9441a47f84d5"
+authors = ["OpenAI Codex"]
+version = "1.0.0"
+
+[compat]
+julia = "1.9"

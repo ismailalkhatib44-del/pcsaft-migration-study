@@ -1,0 +1,15 @@
+{
+  "expected_case_count": 6,
+  "candidate_case_count": 0,
+  "missing_case_ids": [
+    "ROB-01",
+    "ROB-02",
+    "ROB-03",
+    "ROB-04",
+    "ROB-05",
+    "ROB-06"
+  ],
+  "extra_case_ids": [],
+  "cases_passed": 0,
+  "robustness_suite_pass": false
+}
